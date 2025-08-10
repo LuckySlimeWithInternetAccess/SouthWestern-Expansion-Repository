@@ -1,0 +1,16 @@
+TH_IRW - ARPS : DANGER <PA>
+TH_IRW - BASS : DANGER
+TH_IRW - BASS2 : DANGER
+TH_IRW - HITS : DANGER <PA>
+TH_IRW - KICK : NEUTRAL
+TH_IRW - LEAD : HIGH KARMA
+TH_IRW - PERC : DANGER
+TH_IRW - PERC2 : NEUTRAL
+TH_IRW - SHAKER : NEUTRAL
+
+Layer : TH_IRW - KICK, TH_IRW - PERC
+Layer : TH_IRW - KICK, TH_IRW - PERC, TH_IRW - PERC2
+Layer : TH_IRW - KICK, TH_IRW - PERC, TH_IRW - PERC2, TH_IRW - SHAKER, TH_IRW - HITS
+Layer : TH_IRW - KICK, TH_IRW - PERC, TH_IRW - PERC2, TH_IRW - SHAKER, TH_IRW - HITS, {Eastern Retaining Wall}TH_IRW - BASS, {Isolated Railway|Marsh Shoreline|Forgotten Cathedral}TH_IRW - BASS2
+Layer : TH_IRW - KICK, TH_IRW - PERC, TH_IRW - PERC2, TH_IRW - SHAKER, TH_IRW - HITS, {Eastern Retaining Wall}TH_IRW - BASS, {Isolated Railway|Marsh Shoreline|Forgotten Cathedral}TH_IRW - BASS2, TH_IRW - ARPS
+Layer : TH_IRW - KICK, TH_IRW - PERC, TH_IRW - PERC2, TH_IRW - SHAKER, TH_IRW - HITS, {Eastern Retaining Wall}TH_IRW - BASS, {Isolated Railway|Marsh Shoreline|Forgotten Cathedral}TH_IRW - BASS2, TH_IRW - ARPS, TH_IRW - LEAD
