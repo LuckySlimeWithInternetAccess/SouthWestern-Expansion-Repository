@@ -1,0 +1,11 @@
+{
+  "id": "southwesternexpansion",
+  "name": "South Western Expansion",
+  "version": "1.0.6.7",
+  "description": "Custom regions extending south west of Five Pebbles' Outer Expanse",
+  "authors": "Luckykitkat",
+  "requirements": ["crs","regionkit","moreslugcats","nacu.lunacy"],
+  "requirements_names": ["Custom Region Support","Region Kit","More Slugcats Expansion","Lunacy"],
+  "tags": ["regions"],
+  "checksum_override_version": false
+}
