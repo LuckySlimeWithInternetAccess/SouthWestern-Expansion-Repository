@@ -1,0 +1,100 @@
+earlyCycleChance: 0.1
+earlyCycleFloodChance: 0.0
+throwObjectsThreshold: 0.20
+batDepleteCyclesMin: 2
+batDepleteCyclesMax: 7
+batDepleteCyclesMaxIfLessThanTwoLeft: 3
+batDepleteCyclesMaxIfLessThanFiveLeft: 4
+overseersSpawnChance: 1
+overseersMin: 1
+overseersMax: 8
+overseersColorOverride(0.9, 0.6, 0.03): 1
+overseersColorOverride(0.4, 0.3, 0.5): 0.3
+dragonflyColor: 0.47, 0.83, 0.65
+fireflyColor: 0.45, 0.32, 0.78
+kelpColor: 0.36, 0.58, 0.46
+wormGrassLight: true
+musicAfterCycle: true
+playerGuideOverseerSpawnChance: 1
+guideColor: 0.9, 0.6, 0.03
+pupSpawnChance: 0.1
+Subregion: Eastern Retaining Wall
+Subregion: Isolated Railway
+Subregion: South-Eastern Intake
+Subregion: Marsh Shoreline
+Subregion: Forgotten Cathedral
+Room Setting Templates: insidewall, outsidewall, outsiderail, ocean, oceaninside, root
+Room_Attr: IRW_A01: Vulture-Like,KingVulture-Like,MirosVulture-Like,
+Room_Attr: IRW_A02: Vulture-Like,KingVulture-Like,MirosVulture-Like,
+Room_Attr: IRW_A03B: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_A04: Vulture-Like,KingVulture-Like,MirosVulture-Like,
+Room_Attr: IRW_A05: Vulture-Like,KingVulture-Like,BigEel-Forbidden,MirosVulture-Like,
+Room_Attr: IRW_A07: Vulture-Like,KingVulture-Like,BigSpider-Forbidden,MirosVulture-Like,
+Room_Attr: IRW_A09: Vulture-Avoid,KingVulture-Avoid,BigSpider-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_A10: BigSpider-Like,
+Room_Attr: IRW_A11Longer: BigSpider-Avoid,
+Room_Attr: IRW_A12: BigSpider-Like,
+Room_Attr: IRW_A13mirrored: BigSpider-Like,
+Room_Attr: IRW_A14: BigSpider-Like,DropBug-Like,
+Room_Attr: IRW_A15: BigSpider-Like,
+Room_Attr: IRW_A16: Vulture-Avoid,KingVulture-Avoid,BigSpider-Like,BigEel-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_A17: Vulture-Avoid,KingVulture-Avoid,BigEel-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_A20: BigSpider-Forbidden,
+Room_Attr: IRW_A21: BigSpider-Forbidden,
+Room_Attr: IRW_A22: BigSpider-Like,
+Room_Attr: IRW_B01: Vulture-Avoid,KingVulture-Avoid,BigEel-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_B02: Vulture-Avoid,KingVulture-Avoid,BigEel-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_B03: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_Pipe02B: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe03: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe04: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe08: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe09: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe10: BigSpider-Forbidden,SpitterSpider-Forbidden,
+Room_Attr: IRW_Pipe11: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe12: BigSpider-Forbidden,SpitterSpider-Forbidden,
+Room_Attr: IRW_B04B: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_B13: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_C01: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_C02: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_C04: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_C06: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_C08: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_C09: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,BigEel-Avoid,Overseer-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_C10: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,BigEel-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_I01: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I02: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I03: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I04: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I05: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I06: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I07: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I08B: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I10: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I11: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I12: Vulture-Avoid,KingVulture-Avoid,BigSpider-Forbidden,SpitterSpider-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_Pipe13: BigSpider-Forbidden,SpitterSpider-Forbidden,
+Room_Attr: IRW_Pipe14: Vulture-Forbidden,KingVulture-Forbidden,BigSpider-Forbidden,SpitterSpider-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_S01: RedLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_S02: RedLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,BigSpider-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_S03: RedLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_S04: RedLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,RedCentipede-Forbidden,MirosVulture-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_S05: RedLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_R06: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_R07: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_S06: Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_C11: Vulture-Avoid,KingVulture-Avoid,BigEel-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I13: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_I14: Vulture-Avoid,KingVulture-Avoid,BigSpider-Avoid,SpitterSpider-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_M08: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: IRW_Pipe19: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_Pipe20: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: IRW_F01: BigSpider-Forbidden,
+Room_Attr: IRW_R11: Vulture-Avoid,KingVulture-Avoid,BigEel-Forbidden,MirosVulture-Avoid,
+Room_Attr: IRW_Root2: BigEel-Forbidden,
+Room_Attr: IRW_Root1: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: GATE_SRT_IRW: Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,BigSpider-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: GATE_LRCA_IRW: Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Forbidden,
+Room_Attr: IRW_S07: RedLizard-Avoid,Scavenger-Avoid,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Avoid,
+Room_Attr: IRW_Root6: Vulture-Forbidden,KingVulture-Forbidden,MirosVulture-Forbidden,
+Room_Attr: GATE_IRW_FDS: Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,MirosVulture-Forbidden,AquaCenti-Forbidden,ScavengerElite-Forbidden,

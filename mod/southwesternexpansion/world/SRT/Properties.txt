@@ -1,0 +1,45 @@
+earlyCycleChance: 0.02
+earlyCycleFloodChance: 0.0
+throwObjectsThreshold: 0.20
+batDepleteCyclesMin: 2
+batDepleteCyclesMax: 7
+batDepleteCyclesMaxIfLessThanTwoLeft: 3
+batDepleteCyclesMaxIfLessThanFiveLeft: 4
+batsPerActiveSwarmRoom: 19
+batsPerInactiveSwarmRoom: 6
+overseersSpawnChance: 0.85
+overseersMin: 1
+overseersMax: 8
+overseersColorOverride(0.9, 0.6, 0.03): 1
+overseersColorOverride(0.4, 0.3, 0.5): 0.3
+fireflyColor: 0.22, 1, 0.24
+playerGuideOverseerSpawnChance: 1
+guideColor: 0.9, 0.6, 0.03
+musicAfterCycle: true
+pupSpawnChance: 0.05
+scavMainTradeItem: Lantern-1, FlareBomb-0.33
+scavScoreItems: Lantern-8, GlowWeed-5, DataPearl-0.9
+scavTreasuryItems: Lantern-0.33, Spear-1, ExplosiveSpear-0.125, ScavengerBomb-0.08, DataPearl-0.1
+scavGearItems: Lantern-0.95, Rock-0.33, Rock-0.45, FlareBomb-0.5
+Subregion: Shaded Rail Terminal
+Subregion: Maintenance Tunnels
+Subregion: Adumbral Sepulcher
+Room Setting Templates: dark, rail, maintenance
+Room_Attr: SRT_R01: MirosBird-Forbidden,
+Room_Attr: SRT_R02: MirosBird-Forbidden,
+Room_Attr: SRT_R03: MirosBird-Forbidden,
+Room_Attr: SRT_R04: MirosBird-Forbidden,
+Room_Attr: SRT_R05: MirosBird-Forbidden,
+Room_Attr: SRT_R07: MirosBird-Forbidden,
+Room_Attr: SRT_R06: MirosBird-Forbidden,
+Room_Attr: SRT_D04: Vulture-Avoid,KingVulture-Avoid,MirosBird-Forbidden,MirosVulture-Avoid,
+Room_Attr: SRT_Pipe11: Vulture-Avoid,KingVulture-Avoid,MirosVulture-Avoid,
+Room_Attr: SRT_D01: MirosBird-Stay,
+Room_Attr: SRT_D02: MirosBird-Stay,
+Room_Attr: SRT_D03: MirosBird-Stay,
+Room_Attr: SRT_D04: MirosBird-Avoid,
+Room_Attr: SRT_D05: MirosBird-Stay,
+Room_Attr: SRT_D06: MirosBird-Stay,
+Room_Attr: SRT_D07: MirosBird-Stay,
+Room_Attr: SRT_D08: MirosBird-Forbidden,
+Room_Attr: SRT_D09: MirosBird-Forbidden,

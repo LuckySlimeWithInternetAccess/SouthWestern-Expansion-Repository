@@ -1,0 +1,61 @@
+earlyCycleChance: 0.01
+earlyCycleFloodChance: 0.0
+batDepleteCyclesMin: 2
+batDepleteCyclesMax: 7
+batDepleteCyclesMaxIfLessThanTwoLeft: 3
+batDepleteCyclesMaxIfLessThanFiveLeft: 4
+overseersSpawnChance: 1
+overseersMin: 5
+overseersMax: 12
+overseersColorOverride(0.9, 0.6, 0.03): 1
+overseersColorOverride(0.4, 0.3, 0.5): 0.6
+overseersColorOverride(0.3, 0.4, 0.5): 0.2
+overseersColorOverride(0.5, 0.6, 0.4): 0.3
+kelpColor: 0.36, 0.58, 0.46
+musicAfterCycle: true
+playerGuideOverseerSpawnChance: 1
+guideColor: 0.9, 0.6, 0.03
+pupSpawnChance: 0
+Subregion: Spiring Monument
+Subregion: Long Range Communications Array
+Subregion: Summit
+Room Setting Templates: inside, outsidel, outsider, summit
+Room_Attr: LRCA_A01: BlueLizard-Forbidden,WhiteLizard-Forbidden,CyanLizard-Forbidden,CicadaA-Forbidden,CicadaB-Forbidden,Scavenger-Avoid,Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Avoid,EggBug-Forbidden,SmallNeedleWorm-Forbidden,BigNeedleWorm-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_A02: BlueLizard-Avoid,WhiteLizard-Avoid,CyanLizard-Avoid,CicadaA-Forbidden,CicadaB-Forbidden,Scavenger-Avoid,Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Avoid,EggBug-Forbidden,SmallNeedleWorm-Forbidden,BigNeedleWorm-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_B03: SmallCentipede-Avoid,Centipede-Avoid,RedCentipede-Avoid,
+Room_Attr: LRCA_S01: RedCentipede-Forbidden,
+Room_Attr: LRCA_B05: YellowLizard-Stay,
+Room_Attr: LRCA_B07: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L01: YellowLizard-Stay,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_R01: YellowLizard-Stay,SmallCentipede-Avoid,Centipede-Avoid,RedCentipede-Avoid,
+Room_Attr: LRCA_R02: SmallCentipede-Avoid,Centipede-Avoid,RedCentipede-Avoid,
+Room_Attr: LRCA_A03: BlueLizard-Avoid,WhiteLizard-Avoid,CyanLizard-Avoid,CicadaA-Forbidden,CicadaB-Forbidden,Scavenger-Avoid,Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Avoid,EggBug-Forbidden,SmallNeedleWorm-Forbidden,BigNeedleWorm-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_L03: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L02: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_S02: RedCentipede-Forbidden,
+Room_Attr: LRCA_R03: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L04: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L05: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L06: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_R04: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_S03: RedCentipede-Forbidden,
+Room_Attr: LRCA_L07: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_R05: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_R06: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L08: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_S04: RedCentipede-Forbidden,
+Room_Attr: LRCA_R07: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_C12: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_L09: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_C13: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_R08: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_L10: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_R09: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_S05: RedCentipede-Forbidden,
+Room_Attr: LRCA_L11: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_R10: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_L12: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_L13: Vulture-Avoid,KingVulture-Avoid,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,MirosVulture-Avoid,
+Room_Attr: LRCA_R11: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_R12: SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,
+Room_Attr: LRCA_Summit: BlueLizard-Forbidden,WhiteLizard-Forbidden,CyanLizard-Forbidden,CicadaA-Forbidden,CicadaB-Forbidden,Scavenger-Forbidden,Vulture-Forbidden,KingVulture-Forbidden,SmallCentipede-Forbidden,Centipede-Forbidden,RedCentipede-Forbidden,Centiwing-Forbidden,EggBug-Forbidden,SmallNeedleWorm-Forbidden,BigNeedleWorm-Forbidden,MirosVulture-Forbidden,

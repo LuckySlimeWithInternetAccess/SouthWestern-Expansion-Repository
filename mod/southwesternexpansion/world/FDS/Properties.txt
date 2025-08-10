@@ -1,0 +1,21 @@
+earlyCycleChance: 0.02
+earlyCycleFloodChance: 1
+throwObjectsThreshold: 0.20
+batDepleteCyclesMin: 2
+batDepleteCyclesMax: 7
+batDepleteCyclesMaxIfLessThanTwoLeft: 3
+batDepleteCyclesMaxIfLessThanFiveLeft: 4
+batsPerActiveSwarmRoom: 12
+batsPerInactiveSwarmRoom: 3
+overseersSpawnChance: 0.85
+overseersMin: 0
+overseersMax: 3
+overseersColorOverride(0.9, 0.6, 0.03): 1
+overseersColorOverride(0.4, 0.3, 0.5): 0.1
+fireflyColor: 0.22, 1, 0.24
+playerGuideOverseerSpawnChance: 1
+guideColor: 0.9, 0.6, 0.03
+pupSpawnChance: 0
+Subregion: Retainment Passages
+Subregion: Water Evacuation Channel
+Room Setting Templates: drainage, maintenance, WEC

@@ -1,0 +1,21 @@
+DangerType: Flood
+CeilingDrips: 0.2243961
+RainIntensity: 0.95
+RumbleIntensity: 1
+WaveSpeed: 0
+WaveLength: 0
+WaveAmplitude: 0
+SecondWaveLength: 0
+SecondWaveAmplitude: 0
+Clouds: 0.1700483
+Grime: 0.1623
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.1021738
+RandomItemSpearChance: 0.01521732
+WaterReflectionAlpha: 0.05
+Palette: 27
+EffectColorA: 10
+EffectColorB: 5
+Effects: DayNight-0.7574881-40-40, Fog-0.2065217-295-23, 
+AmbientSounds: OMNI><so_nat-lildrips.ogg><720.3313><492.1425><0.1652162><1, OMNI><am_win-subwnd.ogg><539.094><466.7505><0.2681168><1, OMNI><so_wat-lildrips.ogg><-103.3977><-1.517277><0.4021739><1, OMNI><so_wat-openflow.ogg><723.8568><410.9946><0.04347826><1.586957,  
