@@ -1,0 +1,6 @@
+Clouds: 0.1236715
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+PlacedObjects: LightSource><313.4409><513.5596><0.3043478~EffectColor1~0~102~50~86.60254~0~1~None~0~0, LightSource><305.3983><1071.672><0.3043478~EffectColor1~0~114~50~86.60254~0~1~None~0~0, LightSource><211.8435><340.7791><0.2038156~EffectColor1~-2.711456~36.65625~50~86.60254~0~1~None~0~0, ExitSymbolHidden><128.4785><185.474><, ExitSymbolHidden><356.5567><1416.968><, 
+FadePalette: 5251, 0.1545893, 0.1545894, 0.1545893
+MorePalette0: 10, 0.657005, 0.6570043, 0.6028987

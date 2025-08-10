@@ -1,0 +1,5 @@
+Template: IRW_SettingsTemplate_outsiderail
+Clouds: 0.325674
+PlacedObjects: LightSource><261.7123><1032.488><0.2038651~White~2581.333~-768.2667~25.82227~-283.8864~1~1~None~0~0, LightSource><2188.289><1034.6><0.2038647~White~2581.333~-768.2667~25.82227~-283.8864~1~1~None~0~0, 
+FadePalette: 5251, 0.7065217, 0.7065217
+MorePalette0: 10, 0.2086958, 0.1855071

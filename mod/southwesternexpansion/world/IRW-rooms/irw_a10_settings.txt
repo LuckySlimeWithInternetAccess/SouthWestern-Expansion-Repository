@@ -1,0 +1,14 @@
+DangerType: Flood
+WaveSpeed: 0.490268
+WaveLength: 0.995134
+WaveAmplitude: 0.04496005
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2628018
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Effects: Fog-0.2065217-20-20, 
+PlacedObjects: LightSource><1053.815><1332.992><0.801923~White~-7.113892~65.85791~-453~82.60254~0~1~None~0~0, LightBeam><597.7991><979.7708><438~376.8458~477.4426~333~102.4888~-99.46668~240.8666~-89.95558~0.09565204~1~0~0~None~0~0, 
+AmbientSounds: SPOT><so_wat-runningwater.ogg><222.6644><207.4523><0.2525363><1><1243.643><394.0721><-41.75854><-37.48972><0><0.1, SPOT><so_wat-splashes.ogg><280.5488><414.2232><0.3066691><1><1241.053><154.0473><-52.43018><-43.18139><0><0.2005327, SPOT><so_wat-openflow.ogg><840.0569><331.6925><0.1056028><1.501114><1284.754><1472.272><-71.63953><-4.762695><0><0.107733, 
+FadePalette: 5251, 0.2038647, 0.2038649
+MorePalette0: 10, 0.5565219, 0.6028993

@@ -1,0 +1,7 @@
+Template: IRW_SettingsTemplate_outsiderail
+Clouds: 0.6300218
+Effects: LightRain-0-18.66666-128.1778, LightBurn-0.2009664-20-20, 
+PlacedObjects: LightSource><448.6788><154.0025><0.2034766~Environment~-119.525~33.83438~50~86.60254~1~1~None~0~0, 
+AmbientSounds: OMNI><so_wat-openflow.ogg><448.416><419.2991><0.141304><1.547826, OMNI><so_wat-rainishdrips.ogg><453.4561><271.2803><0.2010637><1, 
+FadePalette: 5251, 0.6574879
+MorePalette0: 10, 0.3014493

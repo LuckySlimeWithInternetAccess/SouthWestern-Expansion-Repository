@@ -1,0 +1,7 @@
+Clouds: 0.1932366
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Effects: SkyBloom-0.6086956-276-90, Fog-0.7065217-123.8667-41.37778, 
+PlacedObjects: LightSource><125.5957><576.3773><1~Environment~0~100~50~86.60254~1~0~None~0~0, LightSource><537.7831><1236.544><0.3043478~EffectColor1~0~100~50~86.60254~0~1~None~0~0, LightSource><727.3931><138.1357><0.3586957~EffectColor1~-2.134277~90.34789~50~86.60254~0~1~None~0~0, 
+FadePalette: 5251, 0.3043478, 0.2579712
+MorePalette0: 10, 0.5565219, 0.6028987

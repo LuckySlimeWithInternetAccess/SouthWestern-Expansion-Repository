@@ -1,0 +1,7 @@
+Clouds: 0.1700483
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Effects: Fog-0-20-20, 
+PlacedObjects: DangleFruit><555.2361><192.5505><-9.533325~69.64444~2~4, DangleFruit><683.7419><188.4498><26.62219~-155.7333~1~3, DangleFruit><739.9393><185.1855><44.88892~-78.17778~2~3, LightSource><747.5853><157.1938><0.3043478~EffectColor1~-19.49786~33.0396~50~86.60254~0~1~None~0~0, LightSource><845.5037><138.2141><0.3043478~EffectColor1~24.18958~20.23332~50~86.60254~0~1~None~0~0, DangleFruit><163.2435><145.4334><-231.8222~104.5333~2~4, DangleFruit><278.0968><165.3352><112.3555~18.48889~2~3, 
+FadePalette: 5251, 0.3555558
+MorePalette0: 10, 0.5024155
