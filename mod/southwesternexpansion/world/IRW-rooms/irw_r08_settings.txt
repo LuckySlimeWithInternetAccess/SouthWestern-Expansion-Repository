@@ -1,0 +1,17 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: Rain
+CeilingDrips: 0.371256
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5001938
+WaveLength: 0.9685625
+WaveAmplitude: 0.0003725359
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2118354
+EffectColorA: 14
+Effects: SkyAndLightBloom-0.108212-718.3556-417.5555, FireFlies-0.1159421-40-40, TinyDragonFly-0.1314009-202.8889-95.51111, RockFlea-0.2473432-222.1334-130.4, 
+PlacedObjects: DangleFruit><909.64><1327.782><0~0~2~3, DangleFruit><277.369><1345.789><0~0~1~5, DangleFruit><1009.988><1338.821><0~0~2~4, DangleFruit><751.1127><1340.239><0~0~2~4, DangleFruit><557.5391><1361.37><0~0~2~3, DangleFruit><401.4872><1346.498><0~0~1~4, LightSource><653.2177><997.0483><0.1033816~Environment~-2.844482~314.0444~50~86.60254~1~1~None~0~0, LightSource><650.6665><445.0618><0.1033816~Environment~0~332.5334~50~86.60254~1~1~None~0~0, Vine><811.3817><1355.894><-107.3777~97.8667, Vine><492.6142><1357.658><128~92.88898, Vine><855.4542><1352.652><96~77.24451, Vine><1087.867><1338.186><-110.2222~95.02216, Vine><216.7422><1351.814><226.1334~26.75555, Vine><541.9775><1177.035><226.1334~-7.377777, Vine><1048.89><221.9719><-118.7555~63.02222, Vine><255.2134><227.6225><117.3333~72.97775, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><748.5153><555.1768><0.2062802><1, 
+FadePalette: 5250, 0.7574881, 0.7033814
+MorePalette0: 10, 0.5565219, 0.6028987

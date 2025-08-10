@@ -1,0 +1,5 @@
+Effects: LightRain-0.09279898-30-138.1417, BulletRainFlux-0.02319983-298.2198-44.22916, Lightning-0.5026608-30-30, FairyParticles-0.08506576-291.8563-9.407288, GreenSparks-0.2474641-40-40, 
+PlacedObjects: FairyParticleSettings><450.2881><356.5638><5~8.660254~0~1~1~0~1~2.594244~60.00054~230.2661~625.4498~914.3491~5.566008~30~90.73848~92.13699~0.3033209~0.3022494~1~1~0.5050387~0.5050732~1~0~1~Pixel~LINEAR~SIN_IO~50.03012~0.7010657~0, 
+AmbientSounds: OMNI><am_env-lightwind.ogg><730.5923><484.6712><0.2370692><1, OMNI><am_rain-quietthunder.ogg><729.4527><410.4982><0.4768007><1, OMNI><am_rain-rollingthunder.ogg><726.8913><338.5723><0.3762678><1, OMNI><am_rain-rumbles.ogg><726.6669><265.8682><0.4304007><1, OMNI><so_wat-openflow.ogg><555.9771><482.9774><0.3453336><1.306237, OMNI><so_wat-rainishdrips.ogg><554.3271><407.4448><0.3066691><1, 
+FadePalette: 5251, 0.100532, 0.1005322
+MorePalette0: 10, 0.7037254, 0.7037254

@@ -1,0 +1,5 @@
+Template: LRCA_SettingsTemplate_outsidel
+Clouds: 0.1004831
+PlacedObjects: InsectGroup><1314.472><612.4849><-44.08888~75.82227~0~0~RedSwarmer~0.3531401, LightSource><1468.059><690.3241><0.3584548~EffectColor1~0~100~50~-95.44189~0~1~None~0~0, LightFixture><2325.155><712.7977><RedLight~-246.5017~-124.4889~77, LightFixture><1162.966><428.7737><RedLight~17.32051~-10~17, LightFixture><1514.095><498.1024><RedLight~17.32051~-10~27, LightFixture><660.4739><467.8324><RedLight~17.32051~-10~99, LightSource><15.54095><811.1534><0.4080261~White~1385.956~-781.7777~63.51111~-276.7753~1~0~None~0~0, LightSource><1450.025><622.545><0.2579707~EffectColor1~1.422241~64.4444~-231.6~-187.1753~0~1~None~0~0, LightSource><1493.867><624.0889><0.2579707~EffectColor1~1.422241~64.4444~-231.6~-187.1753~0~1~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+FadePalette: 5253, 0.4483092, 0.4405798
+BackgroundType: atc_lrca_left

@@ -1,0 +1,10 @@
+Template: IRW_SettingsTemplate_root
+Grime: 0.1521736
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+WaterReflectionAlpha: 0
+Effects: NonlethalWater-0.2550726-25.73334-89.02221, FastFloodDrain-1-30-30, 
+PlacedObjects: LightFixture><2568.042><44.17731><RedSubmersible~17.32051~-10~27, LightFixture><3236.77><270.9828><RedSubmersible~17.32051~-10~13, LightFixture><402.7065><344.8898><RedSubmersible~17.32051~-10~70, LightFixture><1648.556><274.9692><RedSubmersible~17.32051~-10~55, LightFixture><992.9193><272.3411><RedSubmersible~29.40948~-4.311127~58, LightFixture><992.5782><450.067><RedSubmersible~17.32051~-10~26, LightFixture><385.6696><609.4578><RedSubmersible~17.32051~-10~38, LightFixture><303.1394><264.5149><RedSubmersible~17.32051~-10~97, LightFixture><3864.733><42.08484><RedSubmersible~17.32051~-10~22, LightFixture><4297.3><184.4737><RedSubmersible~17.32051~-10~82, PlacedWind><1362.213><44.14017><-3.051758E-05~234.1333~2982.578~230.5778~2985.422~0.7111168~-1~Creatures~Horizontal, ShortcutCannon><4300.917><122.8857><-153.8667~-1.911148~4, LightFixture><767.828><508.8572><RedSubmersible~-6.146118~41.19998~66, RectParticleSpawner><4296.065><52.60058><-338.7556~270.4444~-63.11108^210.6666~-96.57788^0.1333313~3~1~10~0~80~5~55~5~0~20~1~False, ParticleVisualCustomizer><3944.659><322.3372><-451.9555~-4.888794~FFFFFF~000000~FFFFFF~000000~-3885.333^-16.3555~Midground~smallKarma-1~False~0~0~0~0~0~0~Basic~0.2510152~0.1, PlayerPushback><4309.833><443.0138><-2934.755~1.155548, 
+AmbientSounds: SPOT><waterGurgleLOOP2.wav><664.6025><278.599><0.8067627><0.7078258><4258.98><160.688><-2975.089><19.40015><0><0.05362469, 
+FadePalette: 5251, 0, 0.0541065, 0.1082125, 0.1545896
+MorePalette0: 10, 0.8038655, 0.7574887, 0.7033817, 0.657005

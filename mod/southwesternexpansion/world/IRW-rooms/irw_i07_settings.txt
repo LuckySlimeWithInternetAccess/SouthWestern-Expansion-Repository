@@ -1,0 +1,14 @@
+Template: IRW_SettingsTemplate_ocean
+CeilingDrips: 0.09806757
+RainIntensity: 0.01835765
+RumbleIntensity: 0
+WaveSpeed: 0.5000271
+WaveLength: 0.9831205
+WaveAmplitude: 0.006344849
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.6492761
+Effects: AboveCloudsView-1-40-40, Fog-1-20-20, DayNight-0.5565217-30-30, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><45.4419><1508.856><0.2579754~Environment~2344.533~-771.8223~219.2558~-324.415~1~1~None~0~0, LightSource><1836.133><1516.422><0.2579754~Environment~2344.533~-771.8223~219.2558~-324.415~1~1~None~0~0, LightSource><38.75556><450.0889><0.2579754~Environment~2344.533~-771.8223~219.2558~-324.415~1~1~None~0~0, LightSource><1878.8><423.6444><0.2579754~Environment~2344.533~-771.8223~219.2558~-324.415~1~1~None~0~0, 
+FadePalette: 5250, 0.7062804, 0.7062802, 0.7062802, 0.7062804
+BackgroundType: atc_irw_rail

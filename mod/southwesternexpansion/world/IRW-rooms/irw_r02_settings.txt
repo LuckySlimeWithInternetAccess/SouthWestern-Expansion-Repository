@@ -1,0 +1,17 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: Rain
+CeilingDrips: 0.2553144
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5001313
+WaveLength: 0.9999343
+WaveAmplitude: 3.928057E-08
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2736714
+EffectColorA: 14
+Effects: SkyAndLightBloom-0.1004833-30-30, TinyDragonFly-0.1777778-251.2-41.42223, RockFlea-0.2396136-242-91.24445, 
+PlacedObjects: ReliableSpear><843.0089><410.5468><, ReliableSpear><1061.13><395.6891><, Vine><1052.417><464.0443><-79.64447~121.3333, Vine><763.2052><473.9431><-181.3333~82.93326, Vine><416.9255><481.9122><147.9112~70.84448, Vine><822.3746><479.6945><68.26672~103.5555, Vine><1534.612><525.7652><278.0445~-50.04443, Vine><1089.967><471.2205><398.9333~57.33325, Vine><2172.43><462.5861><-156.4444~68.71112, Vine><1861.27><474.1111><125.1556~53.06671, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><441.6711><393.0465><0.2371985><1, 
+FadePalette: 5250, 0.7062802, 0.7062802
+MorePalette0: 10, 0.5565219, 0.5565225

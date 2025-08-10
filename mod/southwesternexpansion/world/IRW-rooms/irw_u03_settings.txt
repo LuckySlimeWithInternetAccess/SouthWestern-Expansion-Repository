@@ -1,0 +1,6 @@
+Template: IRW_SettingsTemplate_oceaninside
+RainIntensity: 0.2722224
+RumbleIntensity: 0.3973432
+Effects: Fog-0-40-40, 
+FadePalette: 5251, 0.324638, 0.3091789
+MorePalette0: 10, 0.7033817, 0.7574881

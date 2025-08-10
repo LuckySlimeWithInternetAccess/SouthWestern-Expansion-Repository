@@ -1,0 +1,5 @@
+Template: srt_settingstemplate_maintenance
+PlacedObjects: LightFixture><430.3595><504.5575><RedLight~17.32051~-10~85, LightFixture><161.3658><81.83279><RedLight~17.32051~-10~99, LightFixture><588.3729><355.1931><RedLight~17.32051~-10~84, LightFixture><154.9866><395.4589><RedLight~17.32051~-10~19, LightFixture><1035.583><365.9296><RedLight~17.32051~-10~79, CustomDecal><-82.29601><7.576511><0~770.7664~1366.257~774.3237~1365.546~-1.422917~0~0~0.02319966~1~0~swe_fullscreenrustb~0.4226676~0.765593~0.4226676~0.8115868~0.4226676~0.7424489~0.4226676~0.7965245, 
+AmbientSounds: DIR><am_rain-rumbles.ogg><730.6675><266.0229><0.2448027><1><-30.484><0, 
+FadePalette: 5251, 0.05413271
+MorePalette0: 10, 0.8506563

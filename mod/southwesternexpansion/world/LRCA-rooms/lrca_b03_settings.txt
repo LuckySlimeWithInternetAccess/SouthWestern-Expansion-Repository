@@ -1,0 +1,4 @@
+Template: LRCA_SettingsTemplate_outsider
+PlacedObjects: LightFixture><115.6253><944.6434><RedLight~17.32051~-10~45, LightFixture><233.3096><1411.058><RedLight~17.32051~-10~51, LightSource><788.7541><1608.618><0.3584528~Environment~536.1777~-763.2889~40.75562~-334.3752~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+FadePalette: 5253, 0.8038642, 0.8038648
+BackgroundType: atc_lrca_right

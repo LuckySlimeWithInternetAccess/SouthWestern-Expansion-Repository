@@ -1,0 +1,15 @@
+Template: IRW_SettingsTemplate_outsiderail
+CeilingDrips: 0.337681
+RainIntensity: 0.01545914
+RumbleIntensity: 0
+WaveSpeed: 0.5000014
+WaveLength: 0.9999993
+WaveAmplitude: 5.144428E-17
+SecondWaveLength: 0
+SecondWaveAmplitude: 0
+Clouds: 0.6737412
+Effects: AboveCloudsView-1-40-40, Fog-1-20-20, DayNight-0.5565217-30-30, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><51.73504><1022.985><0.2579714~Environment~2378.667~-787.4667~122.5403~-225.3148~1~1~None~0~0, LightSource><1935.289><1017.277><0.2579714~Environment~2378.667~-787.4667~122.5403~-225.3148~1~1~None~0~0, RedToken><1508.589><426.0578><-29.16971~-84.26768~56.2052~97.46982~0~IRW~~0~0~1~0~0~0~1~0, 
+AmbientSounds: OMNI><am_wat-shoreline.ogg><449.7367><343.1109><0.06714995><1, 
+FadePalette: 5250, 0.6570047, 0.7033816
+BackgroundType: atc_irw_rail

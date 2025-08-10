@@ -1,0 +1,20 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: FloodAndRain
+CeilingDrips: 0.5543478
+RainIntensity: 0.3019323
+RumbleIntensity: 0.4591784
+WaveSpeed: 0.5012402
+WaveLength: 0.9993799
+WaveAmplitude: 0.0008625145
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0.2608696
+RandomItemDensity: 0.08695652
+RandomItemSpearChance: 0.01521732
+Effects: Fog-0.2608696-20-20, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, CustomDecal><629.0648><-16.49202><-14.22919~732.249~114.7032~666.0833~81.97614~18.49792~-528.6135~149.4063~0.03866577~1~0~rustb3~0.3066691~0.7114576~0.2757356~0.6650593~0.3298688~0.6882583~0.2757356~0.7269254, 
+AmbientSounds: OMNI><so_wat-driptap.ogg><92.42084><504.8439><0.2608696><1, OMNI><so_wat-lildrips.ogg><159.2179><233.9168><0.25><1, SPOT><SO_WAT-OpenFlow.ogg><373.0497><503.4785><0.5541062><1><660.8718><117.2563><-58.82202><-42.46645><0><0.2545888, SPOT><SO_WAT-LightFlow.ogg><433.9945><550.4659><0.5><1><663.5056><581.666><-45.31085><-62.37756><0><0.200483, 
+FadePalette: 5251, 0.6212563
+MorePalette0: 37, 0.06956548
+MorePalette1: 5250, 0.1855071
+MorePalette2: 10, 0.6028987

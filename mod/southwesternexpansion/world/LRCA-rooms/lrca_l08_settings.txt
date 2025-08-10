@@ -1,0 +1,5 @@
+Template: LRCA_SettingsTemplate_outsidel
+Clouds: 0.03864753
+PlacedObjects: LightSource><604.1594><1692.788><0.4048316~EffectColor1~0.7111206~119.9111~50~86.60254~0~1~None~0~0, LightSource><604><1820.067><0.4048316~EffectColor1~0.7111206~119.9111~50~86.60254~0~1~None~0~0, LightSource><602.5778><1943.089><0.4048316~EffectColor1~0.7111206~119.9111~50~86.60254~0~1~None~0~0, LightSource><602.5778><2060.422><0.4048316~EffectColor1~0.7111206~119.9111~50~86.60254~0~1~None~0~0, LightFixture><1286.613><1703.807><RedLight~17.32051~-10~72, LightFixture><1342.317><1326.738><RedLight~17.32051~-10~8, LightFixture><1292.762><406.2879><RedLight~17.32051~-10~10, LightSource><13.84742><3094.902><0.4048309~White~1362.489~-766.1333~20.84442~-259.7085~1~0~None~0~0, LightFixture><1296.582><2821.826><RedLight~17.32051~-10~76, LightFixture><1254.524><2566.169><RedLight~17.32051~-10~49, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+FadePalette: 5253, 0.2241548, 0.2473428, 0.2628019, 0.2859903
+BackgroundType: atc_lrca_left

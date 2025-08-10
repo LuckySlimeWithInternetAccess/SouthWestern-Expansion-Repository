@@ -1,0 +1,18 @@
+DangerType: Rain
+CeilingDrips: 0.07753654
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0
+SecondWaveAmplitude: 0
+Clouds: 0.3586957
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+RandomItemDensity: 0
+RandomItemSpearChance: 0
+WaterReflectionAlpha: 1
+PlacedObjects: NoSpearStickZone><631.6113><407.8339><0~172, CustomDecal><161.1132><-34.58508><-73~735~812~735~927~86~-274~149~0~1~0~rust2~0.5760869~0.5434783~0.09782609~0.6739131~0.4673913~0.4456522~0.2826087~0.6521739, BrokenShelterWaterLevel><633.3018><390.9731><, 
+FadePalette: 5251, 0.3043477
+MorePalette0: 10, 0.4560388

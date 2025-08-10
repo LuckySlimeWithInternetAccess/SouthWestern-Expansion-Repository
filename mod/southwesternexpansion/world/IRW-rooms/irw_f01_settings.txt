@@ -1,0 +1,6 @@
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Effects: Fog-0.007729572-20-20, 
+PlacedObjects: KarmaFlower><736.3915><362.2299><0~0~5~7, DataPearl><463.051><165.9766><0~0~0~0~Misc~0, DataPearl><850.6255><349.6905><0~0~0~0~Misc~0, 
+FadePalette: 5251, 0.2086953
+MorePalette0: 10, 0.5565212

@@ -1,0 +1,11 @@
+Template: IRW_SettingsTemplate_ocean
+CeilingDrips: 0.2681158
+RainIntensity: 0.1447581
+RumbleIntensity: 0
+Palette: 29
+EffectColorA: 14
+Effects: FireFlies-0.3710145-669.3334-367.8222, TinyDragonFly-0.4173914-610.3556-320.2222, RockFlea-0.4792272-60-60, 
+PlacedObjects: InsectGroup><1368.589><469.203><98.84445~174.6666~0~0~FireFly~0.3531401, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><435.188><832.1988><0.2038654~Environment~2353.778~-768.2667~10.17773~-177.8854~1~1~None~0~0, LightSource><2368.601><504.9659><0.149759~Environment~-6.103516E-05~186.0444~50~86.60254~1~1~None~0~0, LightSource><2605.311><508.3111><0.149759~Environment~-6.103516E-05~186.0444~50~86.60254~1~1~None~0~0, LightSource><2830.733><538.8889><0.149759~Environment~2.133301~173.9556~50~86.60254~1~1~None~0~0, LightSource><3085.311><503.3333><0.149759~Environment~-6.103516E-05~186.0444~50~86.60254~1~1~None~0~0, 
+AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><840.9515><546.0206><0.4458937><1, OMNI><AM_ENV-Outside.ogg><737.0232><471.8232><0.6314014><1, 
+FadePalette: 5250, 0.8038645, 0.7806765, 0.7652172
+MorePalette0: 10, 0.1004831, 0.1545888, 0.4560394

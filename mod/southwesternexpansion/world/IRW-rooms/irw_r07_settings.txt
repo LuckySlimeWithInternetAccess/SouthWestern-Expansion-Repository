@@ -1,0 +1,7 @@
+Template: IRW_SettingsTemplate_ocean
+CeilingDrips: 0.3299514
+RainIntensity: 0.1679472
+RumbleIntensity: 0.0199031
+Effects: FireFlies-0.3864734-40-40, TinyDragonFly-0.3400965-50-50, RockFlea-0.3632851-60-60, 
+PlacedObjects: ReliableSpear><801.9637><634.7234><, ReliableSpear><692.448><597.8274><, ReliableSpear><1210.495><643.482><, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><121.007><991.0219><0.2038644~Environment~2372.267~-776.0888~5.200012~-185.7531~1~1~None~0~0, LightSource><1843.556><990.4223><0.2038644~Environment~2372.267~-776.0888~5.200012~-185.7531~1~1~None~0~0, 
+FadePalette: 5250, 0.8038648, 0.8038647

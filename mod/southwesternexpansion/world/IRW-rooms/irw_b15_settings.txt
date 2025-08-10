@@ -1,0 +1,16 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: Rain
+CeilingDrips: 0.1471017
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 2.953181E-06
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2241546
+EffectColorA: 14
+Effects: TinyDragonFly-0.1855071-701.3334-351.4667, RockFlea-0.2009662-260.4889-126.0889, SkyAndLightBloom-0.1082127-20-20, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5250, 0.7140096, 0.7140095, 0.7140096, 0.7140096, 0.7140096
+MorePalette0: 10, 0.5565219, 0.5565212, 0.6028993, 0.657005, 0.7033817

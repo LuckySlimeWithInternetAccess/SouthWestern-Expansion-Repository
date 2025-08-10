@@ -1,0 +1,8 @@
+Template: IRW_SettingsTemplate_oceaninside
+CeilingDrips: 0.340338
+RainIntensity: 0.1485503
+RumbleIntensity: 0
+Effects: SkyAndLightBloom-0.14686-40-40, 
+PlacedObjects: LillyPuck><406.046><145.1957><-148.6223~78.22223~2~3, LillyPuck><503.2094><143.2121><15.64441~91.02222~2~3, KarmaFlower><784.3237><206.645><0~0~5~7, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5250, 0.6570047
+MorePalette0: 10, 0.7033817

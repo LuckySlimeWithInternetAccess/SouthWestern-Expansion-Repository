@@ -1,0 +1,9 @@
+Template: IRW_SettingsTemplate_oceaninside
+CeilingDrips: 0.1161837
+RainIntensity: 0.1253626
+RumbleIntensity: 0.04951676
+Clouds: 0.216425
+Effects: SkyAndLightBloom-0.1082128-30-30, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5250, 0.6676327, 0.6676329, 0.6830915, 0.6830922
+MorePalette0: 10, 0.7574881, 0.7342994, 0.6570057, 0.6801937

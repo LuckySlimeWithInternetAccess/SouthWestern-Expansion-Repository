@@ -1,0 +1,12 @@
+Template: IRW_SettingsTemplate_ocean
+DangerType: Rain
+RainIntensity: 0.0442757
+RumbleIntensity: 0
+WaveSpeed: 0.4793611
+WaveLength: 0.7759306
+WaveAmplitude: 0.04548642
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Effects: DayNight-0.7574881-40-40, 
+PlacedObjects: LightFixture><2053.002><727.8319><RedLight~17.32051~-10~65, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><79.96205><889.0989><0.2038644~Environment~2368~-747.6445~49.28885~-223.4419~1~1~None~0~0, LightSource><1571.867><894.0888><0.2038644~Environment~2368~-747.6445~49.28885~-223.4419~1~1~None~0~0, 
+FadePalette: 5250, 0.7062799, 0.6521738

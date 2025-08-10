@@ -1,0 +1,5 @@
+Template: IRW_SettingsTemplate_root
+EffectColorA: 14
+Effects: FastFloodDrain-1-30-30, 
+PlacedObjects: LightFixture><592.5422><547.087><RedSubmersible~17.32051~-10~31, LightFixture><338.6436><709.9521><RedSubmersible~17.32051~-10~70, LightFixture><1108.995><207.5179><RedSubmersible~17.32051~-10~95, LightFixture><855.5667><317.7553><RedSubmersible~17.32051~-10~81, LightFixture><1091.584><427.1204><RedSubmersible~17.32051~-10~76, LightFixture><185.1072><178.734><RedSubmersible~17.32051~-10~24, LightFixture><144.7652><344.5392><RedSubmersible~17.32051~-10~65, LightFixture><142.6445><517.3759><RedSubmersible~17.32051~-10~90, LightFixture><994.9385><128.2957><RedSubmersible~17.32051~-10~18, LightFixture><538.688><198.8243><RedSubmersible~17.32051~-10~51, 
+FadePalette: 10, 0.9043478

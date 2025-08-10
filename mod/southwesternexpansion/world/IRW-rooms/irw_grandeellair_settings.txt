@@ -1,0 +1,15 @@
+Template: IRW_SettingsTemplate_oceaninside
+CeilingDrips: 0.3480673
+RainIntensity: 0.171739
+RumbleIntensity: 0.0958942
+WaveSpeed: 0.501205
+WaveLength: 0.9993975
+WaveAmplitude: 0.0007676939
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.3045893
+Effects: Fog-0.3246375-30-30, LightBurn-0.2705315-20-20, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5251, 0.6028988, 0.5565219, 0.5024155
+MorePalette0: 5250, 0.3091782, 0.3555557, 0.409662
+MorePalette1: 10, 0.6260874, 0.6028993, 0.6260874

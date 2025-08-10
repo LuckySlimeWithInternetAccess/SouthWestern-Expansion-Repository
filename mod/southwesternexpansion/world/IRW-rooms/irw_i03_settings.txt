@@ -1,0 +1,15 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: Rain
+CeilingDrips: 0.07753621
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.4714976
+Grime: 0.03961347
+Effects: Fog-0-40-40, LightBurn-0.1545894-20-20, 
+PlacedObjects: KarmaFlower><492.8724><83.59259><0~0~10~10, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5250, 0.6521739

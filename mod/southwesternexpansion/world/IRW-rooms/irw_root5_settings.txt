@@ -1,0 +1,6 @@
+Template: IRW_SettingsTemplate_root
+WaterReflectionAlpha: 0
+Effects: FastFloodDrain-1-30-30, 
+PlacedObjects: LightFixture><1014.797><272.6003><RedSubmersible~17.32051~-10~63, LightFixture><1258.373><556.0663><RedSubmersible~17.32051~-10~66, LightFixture><729.5012><669.7576><RedSubmersible~17.32051~-10~4, LightFixture><1115.797><673.5688><RedSubmersible~17.32051~-10~19, LightFixture><178.4849><671.2206><RedSubmersible~17.32051~-10~16, LightFixture><442.8952><674.0222><RedSubmersible~17.32051~-10~6, LightFixture><974.2944><30.6694><RedSubmersible~17.32051~-10~40, LightFixture><499.7345><31.57172><RedSubmersible~17.32051~-10~29, LightFixture><145.2984><361.4169><RedSubmersible~17.32051~-10~30, LightFixture><307.3083><30.68019><RedSubmersible~17.32051~-10~80, LightFixture><684.5957><500.5386><RedSubmersible~17.32051~-10~11, 
+AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><451.7924><349.0851><0.5><1><470.8146><326.4184><-22.55533><-27.53311><0><0.1, SPOT><SO_WAT-RunningWater.ogg><828.7869><386.8304><0.5><1><849.9426><330.7415><-26.82202><-26.11093><0><0.1, SPOT><SO_WAT-RunningWater.ogg><646.4515><348.8833><0.5><1><688.2292><327.6388><-27.53308><-22.55536><0><0.1, SPOT><SO_WAT-OpenFlow.ogg><757.7394><493.4259><0.5><1><1122.361><331.3814><-1.933105><81.978><0><0.1, 
+FadePalette: 10, 0.904348

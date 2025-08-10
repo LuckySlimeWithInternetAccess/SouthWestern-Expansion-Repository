@@ -1,0 +1,13 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.3014493
+Grime: 0.03961314
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Effects: Fog-0-40-40, LightBurn-0.1082127-20-20, 
+PlacedObjects: ShelterBhvrSpawnPosition><651.7975><128.8563><, ShelterBhvrNoTriggerZone><149.8298><60.35791><455.2888~163.7333, ShelterBhvrNoTriggerZone><623.6967><178.4875><186.4888~59.91113, ShelterBhvrTriggerZone><633.6673><110.0458><40~40, ShelterBhvrManager><205.2829><309.0733><84.35553~52.84442~True~False~4~False~3~6~20~25~60~120~120~0~False, NoSpearStickZone><475.9316><139.4465><450.8444~110.6667, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5250, 0.7062804
+MorePalette0: 10, 0.3091789

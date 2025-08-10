@@ -1,0 +1,9 @@
+Template: IRW_SettingsTemplate_oceaninside
+RainIntensity: 0.0867147
+RumbleIntensity: 0.04178752
+Clouds: 0.1623187
+Effects: SkyAndLightBloom-0.1004831-20-20, 
+PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><914.9483><334.9482><0.6004835><1.055652><700.7261><410.9482><-48.15533><-40.33313><0><0.1541066, SPOT><SO_WAT-RunningWater.ogg><604.3568><500.8326><0.5><1><446.3124><406.166><-43.17755><-45.31088><0><0.1231882, 
+FadePalette: 5250, 0.6521739
+MorePalette0: 10, 0.657005

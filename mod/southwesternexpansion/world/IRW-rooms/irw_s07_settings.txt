@@ -1,0 +1,8 @@
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0
+Effects: Fog-0-49.24445-125.3333, 
+PlacedObjects: ShelterBhvrSpawnPosition><462.5919><272.6743><, BrokenShelterWaterLevel><340.8717><261.6761><, LightFixture><387.8132><592.3356><RedLight~17.32051~-10~60, LightFixture><79.45947><730.5028><RedLight~17.32051~-10~20, LightFixture><844.5598><388.4568><RedLight~17.32051~-10~65, LightFixture><151.4516><72.19031><RedLight~17.32051~-10~55, LightFixture><541.1113><162.485><RedLight~17.32051~-10~97, 
+AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><797.6002><237.1219><0.5><1><796.0001><689.0394><-60.95544><-88.68866><0><0.1, SPOT><SO_WAT-LightFlow.ogg><295.9451><551.1036><0.5><1><793.5451><101.3133><-1.221924><236.2891><0><0.1, 
+FadePalette: 5251, 0.2086956
+MorePalette0: 10, 0.7574881

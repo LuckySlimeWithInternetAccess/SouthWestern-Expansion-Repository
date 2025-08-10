@@ -1,0 +1,8 @@
+RainIntensity: 0
+RumbleIntensity: 0
+BkgDroneVolume: 0
+BkgDroneNoThreatVolume: 0
+Effects: Fog-0-20-20, 
+PlacedObjects: NoSpearStickZone><223.3939><349.6111><265~0, LightSource><645.0128><418.0076><0.3584555~EffectColor1~-16.35669~82.22437~91.95557~90.86929~0~1~None~0~0, LightSource><640.9593><300.1017><0.3043744~EffectColor1~-82.48645~44.53125~138.8888~0.5581055~0~1~None~0~0, BrokenShelterWaterLevel><216.0704><335.1653><, 
+FadePalette: 5251, 0.3045895
+MorePalette0: 10, 0.6028987

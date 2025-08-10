@@ -1,0 +1,10 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: None
+CeilingDrips: 0.1239133
+RainIntensity: 0.01714988
+RumbleIntensity: 0
+EffectColorA: 10
+Effects: Fog-0-349.9555-94.66666, 
+PlacedObjects: LightFixture><812.007><596.4275><RedLight~17.32051~-10~83, LightFixture><138.3947><326.7362><RedLight~17.32051~-10~26, LightFixture><2102.384><43.46786><RedLight~17.32051~-10~48, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+FadePalette: 5254, 0.857971, 0.8579708
+MorePalette0: 10, 0.5565219, 0.6028987

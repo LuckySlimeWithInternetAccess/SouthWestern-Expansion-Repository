@@ -1,0 +1,6 @@
+Template: LRCA_SettingsTemplate_outsidel
+Clouds: 0.1082123
+PlacedObjects: ReliableSpear><758.3353><648.1524><, ReliableSpear><391.4493><300.9827><, ReliableSpear><518.4791><335.6536><, ReliableSpear><723.9567><308.288><, ReliableSpear><575.8051><597.4807><, LightFixture><1186.824><1250.095><RedLight~17.32051~-10~95, LightSource><20.25098><1557.001><0.402879~White~1363.2~-783.2001~69.20004~-281.0419~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+FadePalette: 5253, 0.4869562, 0.5024154
+MorePalette0: 5255, 0.1236718, 0
+BackgroundType: atc_lrca_left

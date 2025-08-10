@@ -1,0 +1,8 @@
+Template: IRW_SettingsTemplate_oceaninside
+CeilingDrips: 0.4099025
+RainIntensity: 0.1408214
+RumbleIntensity: 0.01086957
+Effects: WaterDepth-0-20-20, 
+AmbientSounds: SPOT><SO_WAT-LightFlow.ogg><776.5448><538.3296><0.5><1.208696><918.4114><405.6185><-12.59973><116.1114><0><0.1000008, 
+FadePalette: 5250, 0.5565217, 0.5024152, 0.4560389, 0.4096618
+MorePalette0: 10, 0.6028993, 0.657005, 0.7033824, 0.7033817

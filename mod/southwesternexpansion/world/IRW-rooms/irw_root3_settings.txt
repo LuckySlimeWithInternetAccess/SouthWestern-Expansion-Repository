@@ -1,0 +1,12 @@
+Template: IRW_SettingsTemplate_root
+WaveSpeed: 0.5076404
+WaveLength: 0.9806638
+WaveAmplitude: 0.00521164
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Grime: 0.1289855
+WaterReflectionAlpha: 0
+Effects: DarkenLights-0.4048308-30.71109-96.13333, FastFloodDrain-1-30-30, 
+PlacedObjects: LightFixture><2120.47><265.7541><RedSubmersible~17.32051~-10~31, LightFixture><280.4804><569.0791><RedSubmersible~17.32051~-10~62, LightFixture><63.95871><556.4874><RedSubmersible~17.32051~-10~94, LightFixture><913.3676><136.1425><RedSubmersible~17.32051~-10~9, LightFixture><1618.366><613.8232><RedSubmersible~17.32051~-10~68, LightFixture><728.9686><357.0221><RedSubmersible~17.32051~-10~53, LightFixture><731.2389><564.0718><RedSubmersible~17.32051~-10~9, LightFixture><173.1131><103.1473><RedSubmersible~17.32051~-10~51, LightFixture><1293.667><403.3927><RedSubmersible~17.32051~-10~2, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><725.2178><491.621><0.5><1><1542.729><159.4877><1.622375><62.06691><0><1, 
+FadePalette: 10, 0.9043478, 0.8502416
