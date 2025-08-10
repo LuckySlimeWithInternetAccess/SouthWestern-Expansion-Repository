@@ -1,0 +1,6 @@
+[ADD]GATE_LRCA_IRW : 3 : 2
+[ADD]GATE_SRT_IRW : 1 : 5
+[ADD]GATE_IRW_FDS : R : R
+[ADD]GATE_LGE_SRT : R : R
+[ADD]GATE_SRT_FDS : Open : Open : multi
+[ADD]GATE_FDS_SRT : Open : Open : multi
