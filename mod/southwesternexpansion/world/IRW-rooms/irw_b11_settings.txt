@@ -1,0 +1,15 @@
+Template: IRW_SettingsTemplate_oceaninside
+DangerType: Rain
+CeilingDrips: 0.1625605
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 3.071685E-18
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.2705314
+Effects: SkyAndLightBloom-0.1082127-20-20, 
+AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><731.6721><494.2338><0.5><1><550.472><216.0338><-97.22205><-84.42201><0><0.3009657, OMNI><AM_ENV-CricketsWnd.ogg><480.7175><458.8151><0.3454106><1, SPOT><SO_WAT-Pour.ogg><635.5822><378.5395><0.5><1><548.9601><2473.273><-64.51086><-61.66644><0><0.2004832, 
+FadePalette: 5250, 0.7140098, 0.7140096, 0.7140096, 0.7140096
+MorePalette0: 10, 0.5565212, 0.5333332, 0.5101451, 0.5024155

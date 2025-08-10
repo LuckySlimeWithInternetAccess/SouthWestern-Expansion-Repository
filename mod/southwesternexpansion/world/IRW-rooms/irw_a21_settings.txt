@@ -1,0 +1,7 @@
+RainIntensity: 0.7026573
+RumbleIntensity: 0.8531401
+Effects: Fog-0-40.62222-133.0667, SunBlock-1-315.8222-125.9556, 
+PlacedObjects: LightFixture><479.6221><836.3462><RedLight~17.32051~-10~3, LightFixture><473.2967><1398.919><RedLight~17.32051~-10~3, LightFixture><591.6991><450.3163><RedLight~17.32051~-10~4, LightFixture><678.8074><168.804><RedLight~17.32051~-10~3, LightFixture><830.729><861.1989><RedLight~17.32051~-10~3, FanLight><791.2733><1053.449><-336.6795~108~39~1~0~0~100~FanLightMask1~0~39~0~1, 
+AmbientSounds: SPOT><so_ind-winfan.ogg><430.6989><290.7711><0.6086956><1.38><795.6989><1052.771><-26.06647><-26.77759><0.06521739><0.1340577, 
+FadePalette: 5251, 0.2065217, 0.1521739
+MorePalette0: 10, 0.8038655, 0.8502416

@@ -1,0 +1,5 @@
+Effects: SunBlock-1-342.1333-92.53333, Fog-0-20-20, 
+PlacedObjects: LightFixture><773.1947><281.2958><RedLight~211.3204~45~4, LightFixture><313.92><306.3167><RedLight~440.3205~124~4, FanLight><145.6062><322.361><79.18713~52.57776~2~1~0~0~26~FanLightMask1~0~40~0~1, LightFixture><268.8262><65.84903><RedLight~17.32051~-10~44, 
+AmbientSounds: SPOT><so_ind-winfan.ogg><370.9599><288.3041><0.6086956><1><150.96><321.3041><-0.06643677><91.48907><0><0.1263285, 
+FadePalette: 5251, 0.2036231
+MorePalette0: 10, 0.7574881

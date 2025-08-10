@@ -1,0 +1,15 @@
+DangerType: Rain
+RainIntensity: 0.5152173
+RumbleIntensity: 0.7173913
+WaveSpeed: 0.4793611
+WaveLength: 0.7759306
+WaveAmplitude: 0.04548642
+SecondWaveLength: 0
+SecondWaveAmplitude: 0
+RandomItemDensity: 0.3630434
+RandomItemSpearChance: 0.03695646
+Effects: Flies-0.08695652-269-98, Beetle-0.1304348-56.3111-62.71111, 
+AmbientSounds: OMNI><so_wat-openflow.ogg><720.3012><310.7279><0.1599028><1.584346, 
+FadePalette: 5251, 0.4512079, 0.4512077
+MorePalette0: 37, 0.2086958, 0.2550726
+MorePalette1: 10, 0.5024155, 0.5024149
