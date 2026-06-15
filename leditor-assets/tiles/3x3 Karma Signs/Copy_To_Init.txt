@@ -1,0 +1,10 @@
+-["3x3 Karma Signs", color(255, 213, 36)]
+[#nm:"3x3 Karma Signs Dead", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["notTrashProp"]]
+[#nm:"3x3 Karma Signs A", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["effectColorA","notTrashProp"]]
+[#nm:"3x3 Karma Signs A Flat", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["effectColorA","notTrashProp"]]
+[#nm:"3x3 Karma Signs A Off", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["effectColorA","notTrashProp"]]
+[#nm:"3x3 Karma Signs B", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["effectColorB","notTrashProp"]]
+[#nm:"3x3 Karma Signs B FLat", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["effectColorB","notTrashProp"]]
+[#nm:"3x3 Karma Signs B Off", #sz:point(3,3), #specs:[1, 1, 1, 1, 1, 1, 1, 1, 1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:10, #ptPos:0, #tags:["effectColorB","notTrashProp"]]
+
+
