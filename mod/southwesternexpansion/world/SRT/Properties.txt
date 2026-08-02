@@ -25,6 +25,7 @@ Subregion: Shaded Rail Terminal
 Subregion: Maintenance Tunnels
 Subregion: Adumbral Sepulcher
 Room Setting Templates: dark, rail, maintenance
+Fireflies: SRT_D01|45, SRT_D02|45, SRT_D06|45, SRT_D08|45, SRT_R05|45
 Room_Attr: SRT_R01: MirosBird-Forbidden,
 Room_Attr: SRT_R02: MirosBird-Forbidden,
 Room_Attr: SRT_R03: MirosBird-Forbidden,

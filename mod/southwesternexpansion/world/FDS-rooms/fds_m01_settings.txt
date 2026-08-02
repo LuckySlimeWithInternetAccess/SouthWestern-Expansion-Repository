@@ -1,0 +1,11 @@
+Template: fds_settingstemplate_maintenance
+RainIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04324574
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0
+Grime: 0.25
+WaterReflectionAlpha: 0.05434782
+PlacedObjects: LightFixture><1218.189><573.8162><RedSubmersible~17.32051~-10~2, LightFixture><465.5476><286.5567><RedSubmersible~17.32051~-10~80, LightFixture><872.0706><318.5629><RedSubmersible~17.32051~-10~94, LightFixture><178.8694><371.9015><RedSubmersible~17.32051~-10~24, LightFixture><1241.031><165.5525><RedSubmersible~17.32051~-10~74, LightFixture><2063.127><103.5954><RedSubmersible~17.32051~-10~76, LightFixture><2036.818><555.8336><RedSubmersible~17.32051~-10~50, LightFixture><1658.391><266.6675><RedSubmersible~1.320496~118~50, StarLemon><1749.734><112.1994><0~0~2~3, 

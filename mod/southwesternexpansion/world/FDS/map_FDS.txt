@@ -1,27 +1,82 @@
-FDS_M01: -306><-117><-316><-116><NONE><Retainment Passages
-FDS_M02: -42><-189><-88><-164><NONE><Retainment Passages
-FDS_M03: 144><-309><36><-284><NONE><Retainment Passages
+FDS_M01: -306><-117><-316><-116><0><Retainment Passages
+FDS_M02: -42><-189><-88><-164><0><Retainment Passages
+FDS_M03: 144><-309><36><-284><0><Retainment Passages
 FDS_S01: 237><-237><140><-164><1><
 GATE_FDS_SRT: -132><-3><-148><-42><1><
-FDS_Pipe01: 57><-486><-22><-362><><
+FDS_Pipe01: 57><-486><-22><-362><0><
 GATE_SRT_FDS: -6177><21><-4178><-26><1><
-FDS_Pipe02: -129><-486><-146><-362><><
-FDS_Pipe03: -471><-510><-478><-378><NONE><
-FDS_M04: -591><-141><-454><-132><Retainment Passages><
-FDS_M05: -891><-324><-706><-334><NONE><Retainment Passages
-FDS_Pipe04: -813><-555><-602><-408><><
+FDS_Pipe02: -129><-486><-146><-362><0><
+FDS_Pipe03: -471><-510><-478><-378><0><
+FDS_M04: -591><-141><-454><-132><0><Retainment Passages
+FDS_M05: -891><-324><-706><-334><0><Retainment Passages
+FDS_Pipe04: -813><-555><-602><-408><0><
 FDS_M06: -969><-528><-706><-390><1><Retainment Passages
-FDS_M07: -1155><-219><-830><-184><Retainment Passages><
-FDS_F01: -1155><-345><-830><-268><NONE><Retainment Passages
-FDS_M08: -1419><-225><-1058><-188><NONE><Retainment Passages
-FDS_Pipe05: -999><-591><-726><-432><><
-FDS_Pipe06: -1341><-588><-1058><-430><NONE><
+FDS_M07: -1155><-219><-830><-184><0><Retainment Passages
+FDS_F01: -1155><-345><-830><-268><0><Retainment Passages
+FDS_M08: -1419><-225><-1058><-188><0><Retainment Passages
+FDS_Pipe05: -999><-591><-726><-432><0><
+FDS_Pipe06: -1341><-588><-1058><-430><0><
 FDS_M09: -1500><-174><-1060><-154><1><Retainment Passages
-FDS_S02: -1413><-132><-948><-104><NONE><
-FDS_D01: -1683><-573><-1182><-420><><
+FDS_S02: -1413><-132><-948><-104><0><
+FDS_D01: -1683><-573><-1182><-420><0><
+FDS_Pipe07: -2103><-588><-1618><-430><0><
+FDS_M10: -1839><-258><-1390><-210><0><Retainment Passages
+FDS_M11: -1764><-174><-1288><-154><1><Retainment Passages
+FDS_M12: -2259><-234><-1618><-194><0><Retainment Passages
+FDS_D02: -2517><-417><-1738><-436><1><Culvert Basin
+FDS_D03: -2178><-186><-1616><-162><1><Retainment Passages
+FDS_Pipe08: -2331><-309><-1614><-244><1><
+FDS_Pipe09: -2736><-672><-1988><-486><0><Culvert Basin
+FDS_Pipe10: -2754><-366><-1948><-282><0><Culvert Basin
+FDS_D04: -2517><-123><-1738><-120><1><Retainment Passages
+FDS_M13: -2700><-162><-1860><-186><1><Retainment Passages
+FDS_D05: -3105><-393><-2274><-500><1><Culvert Basin
+FDS_M14: -2613><-234><-1854><-194><0><Retainment Passages
+FDS_F02: -3501><-99><-2394><-104><1><
+FDS_D06: -3507><-675><-2398><-488><1><Culvert Basin
+FDS_D07: -3507><-333><-2398><-260><1><Culvert Basin
+FDS_D08: -3693><-513><-2522><-500><1><Culvert Basin
+FDS_D09: -4113><-675><-2958><-488><1><Culvert Basin
+FDS_S03: -3972><-609><-2652><-424><0><
+FDS_M15: -4176><-774><-2844><-594><0><
+FDS_WECGATE: -4362><-828><-2968><-594><0><
+FDS_D10: -4611><-654><-3186><-474><1><Culvert Basin
+FDS_D11: -5109><-654><-3622><-474><1><Culvert Basin
+FDS_D12: -4035><-333><-2854><-260><1><Culvert Basin
+FDS_D13: -4347><-273><-2958><-260><1><Culvert Basin
+FDS_ScavShop01: -4539><-333><-3088><-260><1><Culvert Basin
+FDS_Pipe11: -5607><-585><-3850><-428><1><
+FDS_I01: -6027><-597><-4182><-476><1><
+FDS_M16: -4443><-15><-3022><-48><1><Retainment Passages
+FDS_M17: -4785><-15><-3354><-48><1><Retainment Passages
+FDS_S04: -4821><-81><-3220><-70><0><
+FDS_M18: -5205><24><-3582><-22><1><Retainment Passages
+FDS_ScavToll: -5625><-15><-3914><-48><1><Retainment Passages
+FDS_M19: -5976><-15><-4044><-48><1><Retainment Passages
+FDS_M20: -6189><-135><-4238><-128><1><Retainment Passages
+FDS_I02: -6369><-564><-4306><-414><1><
+FDS_I03: -6453><-189><-4362><-164><1><Retainment Passages
+FDS_I04: -6438><-306><-4352><-242><1><Retainment Passages
+FDS_I05: -6858><-444><-4788><-418><1><
+FDS_S05: -6498><-462><-4350><-314><1><
+FDS_I06: -6858><-75><-4780><-172><1><
+FDS_I07: -6453><-72><-4362><-86><1><Retainment Passages
+FDS_I08: -7011><231><-4734><74><1><
+GATE_FDS_LGE: -6996><408><-4720><236><0><
+FDS_M21: -4548><-921><-3092><-696><0><
+FDS_S06: -4659><-969><-3124><-652><1><
+FDS_Pipe12: -4527><-1104><-3078><-774><0><
+FDS_W01: -4614><-1221><-3406><-852><0><Water Evacuation Channel
+FDS_W02: -5454><-1221><-3862><-852><0><Water Evacuation Channel
+FDS_W03: -6060><-1221><-4214><-852><0><Water Evacuation Channel
+FDS_Pipe13: -6147><-930><-4172><-778><0><
+FDS_I09: -7062><-813><-4778><-664><1><
+FDS_W04: -3540><-1221><-2742><-852><0><Water Evacuation Channel
+GATE_IRW_FDS: 3237><-1053><2098><-746><0><
+FDS_I10: -6858><-1125><-4776><-834><1><
+FDS_W05: -6900><-1221><-4982><-852><0><Water Evacuation Channel
+FDS_Pipe14: -6507><-1158><-4398><-810><2><
 OffScreenDen_FDS: -1392><489><-992><316><0><
-FDS_Pipe07: -2103><-588><-1618><-430><><
-FDS_M10: -1839><-258><-1390><-210><><Retainment Passages
 Connection: FDS_M01,GATE_FDS_SRT,101,28,17,6,1,3
 Connection: FDS_M01,FDS_M04,8,18,51,26,2,0
 Connection: FDS_M01,FDS_M02,103,5,8,29,0,2
@@ -29,6 +84,7 @@ Connection: FDS_M02,FDS_M03,51,8,8,68,0,2
 Connection: FDS_M03,FDS_S01,47,62,9,2,0,2
 Connection: FDS_M03,FDS_Pipe01,29,6,50,29,2,0
 Connection: FDS_Pipe01,FDS_Pipe02,8,32,51,32,2,0
+Connection: GATE_SRT_FDS,FDS_M19,52,10,8,21,0,2
 Connection: FDS_Pipe02,FDS_Pipe03,8,5,155,13,2,0
 Connection: FDS_Pipe03,FDS_M05,8,28,101,6,2,0
 Connection: FDS_Pipe03,FDS_Pipe04,12,14,50,29,2,0
@@ -43,5 +99,71 @@ Connection: FDS_M08,FDS_M09,60,28,51,11,2,0
 Connection: FDS_M08,FDS_M10,9,9,154,20,2,0
 Connection: FDS_Pipe05,FDS_Pipe06,8,16,153,15,2,0
 Connection: FDS_Pipe06,FDS_D01,10,17,51,12,2,0
+Connection: FDS_M09,FDS_M11,9,25,103,25,2,0
 Connection: FDS_M09,FDS_S02,46,25,4,5,0,3
 Connection: FDS_D01,FDS_Pipe07,16,19,205,17,1,0
+Connection: FDS_Pipe07,FDS_D02,16,9,49,12,2,0
+Connection: FDS_M10,FDS_M12,9,18,102,10,2,0
+Connection: FDS_M11,FDS_D03,8,23,154,27,2,0
+Connection: FDS_M12,FDS_D02,10,29,43,142,2,1
+Connection: FDS_M12,FDS_M14,19,12,102,12,2,0
+Connection: FDS_D02,FDS_M13,7,135,51,10,2,0
+Connection: FDS_D02,FDS_Pipe08,50,103,8,7,0,2
+Connection: FDS_D02,FDS_Pipe10,8,97,102,20,2,0
+Connection: FDS_D02,FDS_Pipe09,18,13,143,24,3,1
+Connection: FDS_D03,FDS_D04,9,29,51,8,2,0
+Connection: FDS_D03,FDS_Pipe08,19,9,18,27,3,1
+Connection: FDS_Pipe09,FDS_D05,12,23,146,30,2,0
+Connection: FDS_Pipe10,FDS_D05,8,26,165,135,2,0
+Connection: FDS_D04,FDS_M13,8,24,40,53,2,1
+Connection: FDS_M13,FDS_D05,9,47,196,204,2,0
+Connection: FDS_D05,FDS_F02,11,206,51,8,2,0
+Connection: FDS_D05,FDS_M14,194,171,8,18,0,2
+Connection: FDS_D05,FDS_D07,9,136,51,16,2,0
+Connection: FDS_D05,FDS_D06,9,26,51,20,2,0
+Connection: FDS_D06,FDS_D08,8,16,51,22,2,0
+Connection: FDS_D07,FDS_D08,8,20,51,140,2,0
+Connection: FDS_D08,FDS_D12,8,138,155,18,2,0
+Connection: FDS_D08,FDS_D09,8,28,207,22,2,0
+Connection: FDS_D09,FDS_S03,148,29,2,7,0,3
+Connection: FDS_D09,FDS_M15,83,32,20,66,2,1
+Connection: FDS_D09,FDS_D10,8,18,104,11,2,0
+Connection: FDS_M15,FDS_WECGATE,8,13,51,13,2,0
+Connection: FDS_WECGATE,FDS_M21,8,15,51,66,2,0
+Connection: FDS_D10,FDS_D11,7,18,207,18,2,0
+Connection: FDS_D11,FDS_Pipe11,8,29,103,6,2,0
+Connection: FDS_D12,FDS_D13,14,31,48,31,2,0
+Connection: FDS_D13,FDS_M16,11,67,38,10,2,3
+Connection: FDS_D13,FDS_ScavShop01,7,16,55,16,2,0
+Connection: FDS_Pipe11,FDS_I01,8,32,153,56,2,0
+Connection: FDS_I01,FDS_I02,12,47,51,16,2,0
+Connection: FDS_I01,FDS_Pipe13,47,11,42,144,3,1
+Connection: FDS_M16,FDS_M17,8,23,155,23,2,0
+Connection: FDS_M17,FDS_M18,8,21,102,8,2,0
+Connection: FDS_M17,FDS_S04,80,7,2,9,3,1
+Connection: FDS_M18,FDS_ScavToll,9,8,155,21,2,0
+Connection: FDS_ScavToll,FDS_M19,8,23,51,23,2,0
+Connection: FDS_M19,FDS_M20,7,7,95,29,2,0
+Connection: FDS_M20,FDS_I07,8,30,51,9,2,0
+Connection: FDS_M20,FDS_I03,7,9,51,27,2,0
+Connection: FDS_I02,FDS_I05,9,19,193,21,2,0
+Connection: FDS_I03,FDS_I07,10,26,15,9,1,2
+Connection: FDS_I03,FDS_I04,47,12,42,26,3,1
+Connection: FDS_I04,FDS_I05,8,8,205,96,2,0
+Connection: FDS_I05,FDS_I06,80,107,76,20,1,3
+Connection: FDS_I05,FDS_S05,205,54,9,2,0,2
+Connection: FDS_I05,FDS_I09,43,19,38,112,3,1
+Connection: FDS_I06,FDS_I08,39,116,16,6,2,2
+Connection: FDS_I06,FDS_I07,177,65,8,22,0,2
+Connection: FDS_I08,GATE_FDS_LGE,17,70,10,11,1,3
+Connection: FDS_M21,FDS_S06,9,24,9,2,2,0
+Connection: FDS_M21,FDS_Pipe12,33,9,26,29,3,1
+Connection: FDS_Pipe12,FDS_W01,36,8,200,28,3,1
+Connection: FDS_W01,FDS_W02,21,13,211,13,2,0
+Connection: FDS_W01,FDS_W04,314,13,20,13,0,2
+Connection: FDS_W02,FDS_W03,16,13,158,13,2,0
+Connection: FDS_W03,FDS_Pipe13,84,28,63,14,1,3
+Connection: FDS_W03,FDS_W05,21,13,357,13,2,0
+Connection: FDS_I09,FDS_I10,39,9,38,74,3,1
+Connection: FDS_I10,FDS_Pipe14,178,21,8,9,0,2
+Connection: FDS_W05,FDS_Pipe14,339,28,47,20,1,3

@@ -1,0 +1,7 @@
+Template: lge_settingstemplate_underhang
+RainIntensity: 0
+RumbleIntensity: 0.5
+PlacedObjects: LightFixture><1873.708><753.0682><RedLight~17.32051~-10~94, LightFixture><120.8033><431.9658><RedLight~17.32051~-10~3, SpinningFan><1570.636><812.9108><246.8596~-241.0381~1~0.151403~1, SpinningFan><1489><813><245.8627~-311.0352~0.7499737~0.151403~1, ColoredSparks><1231.136><586.2959><0.2696394~0.3341323~1~0.5~0.7273546~0~0~0.00732356~0~0.09633139~0.25~0.7045951~0123, 
+AmbientSounds: DIR><am_win-howlingwnd.ogg><744.7101><320.054><0.4021739><1><90.19099><0, SPOT><am_win-howlingwnd.ogg><493.4489><403.2708><0.6086956><1><2197.516><208.1382><-290.3553><26.64465><0><0.7195653, SPOT><so_ind-winfan.ogg><726.3><217.7542><0.6521739><1.273913><1570.4><813.1719><-1.355347><-60.35535><0><0.2086958, SPOT><so_ind-winfan.ogg><737.5737><83.15564><0.6195652><0.8630434><1488.591><815.1284><0.6446533><-62.35535><0><0.1869567, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>bm_lge_underhang<eA>vol<eB>0.9565217<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>618.3914<tB>355.8586<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB>, 
+FadePalette: 5259, 0.09782609, 0.05434782

@@ -1,0 +1,5 @@
+Template: fds_settingstemplate_maintenance
+DangerType: Thunder
+Effects: ElectricDeath-0.6086956-313-82, Lightning-0.5543478-30-30, RainSiren-0.6573261-831.8531-30.75555-fadein:0-songname:SWE_RainSiren1-looping:False, 
+PlacedObjects: LightFixture><196.0672><366.9188><RedSubmersible~17.32051~-10~74, LightFixture><346.1066><1395.15><RedSubmersible~17.32051~-10~97, LightFixture><214.4424><804.9453><RedSubmersible~17.32051~-10~27, LightFixture><250.2456><1352.8><RedSubmersible~17.32051~-10~0, LightFixture><493.4398><722.9369><RedSubmersible~17.32051~-10~59, LightFixture><339.4438><123.9506><RedSubmersible~17.32051~-10~79, 
+FadePalette: 16, 0.3586957, 0.326087

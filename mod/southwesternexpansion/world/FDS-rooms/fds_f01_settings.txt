@@ -1,0 +1,3 @@
+Template: fds_settingstemplate_maintenance
+EffectColorB: 15
+PlacedObjects: LightFixture><595.0299><634.6447><RedSubmersible~17.32051~-10~35, LightFixture><609.1681><150.0496><RedSubmersible~-442.2816~-26.35556~85, LightFixture><621.5065><407.1726><RedSubmersible~17.32051~-10~15, LightFixture><201.7199><574.2539><RedSubmersible~17.32051~-10~93, LightFixture><990.7896><449.2647><RedSubmersible~17.32051~-10~88, LightSource><464.3358><413.1311><1~EffectColor2~93.91248~82.93329~-269.4448~156.2914~0~0~None~0~0, LightSource><462.8891><413.5466><0.2266759~EffectColor2~79.68335~67.28894~-53.87292~97.2692~0~1~None~0~0, KarmaFlower><462.3544><413.8611><111.699~33.42221~5~7, 

@@ -1,0 +1,3 @@
+Template: fds_settingstemplate_maintenance
+Effects: WaterViscosity-0.2065217-30-30, DirtyWater-0.3586957-40-40, 
+PlacedObjects: LightFixture><467.7965><63.45078><RedSubmersible~17.32051~-10~47, LightFixture><174.0605><325.5279><RedSubmersible~17.32051~-10~52, LightFixture><637.3495><517.9492><RedSubmersible~17.32051~-10~55, LightFixture><1032.822><367.1046><RedSubmersible~17.32051~-10~69, 

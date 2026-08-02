@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+CeilingDrips: 0.5978261
+RainIntensity: 0
+RumbleIntensity: 0.1521739
+Clouds: 0.75
+Grime: 0.1521739
+Palette: 5260
+Effects: FWFog-0.75-20-20, RainSiren-0.6086956-296-29-looping:False-songname:SWE_RainSiren1dw-fadein:0, 
+AmbientSounds: OMNI><am_win-medwind.ogg><601.9079><512.1227><0.05434782><1, OMNI><am_env-wallhum.ogg><426.0505><511.764><0.2065217><1, OMNI><am_env-natwind.ogg><775.6738><511.6511><0.1521739><1, 
+FadePalette: 10, 0.5

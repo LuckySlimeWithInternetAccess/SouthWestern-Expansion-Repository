@@ -1,6 +1,10 @@
 [ADD]GATE_LRCA_IRW : 3 : 2
 [ADD]GATE_SRT_IRW : 1 : 5
-[ADD]GATE_IRW_FDS : R : R
-[ADD]GATE_LGE_SRT : R : R
+[ADD]GATE_IRW_FDS : CommsMark : CommsMark
+[ADD]GATE_LGE_SRT : CommsMark : CommsMark
 [ADD]GATE_SRT_FDS : Open : Open : multi
 [ADD]GATE_FDS_SRT : Open : Open : multi
+[ADD]FDS_WECGATE : Open : Open : mulit
+[ADD]GATE_FDS_LGE : 5 : 1
+[ADD]GATE_EGP_LGE : CommsMark : CommsMark
+[ADD]GATE_LGE_UGE : 1 : 1

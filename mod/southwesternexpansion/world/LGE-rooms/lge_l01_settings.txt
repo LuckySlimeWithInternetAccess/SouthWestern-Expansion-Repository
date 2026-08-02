@@ -1,0 +1,11 @@
+RumbleIntensity: 0.8043478
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04956361
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5
+Grime: 0.1086956
+PlacedObjects: LightFixture><508.1499><1016.01><RedSubmersible~17.32051~-10~42, LightFixture><90.20171><1167.234><RedSubmersible~17.32051~-10~28, LightFixture><874.8911><390.0887><RedSubmersible~17.32051~-10~26, LightFixture><99.4231><305.0454><RedSubmersible~17.32051~-10~40, LightFixture><13.46713><2421.993><RedSubmersible~17.32051~-10~0, LightFixture><871.9351><2707.693><RedSubmersible~17.32051~-10~70, LightFixture><811.7587><2582.926><RedSubmersible~17.32051~-10~85, LightFixture><89.08585><2706.924><RedSubmersible~17.32051~-10~99, LightFixture><970.9256><1798.011><RedSubmersible~17.32051~-10~94, ReliableSpear><680.2366><1178.98><, ReliableSpear><161.9499><1162.821><, DataPearl><617.4963><2866.603><0~0~0~0~Misc~0, SlimeMold><839.0284><2707.782><0~0~2~3~2<lc>0, SlimeMold><806.0033><2692.989><0~0~2~3~2<lc>0, SlimeMold><784.8739><2690.293><0~0~2~3~2<lc>0, SlimeMold><825.2545><2692.349><0~0~2~3~2<lc>0, CosmeticSlimeMold><819.1874><2695.916><-54.78229~57.33334, 
+AmbientSounds: SPOT><weird deep hole.wav><10.68451><139.1728><0.3804348><1><472.0468><14.14733><-157.3553><164.6447><0.1413043><0.4260871, SPOT><am_env-natwind.ogg><191.9867><138.0504><0.4673913><1><456.5743><595.5786><-143.3553><-115.3553><0><0.2847827, SPOT><am_env-natwind.ogg><10.45636><257.1952><0.4021739><1><474.4886><1411.094><-199.3553><-187.3553><0><0.2304349, SPOT><am_env-natwind.ogg><717.4343><460.9389><0.423913><1><480.4502><2005.919><-149.3553><-127.3553><0><0.2195653, DIR><am_ind-superstructure.ogg><748.41><457.6301><0.05434782><1><2.321531><0, 
+FadePalette: 5259, 0.4562613, 0.5026607, 0.5567934, 0.603193

@@ -1,0 +1,10 @@
+DangerType: None
+CeilingDrips: 0
+RainIntensity: 0
+RumbleIntensity: 0
+Clouds: 0.1086956
+Palette: 28
+Effects: LightRain-0-18-135, BulletRain-0-288-124, RedSwarmer-0-291-65, Flies-0-289-14, TinyDragonFly-0-557-12, FWFog-0.3586957-554-75, 
+PlacedObjects: ColoredSSFuses><-122.7938><-33.19513><0.9999695~204~5^8~4CFFFF~FF6600~1~0, 
+AmbientSounds: OMNI><am_env-wallhum.ogg><823.7045><438.3052><0.3043478><1, SPOT><am_ind-deephum.ogg><114.6047><14.11255><0.4673913><1><314.6047><47.11255><-87.35535><-0.3553467><0><0.1, OMNI><so_wat-openflow.ogg><462.1996><437.9879><0><1, OMNI><so_wat-rainishdrips.ogg><638.3973><434.1147><0><1, DIR><am_ind-superstructure.ogg><602.6927><196.4465><0.3043478><1><-80.99895><0, SPOT><so_sfx-datatrans2.ogg><302.4134><12.18027><0.5434783><1><-75.58661><47.18027><-8.355347><-85.35535><0><0.1652175, 
+FadePalette: 10, 0.4021739

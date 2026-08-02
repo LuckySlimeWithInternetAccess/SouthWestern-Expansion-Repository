@@ -1,0 +1,2 @@
+Template: fds_settingstemplate_maintenance
+PlacedObjects: LightFixture><902.0574><652.0592><RedSubmersible~17.32051~-10~83, LightFixture><670.7961><79.56919><RedSubmersible~17.32051~-10~13, LightFixture><158.9165><390.9092><RedSubmersible~17.32051~-10~15, LightFixture><265.41><363.7574><RedSubmersible~17.32051~-10~65, LightFixture><358.4429><121.4676><RedSubmersible~17.32051~-10~79, LightFixture><1014.723><329.618><RedSubmersible~17.32051~-10~11, LightFixture><549.26><540.7838><RedSubmersible~17.32051~-10~53, 

@@ -1,0 +1,1 @@
+PlacedObjects: LightFixture><1022.877><611.9077><RedSubmersible~17.32051~-10~97, LightFixture><564.8233><690.6564><RedSubmersible~17.32051~-10~66, LightFixture><572.8461><232.6222><RedSubmersible~17.32051~-10~81, LightFixture><962.0995><421.9235><RedSubmersible~17.32051~-10~95, LightFixture><178.9133><184.5698><RedSubmersible~17.32051~-10~23, 

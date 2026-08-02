@@ -1,0 +1,2 @@
+EffectColorB: 15
+PlacedObjects: LightFixture><797.5836><429.639><RedSubmersible~17.32051~-10~71, LightFixture><1020.558><165.6942><RedSubmersible~17.32051~-10~76, LightSource><348.4924><375.6999><1~EffectColor2~174~54~50~86.60254~0~0~None~0~0, LightSource><348.4473><375.033><0.2065217~EffectColor2~85~18~122~-14.39746~0~1~None~0~0, KarmaFlower><367.0605><376.8094><0~0~5~7, StarLemon><565.6967><383.7137><0~0~2~3, StarLemon><806.4124><348.5702><0~0~2~3, 

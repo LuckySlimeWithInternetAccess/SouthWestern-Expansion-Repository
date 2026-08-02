@@ -1,0 +1,11 @@
+Template: NONE
+DangerType: None
+RainIntensity: 0
+RumbleIntensity: 0.5
+Clouds: 0.75
+Grime: 0.1086956
+Palette: 16
+EffectColorB: 5
+Effects: ElectricDeath-0.2065217-19-131, Lightning-1-275-133, FWFog-0.8043478-18-75, ReplaceEffectColorA-0-272-20-Color-1-0.5-0.1521739, RainSiren-0.8586956-535-21-fadein:0-songname:SWE_RainSiren1-looping:False, FireFlies-0.1195652-538-148, LightningBugsB-0.173913-527-202, 
+PlacedObjects: CommonGateData><563.5681><346.6667><100~50~False~False~False~False~False~False~False~True~0.06521673~1~1, ElectricGateData><560.3866><11.33527><100~50~True~False~False~True~True~True~True~False~0~1~False~0~1~0.5, LightFixture><822.395><212.1702><RedLight~17.32051~-10~49, LightFixture><812.5286><480.8026><RedLight~17.32051~-10~58, LightFixture><140.3755><328.596><RedLight~17.32051~-10~22, SpinningFan><289.533><511.1746><97~-132~1~0.1369775~1, SpinningFan><210.7505><511.8914><97~-132~0.8260869~0.1369775~1, 
+AmbientSounds: OMNI><am_env-wallhum.ogg><599.8006><578.7656><0.3608017><1, OMNI><am_ind-superstructure.ogg><426.8242><578.9357><0.4565217><1, OMNI><am_rain-rumbles.ogg><609.45><504.4992><0.3043478><1, OMNI><am_win-medwind.ogg><431.5999><503.5768><0.3043478><1, SPOT><am_ind-deephum.ogg><157.415><172.0689><0.6195652><1><122.5201><356.3214><145.6447><-13.35535><0><0.1978262, SPOT><am_env-wallhum.ogg><338.3577><165.5815><0.7173913><1><913.1481><243.0641><-98.35535><73.64465><0><0.2086958, SPOT><so_ind-mechhum03.ogg><529.3004><181.0124><0.4782609><1><922.228><448.3609><33.64465><-109.3553><0><0.1652175, SPOT><so_ind-winfan.ogg><178.8697><283.8398><0.7065217><1><209.8696><512.8398><0.6446533><-46.35535><0><0.1978262, SPOT><so_ind-winfan.ogg><691.1426><221.3313><0.75><1.117391><287.6261><513.7162><2.644653><-49.35535><0><0.2195653, 

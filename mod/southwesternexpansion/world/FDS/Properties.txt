@@ -5,7 +5,7 @@ batDepleteCyclesMin: 2
 batDepleteCyclesMax: 7
 batDepleteCyclesMaxIfLessThanTwoLeft: 3
 batDepleteCyclesMaxIfLessThanFiveLeft: 4
-batsPerActiveSwarmRoom: 12
+batsPerActiveSwarmRoom: 8
 batsPerInactiveSwarmRoom: 3
 overseersSpawnChance: 0.85
 overseersMin: 0
@@ -16,6 +16,14 @@ fireflyColor: 0.22, 1, 0.24
 playerGuideOverseerSpawnChance: 1
 guideColor: 0.9, 0.6, 0.03
 pupSpawnChance: 0
+scavMainTradeItem: Lantern-1, FlareBomb-0.33
+scavScoreItems: Lantern-8, GlowWeed-5, DataPearl-1
+scavTreasuryItems: Lantern-0.33, Spear-1, ExplosiveSpear-0.125, ScavengerBomb-0.08, DataPearl-0.1
+scavGearItems: Lantern-1, Spear-0.95, Rock-0.33, Rock-0.45, FlareBomb-0.5
+Subreigon: Culvert Basin
 Subregion: Retainment Passages
 Subregion: Water Evacuation Channel
 Room Setting Templates: drainage, maintenance, WEC
+Fireflies: FDS_D03|45, FDS_D04|45
+Room_Attr: FDS_M18: Scavenger-Avoid,ScavengerElite-Forbidden,
+Room_Attr: FDS_ScavToll: Scavenger-Like,ScavengerElite-Stay,

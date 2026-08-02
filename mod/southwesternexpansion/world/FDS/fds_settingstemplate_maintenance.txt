@@ -1,0 +1,21 @@
+DangerType: Flood
+CeilingDrips: 0.6086956
+RainIntensity: 0
+RumbleIntensity: 0.2010641
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04324574
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0
+Grime: 0.25
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 0.05434782
+Palette: 5259
+EffectColorA: 0
+EffectColorB: 5
+Effects: RainSiren-0.7065217-892-52-fadein:0-songname:SWE_RainSiren3-looping:False, Moth-0.1521739-20-20, LightningBugsB-0.173913-284-21, FWFog-0.5-38-93, ReplaceEffectColorA-0-537-146-Color-1-0.5-0.1521739, 
+AmbientSounds: OMNI><am_env-wallhum.ogg><457.0754><412.0974><0.25><1, OMNI><am_env-subterr.ogg><450.8><336.7484><0.3586957><1, OMNI><am_win-subwnd.ogg><369.0361><489.9467><0.3043478><1, OMNI><am_ind-utility01.ogg><274.184><325.9217><0.25><1, OMNI><am_ind-warehouse01.ogg><271.3137><412.6774><0.25><1, OMNI><so_wat-lildrips.ogg><458.6941><251.9518><0.2065217><1, OMNI><so_ind-humm.ogg><271.8896><245.1068><0.2065217><1, 

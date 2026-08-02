@@ -1,0 +1,4 @@
+Template: lge_settingstemplate_underhang
+Effects: ElectricDeath-0-21-134, 
+PlacedObjects: LightFixture><185.1677><48.31769><RedLight~17.32051~-10~85, 
+AmbientSounds: OMNI><am_rain-rumbles.ogg><484.5506><592.7657><0.2065217><1, 

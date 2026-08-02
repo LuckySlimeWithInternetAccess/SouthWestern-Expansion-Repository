@@ -1,0 +1,13 @@
+Template: NONE
+RainIntensity: 0
+RumbleIntensity: 0.4565217
+Clouds: 0.75
+Grime: 0.1086956
+WaterReflectionAlpha: 0
+Palette: 16
+EffectColorA: 6
+EffectColorB: 5
+Effects: ElectricDeath-0.1086956-10-124, Lightning-0.2065217-279-126, Moth-0.2826087-20-20, LightningBugsB-0.1521739-21-69, FireFlies-0.08695652-276-69, FWFog-0.7065217-285-24, RainSiren-0.6086956-540-178-songname:SWE_RainSiren1-looping:False-fadein:0, 
+PlacedObjects: LightFixture><114.2646><397.6995><RedLight~17.32051~-10~29, LightFixture><640.1164><638.3512><RedLight~17.32051~-10~58, LightFixture><509.0507><168.484><RedLight~17.32051~-10~33, LightFixture><2282.698><255.693><RedLight~17.32051~-10~36, 
+AmbientSounds: SPOT><am_ind-deephum.ogg><126.3853><16.58618><0.6413044><1><97.38525><369.5862><131.6447><-9.355347><0><0.3826088, OMNI><am_env-wallhum.ogg><440.5455><497.5552><0.3608017><1, OMNI><am_win-medwind.ogg><630.9462><500.2891><0.3043478><1, SPOT><am_ind-superstructure.ogg><133.0784><139.066><0.2608696><1><-188.9216><377.066><1181.645><-38.35535><0><1, SPOT><so_ind-mechhum03.ogg><316.4377><14.43109><0.4673913><1><507.4377><88.43109><-28.35535><144.6447><0><0.1760871, SPOT><am_env-wallhum.ogg><505.8945><11.08005><0.6413044><1><568.8945><573.0801><70.64465><-187.3553><0><0.2413045, DIR><am_rain-rumbles.ogg><709.4372><267.3204><0.2065217><1><-90><0.1847826, 
+FadePalette: 5260, 0.05434782, 0.1521739, 0.3043478

@@ -1,0 +1,2 @@
+Effects: ElectricDeath-0-24-130, 
+PlacedObjects: LightFixture><49.40533><186.2686><RedLight~17.32051~-10~55, 

@@ -1,0 +1,21 @@
+DangerType: Thunder
+CeilingDrips: 0.5
+RainIntensity: 0
+RumbleIntensity: 0.5
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.04956361
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.5
+Grime: 0.1086956
+BkgDroneVolume: 0.3
+BkgDroneNoThreatVolume: 1
+RandomItemDensity: 0.5
+RandomItemSpearChance: 0.2
+WaterReflectionAlpha: 1
+Palette: 16
+EffectColorA: 0
+EffectColorB: 5
+Effects: RainSiren-0.9021739-573-24-fadein:0-songname:SWE_RainSiren1-looping:False, ReplaceEffectColorA-0-20-20-Color-1-0.5-0.1521739, ElectricDeath-1-285-122, Lightning-1-277-59, FWFog-0.8043478-300-6, LightningBugsB-0.1086956-523-308, FireFlies-0.3020716-508-244, ExtraLoudThunder-0.7065217-553-145, 
+AmbientSounds: OMNI><am_rain-rumbles.ogg><484.5506><592.7657><0.5652174><1, OMNI><am_env-wallhum.ogg><661.5161><594.1319><0.3608017><1, OMNI><am_ind-superstructure.ogg><659.4395><518.1859><0.4565217><1, OMNI><am_win-medwind.ogg><483.2429><518.8001><0.3043478><1, 
