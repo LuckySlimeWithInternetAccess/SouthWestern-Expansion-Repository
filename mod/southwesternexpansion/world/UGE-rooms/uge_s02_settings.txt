@@ -1,7 +1,11 @@
-DangerType: None
 CeilingDrips: 0
 RainIntensity: 0
 RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
 Clouds: 0.1086956
 Palette: 28
 Effects: LightRain-0-18-135, BulletRain-0-288-124, RedSwarmer-0-291-65, Flies-0-289-14, TinyDragonFly-0-557-12, FWFog-0.3586957-554-75, 

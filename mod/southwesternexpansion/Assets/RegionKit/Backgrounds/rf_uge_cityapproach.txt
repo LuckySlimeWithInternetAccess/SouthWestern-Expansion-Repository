@@ -1,0 +1,34 @@
+Type: RoofTopView
+OffsetX: 0
+OffsetY: 0
+---------------
+origin: 0, 2280
+floorLevel: 1
+origin: 0, 2280
+rubbleCount: 16
+rubbleStartDepth: 1.5
+rubbleEndDepth: 8
+curveRubbleDepth: 1
+atmosphereColor: CBA996
+multiplyColor: BEADAA
+duskAtmosphereColor: 845368
+duskMultiplyColor: 845368
+nightAtmosphereColor: 0C0D11
+daySky: rf_sky_gcu
+duskSky: Rf_DuskSky
+nightSky: Rf_NightSky
+Floor: floor, 279.5, 6.5, 1, 100
+Smoke: 6, 560, 7, 2.5, 0.1, 0.8, False
+Smoke: 0, 0, 4.2, 0.2, 0.1, 0, True
+Smoke: 0, 28, 2, 0.5, 0.1, 0, True
+Smoke: 0, 14, 1.2, 0.75, 0.1, 0, True
+DistantBuilding: rf_foreground_uge, 12750, 0, 1, 0
+DistantBuilding: rf_distantfence, 134, -1738, 101, 0
+DistantBuilding: rf_fencelong_gcu, 20500, 164, 0.5, 0
+DistantBuilding: rf_foreground2_uge, 7284, -28, 1, 0
+DistantBuilding: rf_foregroundsilos_gcu, 11874, 129, 1, 0
+DistantBuilding: rf_foreground3_uge, 5650, -125, 2, 0
+DistantBuilding: rf_foreground4_uge, 4500, -270, 2.5, 0
+DistantBuilding: rf_foreground5_uge, 3500, -200, 3, 0
+Smoke: 10000, 6, 2, 1, 0.5, 0.55, False
+Smoke: 10000, 120, 2, 1, 0.5, 0.55, False

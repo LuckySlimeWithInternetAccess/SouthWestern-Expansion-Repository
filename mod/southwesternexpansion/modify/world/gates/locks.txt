@@ -8,3 +8,4 @@
 [ADD]GATE_FDS_LGE : 5 : 1
 [ADD]GATE_EGP_LGE : CommsMark : CommsMark
 [ADD]GATE_LGE_UGE : 1 : 1
+[ADD]GATE_EGP_UGE : CommsMark : CommsMark

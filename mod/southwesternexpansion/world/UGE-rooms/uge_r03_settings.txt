@@ -1,0 +1,17 @@
+Template: NONE
+CeilingDrips: 0.05434782
+RainIntensity: 0
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.06521739
+Grime: 0.1521739
+WaterReflectionAlpha: 0
+Palette: 29
+EffectColorB: 6
+Effects: FWFog-0.2065217-20-20, ReplaceEffectColorA-0-30-74-Color-1-0.5-0.1521739, 
+AmbientSounds: OMNI><am_env-lightwind.ogg><518.0344><462.303><0.4565217><1, OMNI><am_env-natwind.ogg><695.9097><460.6296><0.2065217><1, OMNI><am_env-wallhum.ogg><517.7231><385.9482><0.3586957><1, OMNI><am_ind-warehouse01.ogg><710.8053><383.2957><0.4021739><1, SPOT><am_ind-deephum.ogg><115.4763><20.19861><0.4456522><1><3097.476><266.1986><-212.3553><0.6446533><0><0.5021739, SPOT><am_ind-deephum.ogg><312.1497><20.423><0.4565217><1><-61.85034><264.423><203.6447><-4.355347><0><0.502174, SPOT><so_sfx-doomsday.ogg><488.5546><23.20758><0.4021739><1><-188.4454><257.2076><1038.645><8.644653><0><0.6630435, 
+FadePalette: 10, 0.3043478, 0.2065217, 0.1521739

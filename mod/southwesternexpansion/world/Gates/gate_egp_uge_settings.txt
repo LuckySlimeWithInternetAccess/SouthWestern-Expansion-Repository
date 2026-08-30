@@ -1,0 +1,17 @@
+Template: NONE
+CeilingDrips: 0.1086956
+RainIntensity: 0.02173913
+RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 0.75
+WaveAmplitude: 0.0385616
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
+Clouds: 0.06521739
+Grime: 0.1086956
+WaterReflectionAlpha: 0
+Palette: 29
+Effects: FWFog-0.3043478-20-20, ReplaceEffectColorA-0-18-72-Color-1-0.5-0.1521739, 
+PlacedObjects: CommonGateData><562.1992><336.4818><-406~-139~False~False~False~False~False~False~False~True~0.4565217~1~1, ElectricGateData><561.5896><-9.119461><139~113~True~False~False~True~True~True~True~True~0.4565217~1~False~0~1~0.5, 
+AmbientSounds: OMNI><am_env-lightwind.ogg><704.1084><488.6681><0.4565217><1, OMNI><am_env-wallhum.ogg><525.3643><481.4141><0.4021739><1, OMNI><am_ind-warehouse01.ogg><526.8463><404.3247><0.5><1, SPOT><so_sfx-doomsday.ogg><106.9442><15.04794><0.3586957><1><558.9442><327.0479><-7.355347><-361.3553><0><0.3065219, SPOT><am_ind-deephum.ogg><470.1362><13.58557><0.4891304><1><1192.136><323.5856><-197.3553><4.644653><0><0.1760871, SPOT><am_ind-deephum.ogg><288.3956><14.88708><0.4891304><1><-53.60437><330.8871><183.6447><0.6446533><0><0.1760871, 
+FadePalette: 10, 0.3586957

@@ -17,5 +17,5 @@ WaterReflectionAlpha: 0
 Palette: 5260
 EffectColorA: 0
 EffectColorB: 6
-Effects: BulletRain-0.02173913-292-129, LightRain-0.4565217-28-134, TinyDragonFly-0.1086956-552-10, RedSwarmer-0.1195652-292-71, Flies-0.1195652-295-8, RainSiren-0.7065217-27-13-songname:SWE_RainSiren2-looping:False-fadein:0, ReplaceEffectColorA-0-550-137-Color-1-0.5-0.1521739, FWFog-1-553-76, 
+Effects: BulletRain-0.02173913-292-129, LightRain-0.4565217-28-134, TinyDragonFly-0.1086956-552-10, RedSwarmer-0.1195652-292-71, Flies-0.1195652-295-8, ReplaceEffectColorA-0-550-137-Color-1-0.5-0.1521739, FWFog-1-553-76, 
 AmbientSounds: OMNI><am_win-medwind.ogg><461.381><509.9107><0.2065217><1, OMNI><am_env-lightwind.ogg><815.1894><512.0594><0.4891304><1, OMNI><am_env-natwind.ogg><643.8969><430.5787><0.5434783><1, OMNI><so_wat-rainishdrips.ogg><637.3973><512.1147><0.3586957><1, OMNI><so_wat-openflow.ogg><462.1996><437.9879><0.3043478><1.293478, 

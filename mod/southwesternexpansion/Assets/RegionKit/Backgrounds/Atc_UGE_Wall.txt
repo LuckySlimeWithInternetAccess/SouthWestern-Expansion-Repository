@@ -3,44 +3,46 @@ OffsetX: 0
 OffsetY: 0
 ---------------
 startAltitude: 0
-endAltitude: 14000
+endAltitude: 20000
 cloudsStartDepth: 5
 cloudsEndDepth: 40
-distantCloudsEndDepth: 200
-cloudsCount: 7
-distantCloudsCount: 11
+distantCloudsEndDepth: 250
+cloudsCount: 9
+distantCloudsCount: 15
 startFogAltitude: 18000
 endFogAltitude: 22000
 atmosphereColor: 293B51
-multiplyColor: FFFFFF
 daySky: AtC_Sky
 duskSky: AtC_DuskSky
 nightSky: AtC_NightSky
-DistantBuilding: AtC_Structure1, -520, -85, 160, -20
-DistantLightning: AtC_Light1, -520, -119, 105, 55
-DistantBuilding: AtC_Structure2, 88, -37, 350, 0
-DistantLightning: AtC_Light2, 88, -53, 100, 250
-DistantBuilding: AtC_Structure3, -316, -24, 600, -100
-DistantLightning: AtC_Light3, -316, -32, 520, 80
-DistantBuilding: AtC_Structure4, -648, -21, 700, -200
-DistantBuilding: AtC_Structure5, 156, -22, 800, -350
-DistantBuilding: AtC_Structure6, -242, -20, 850, -350
-DistantBuilding: AtC_Spire1, -587, -134, 80, -60
-DistantBuilding: AtC_Spire2, -653, -57, 100, 10
-DistantBuilding: AtC_Spire3, 0, -46, 155, 0
-DistantBuilding: AtC_Spire4, -224, -20, 190, 80
-DistantBuilding: AtC_Spire5, -276, -24, 360, -100
-DistantBuilding: AtC_Spire6, -39, -33, 280, 0
-DistantBuilding: AtC_Spire7, 155, -7, 370, -85
-DistantBuilding: AtC_Spire8, -380, 3, 380, -50
-DistantBuilding: AtC_Spire9, -207, -1, 395, -50
-DistantBuilding: AtC_Structure1, 670, -85, 120, -20
-DistantLightning: AtC_Light1, 670, -119, 65, 55
-DistantBuilding: AtC_Spire2, 470, -57, 160, 10
-DistantBuilding: AtC_Spire5, 220, -24, 365, -100
-DistantBuilding: AtC_Spire6, 520, -33, 285, 0
-DistantBuilding: AtC_Spire7, 340, -7, 375, -85
-DistantBuilding: AtC_Spire8, 600, 3, 380, -50
-DistantBuilding: AtC_Spire9, 175, -1, 390, -50
 FlyingCloud: 0, 75, 355, 0.35, 0.5, 0.9
 FlyingCloud: 0, 43, 920, 0.15, 0.3, 0.95
+GROUP: FP and LTTM, 0, -5, 450
+- DistantBuilding: atc_lttm2swe, 580, -43, 350, -600
+- DistantBuilding: atc_fp1swe, 543, -38, 340, -600
+- DistantBuilding: atc_tmspire2swe, 518, -48, 345, -600
+
+DistantBuilding: atc_structure2, 166, -54, 350, -55
+DistantBuilding: atc_spire2, 105, -87, 330, -50
+DistantBuilding: atc_structure5, 507, -45, 1250, -900
+DistantBuilding: atc_spire5, 497, -61, 1150, -1000
+DistantBuilding: atc_spire6, 480, -61, 1350, -950
+DistantBuilding: atc_structure3, 323, -42, 580, -200
+DistantBuilding: AtC_Structure1, -10, -80, 180, -20
+DistantBuilding: atc_spire1, -75, -124, 220, -100
+DistantBuilding: atc_spire3, 359, -48, 560, -200
+DistantBuilding: atc_structure6, 416, -45, 1400, -1000
+DistantBuilding: atc_spire6, 392, -49, 1450, -900
+DistantBuilding: atc_structure6, 631, -46, 1500, -1200
+DistantBuilding: atc_spire6, 652, -58, 1450, -1100
+DistantBuilding: atc_spire7, 279, -59, 1600, -350
+DistantBuilding: atc_spire8, 603, -44, 1700, -400
+DistantBuilding: atc_spire9, 451, -42, 1800, 0
+DistantBuilding: atc_spire9, 555, -50, 1900, 0
+DistantBuilding: atc_structure4, 245, -44, 850, -400
+DistantBuilding: atc_spire4, 216, -64, 900, -300
+DistantBuilding: atc_spire8, 312, -49, 1600, -300
+DistantBuilding: atc_spire6, 159, -57, 1450, 0
+DistantBuilding: atc_structure3, 54, -39, 450, -200
+DistantBuilding: atc_spire3, 9, -50, 450, -150
+DistantBuilding: atc_spire2, -133, -71, 300, -100
