@@ -1,4 +1,8 @@
-Template: LRCA_SettingsTemplate_outsider
-PlacedObjects: ReliableSpear><249.0255><1052.087><, ReliableSpear><557.2656><1009.911><, ReliableSpear><521.2261><1345.181><, ReliableSpear><712.7062><1334.884><, LightFixture><68.9285><367.5788><RedLight~17.32051~-10~96, LightFixture><96.77682><2970.32><RedLight~17.32051~-10~56, LightSource><199.9551><621.3998><0.2502415~EffectColor1~-0.7111206~44.5332~50~86.60254~0~1~None~0~0, LightFixture><114.6162><1967.267><RedLight~17.32051~-10~88, LightSource><220.5333><661.7461><0.2502415~EffectColor1~-0.7111206~44.5332~50~86.60254~0~1~None~0~0, LightSource><824.2667><821.928><0.2502415~EffectColor1~-0.7111206~44.5332~50~86.60254~0~1~None~0~0, LightSource><650.9418><3110.773><0.3555563~White~448.0002~-775.3776~94.08887~-411.9069~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Template: lrca_settingstemplate_outsider
+DangerType: Rain
+RainIntensity: 0.1086956
+RumbleIntensity: 0.0326087
+Effects: LightRain-0.1086956-30-30, 
+PlacedObjects: ReliableSpear><249.0255><1052.087><, ReliableSpear><557.2656><1009.911><, ReliableSpear><521.2261><1345.181><, ReliableSpear><712.7062><1334.884><, LightFixture><68.9285><367.5788><RedLight~17.32051~-10~96, LightFixture><96.77682><2970.32><RedLight~17.32051~-10~56, LightSource><199.9551><621.3998><0.2502415~EffectColor1~-0.7111206~44.5332~50~86.60254~0~1~None~0~0, LightFixture><114.6162><1967.267><RedLight~17.32051~-10~88, LightSource><220.5333><661.7461><0.2502415~EffectColor1~-0.7111206~44.5332~50~86.60254~0~1~None~0~0, LightSource><824.2667><821.928><0.2502415~EffectColor1~-0.7111206~44.5332~50~86.60254~0~1~None~0~0, LightSource><650.9418><3110.773><0.3555563~White~448.0002~-775.3776~94.08887~-411.9069~1~0~None~0~0, 
 FadePalette: 5253, 0.5256038, 0.5487919, 0.5642513, 0.5874398
-BackgroundType: atc_lrca_right
+BackgroundType: atc_lrca

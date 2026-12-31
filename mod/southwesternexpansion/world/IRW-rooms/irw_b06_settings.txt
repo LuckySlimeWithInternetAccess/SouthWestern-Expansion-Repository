@@ -1,14 +1,15 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 CeilingDrips: 0.3867154
-RainIntensity: 0.2386475
-RumbleIntensity: 0.2874398
+RainIntensity: 0.7652173
+RumbleIntensity: 0.9021739
 WaveSpeed: 0.1086956
 WaveLength: 0.2391304
 WaveAmplitude: 0
 SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
 Effects: Fog-0-134.5333-89.02223, SkyAndLightBloom-0.08502396-20-20, 
-PlacedObjects: KarmaFlower><1502.605><499.1551><-346.311~-2.133331~5~7, Vine><1295.709><727.3867><437.3334~-45.06665, Vine><1102.775><680.7629><-387.5555~-111.2, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><1350.748><925.5046><0.1033823~Environment~64~-84.1778~-134.8889~-263.2642~1~1~None~0~0, LightBeam><1696.336><425.576><-443.7334~536.356~-303.4667~537.067~140.9778~-12.08896~94.57776~52.62222~0.05217445~0~0~1~None~0~0, 
+PlacedObjects: KarmaFlower><1502.605><499.1551><-346.311~-2.133331~5~7, Vine><1295.709><727.3867><437.3334~-45.06665, Vine><1102.775><680.7629><-387.5555~-111.2, LightSource><1350.748><925.5046><0.1033823~Environment~64~-84.1778~-134.8889~-263.2642~1~1~None~0~0, LightBeam><1696.336><425.576><-443.7334~536.356~-303.4667~537.067~140.9778~-12.08896~94.57776~52.62222~0.05217445~0~0~1~None~0~0, 
 AmbientSounds: SPOT><SO_WAT-OpenFlow.ogg><808.2497><490.124><0.5><1><1490.339><506.2351><-97.93311><-48.86646><0><0.5019319, 
+Triggers: PickUpObject<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - passages<eA>vol<eB>0.4521743<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>65.21739<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>685.9373<tB>337.9299<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>objectType<tB>KarmaFlower, 
 FadePalette: 5250, 0.6057972, 0.6057973
 MorePalette0: 10, 0.7574881, 0.7033817

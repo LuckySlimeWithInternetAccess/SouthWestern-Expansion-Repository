@@ -1,7 +1,7 @@
-Template: IRW_SettingsTemplate_ocean
+Template: irw_settingstemplate_ocean
 CeilingDrips: 0.2526567
-RainIntensity: 0.4667391
-RumbleIntensity: 0.6665218
+RainIntensity: 0.9015217
+RumbleIntensity: 0.9491305
 WaveSpeed: 0.7065217
 WaveLength: 0.5978261
 WaveAmplitude: 0.1847826
@@ -11,8 +11,9 @@ Clouds: 0.5655551
 Grime: 0.09782609
 RandomItemDensity: 0.07608695
 RandomItemSpearChance: 0.01521732
-PlacedObjects: NoLeviathanStrandingZone><730.4056><98.61646><1787~598, InsectGroup><2884.011><119.3743><31~294~-199~197~WaterGlowworm~0.3695652, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><734.2262><763.1545><0.2038647~Environment~2469.689~-773.9555~-14~-298.8196~1~1~None~0~0, LightSource><2432.778><768.6055><0.2038647~Environment~2469.689~-773.9555~-14~-298.8196~1~1~None~0~0, 
+PlacedObjects: NoLeviathanStrandingZone><730.4056><98.61646><1787~598, InsectGroup><2884.011><119.3743><31~294~-199~197~WaterGlowworm~0.3695652, LightSource><734.2262><763.1545><0.2038647~Environment~2469.689~-773.9555~-14~-298.8196~1~1~None~0~0, LightSource><2432.778><768.6055><0.2038647~Environment~2469.689~-773.9555~-14~-298.8196~1~1~None~0~0, 
 AmbientSounds: OMNI><am_wat-shoreline.ogg><610.8508><370.0773><0.5618359><1, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - foreign shore<eA>vol<eB>0.5500004<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>647.1384<tB>365.3944<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>150.1384<tB>285.3944<tA>handlePos<tB>167.6447<tB>67.64465, 
 FadePalette: 5251, 0.7062802, 0.6830917, 0.6676329
 MorePalette0: 0, 0.1545894, 0.1391303, 0.1159422
 MorePalette1: 5250, 0.1004838, 0.1236718, 0.1468599

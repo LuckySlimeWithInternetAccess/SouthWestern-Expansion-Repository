@@ -1,4 +1,8 @@
-Template: LRCA_SettingsTemplate_outsider
-PlacedObjects: LightFixture><271.2288><387.7139><RedLight~17.32051~-10~26, LightFixture><89.13174><2111.473><RedLight~17.32051~-10~11, LightFixture><107.6164><1642.849><RedLight~17.32051~-10~69, LightSource><643.9896><2315.184><0.3584542~White~734.5778~-791.7333~278.2667~-481.5752~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Template: lrca_settingstemplate_outsider
+DangerType: Rain
+RainIntensity: 0.1086956
+RumbleIntensity: 0.02173913
+Effects: LightRain-0.1086956-30-30, 
+PlacedObjects: LightFixture><271.2288><387.7139><RedLight~17.32051~-10~26, LightFixture><89.13174><2111.473><RedLight~17.32051~-10~11, LightFixture><107.6164><1642.849><RedLight~17.32051~-10~69, LightSource><643.9896><2315.184><0.3584542~White~734.5778~-791.7333~278.2667~-481.5752~1~0~None~0~0, 
 FadePalette: 5253, 0.3632851, 0.3864736, 0.4096622
-BackgroundType: atc_lrca_right
+BackgroundType: atc_lrca

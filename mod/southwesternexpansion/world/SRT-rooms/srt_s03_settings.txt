@@ -1,3 +1,4 @@
 Template: srt_settingstemplate_maintenance
+Effects: RainSiren-0.3043478-317-25-songname:SWE_RainSiren3-fadein:0-looping:False, 
 PlacedObjects: LightFixture><49.96655><183.4053><RedLight~17.32051~-10~49, CustomDecal><-300.3833><-61.68987><-81.81772~547.9812~747.1896~592.8032~592.803~-82.52917~-75.41455~70.43433~0.02319966~1~0~rustb3~0.4200071~0.8197237~0.4200071~0.796524~0.4200071~0.8583898~0.4200071~0.7887908, 
 FadePalette: 10, 0.8530682

@@ -81,4 +81,33 @@ FDS_Pipe14 : FDS_W05, FDS_I10
 END ROOMS
 CREATURES
 
+OFFSCREEN : 0-Scavenger-6
+FDS_ScavToll : 2-Scavenger-4
+LINEAGE : FDS_I06 : 3 : WhiteLizard-0.5, HunterSeeker-0.7, NONE-0
+FDS_D11 : 4-MoleSalamander
+FDS_D09 : 4-MoleSalamander
+FDS_D01 : 2-MiniBlackLeech-4, 3-GarbageLamp-2
+FDS_D02 : 6-MiniBlackLeech-5, 9-GarbageLamp-2
+FDS_D03 : 5-MoleSalamander, 3-GlowPillar
+FDS_I08 : 2-Scutigera
+FDS_M05 : 5-GlowPillar
+FDS_M01 : 3-BigSpider
+FDS_M16 : 2-SmallCentipede-3, 2-Centipede-{0.3}
+FDS_M20 : 4-SmallCentipede-2, 3-Centipede-{0.5}
+FDS_D12 : 2-BigSpider-2
+LINEAGE : FDS_I03 : 3 : SpitterSpider-1, BigSpider-0.5, NONE-0
+FDS_I01 : 3-BigSpider-2, 4-RoachNymph-2
+FDS_M10 : 3-SmallCentipede-3
+LINEAGE : FDS_M10 : 3 : Centipede-0.5, NONE-0.3, RedCenti-1, NONE-0
+FDS_Pipe01 : 2-RoachNymph-3
+FDS_M02 : 2-RoachNymph-2
+FDS_M06 : 2-RoachNymph-2
+FDS_M09 : 3-RoachNymph-3
+FDS_M08 : 3-RoachNymph-2
+FDS_M13 : 3-RoachNymph-3
+FDS_D07 : 2-RoachNymph-4
+FDS_M17 : 3-RoachNymph-3
+FDS_D05 : 7-BigSpider
+FDS_Pipe03 : 3-RoachNymph-2
+FDS_M15 : 3-RoachNymph-2
 END CREATURES

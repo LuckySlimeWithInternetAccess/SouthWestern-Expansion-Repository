@@ -7,6 +7,6 @@ Grime: 0.1086956
 Palette: 29
 EffectColorB: 6
 Effects: Flies-0.1956522-22-18, TinyDragonFly-0.1521739-20-70, RedSwarmer-0.2282609-23-126, FWFog-0.3586957-287-130, Dustpuffs-0.1413043-274-76, 
-PlacedObjects: CommonGateData><496.6418><329.1682><100~50~False~False~False~False~True~True~False~True~0.4565217~1~1, ElectricGateData><482.9529><124.4444><-349~-71~False~True~True~False~False~False~False~False~0~1~False~0~1~0.5, 
+PlacedObjects: CommonGateData><496.6418><329.1682><100~50~False~False~False~False~True~True~False~True~0.4565217~1~1, ElectricGateData><482.9529><124.4444><-349~-71~False~True~True~False~False~False~False~False~0~1~False~0~1~0.5, GoldToken><322.6011><317.0775><7~-106~0~0~0~GCU~, 
 AmbientSounds: OMNI><am_env-citytone.ogg><609.8584><456.8912><0.4021739><1, OMNI><am_env-lightwind.ogg><427.5466><459.4445><0.4021741><1, SPOT><am_env-natwind.ogg><122.8744><24.34341><0.3369565><1><-9.12561><348.3434><147.6447><2.644653><0><0.1869565, SPOT><am_env-natwind.ogg><308.813><22.92908><0.2934783><1><979.813><307.9291><-159.3553><1.644653><0><0.1000001, SPOT><am_env-wallhum.ogg><688.4496><399.2369><0.4130435><1><482.4496><321.2369><-92.35535><95.64465><0><0.1434784, SPOT><so_wat-openflow.ogg><486.3562><27.88898><0.2065217><1.313043><-8.643799><348.889><120.6447><1.644653><0><0.2086958, SPOT><so_wat-openflow.ogg><681.0564><34.94986><0.1413043><1.313043><980.0564><307.9499><-131.3553><1.644653><0><0.1326088, 
 FadePalette: 3, 0.1521739

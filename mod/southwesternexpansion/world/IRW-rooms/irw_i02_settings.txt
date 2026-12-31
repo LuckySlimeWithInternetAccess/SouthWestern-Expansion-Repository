@@ -1,10 +1,8 @@
-Template: IRW_SettingsTemplate_ocean
+Template: irw_settingstemplate_ocean
 DangerType: Rain
 CeilingDrips: 0.02077285
-RainIntensity: 0.01335741
-RumbleIntensity: 0
+RainIntensity: 0.6152174
 Clouds: 0.3323669
-Effects: AboveCloudsView-1-259.7333-130.3111, BorderPushBack-0-20-20, Fog-1-40-40, DayNight-0.5565215-30-30, 
-PlacedObjects: ReliableSpear><672.739><194.2753><, ReliableSpear><1087.004><187.1289><, ReliableSpear><1022.232><443.01><, ReliableSpear><792.0432><200.2343><, ReliableSpear><865.3802><195.1558><, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><656.6298><812.7775><0.2502417~Environment~1373.867~-739.8222~33.64447~-319.4419~1~1~None~0~0, 
+Effects: BorderPushBack-0-20-20, Fog-1-40-40, 
+PlacedObjects: ReliableSpear><672.739><194.2753><, ReliableSpear><1087.004><187.1289><, ReliableSpear><1022.232><443.01><, ReliableSpear><792.0432><200.2343><, ReliableSpear><865.3802><195.1558><, LightSource><656.6298><812.7775><0.2502417~Environment~1373.867~-739.8222~33.64447~-319.4419~1~1~None~0~0, 
 FadePalette: 5250, 0.6599035
-BackgroundType: atc_irw_rail

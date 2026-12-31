@@ -1,14 +1,19 @@
-Template: IRW_SettingsTemplate_oceaninside
-DangerType: None
+Template: irw_settingstemplate_oceaninside
+DangerType: Rain
 CeilingDrips: 0.09356801
 RainIntensity: 0
 RumbleIntensity: 0
+WaveSpeed: 0.5
+WaveLength: 1
+WaveAmplitude: 0
+SecondWaveLength: 0.1666667
+SecondWaveAmplitude: 0
 Clouds: 0.1468602
 Grime: 0.2173913
 BkgDroneVolume: 0
 BkgDroneNoThreatVolume: 0
 Effects: Fog-0-311.5555-89.6889, SkyAndLightBloom-0.1082125-20-20, 
-PlacedObjects: BrokenShelterWaterLevel><585.1182><265.7944><, ShelterBhvrSpawnPosition><472.2193><279.7335><, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+PlacedObjects: BrokenShelterWaterLevel><585.1182><265.7944><, ShelterBhvrSpawnPosition><472.2193><279.7335><, 
 AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><461.7522><429.2196><0.5><1><148.6855><147.1974><-26.82202><-22.55534><0><0.1, 
 FadePalette: 5254, 0.8067632
 MorePalette0: 10, 0.657005

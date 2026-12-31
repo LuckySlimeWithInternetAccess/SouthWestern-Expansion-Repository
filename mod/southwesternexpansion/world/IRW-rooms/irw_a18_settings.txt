@@ -1,6 +1,5 @@
 CeilingDrips: 0.5644929
-RainIntensity: 0.5480669
-RumbleIntensity: 0.7371975
+RumbleIntensity: 0.9565217
 Clouds: 0.5974131
 RandomItemDensity: 0.1347825
 RandomItemSpearChance: 0.1456521

@@ -1,5 +1,5 @@
-Effects: LightRain-0.03093288-30-30, BulletRain-0-40-40, GreenSparks-0.5026605-50-50, FairyParticles-0.1469315-60-60, Lightning-0.603193-304.7813-47.23334, 
-PlacedObjects: FairyParticleSettings><435.5288><329.8066><5~8.660254~0~1~1~0~1~2.594244~60.00054~230.2661~625.4498~914.3491~5.566008~30~90.73848~92.13699~0.3033209~0.3022494~1~1~0.5050387~0.5050732~1~0~1~Pixel~LINEAR~SIN_IO~50.03012~0.7010657~0, 
+Effects: LightRain-0.03093288-30-30, BulletRain-0-40-40, GreenSparks-0.5026605-50-50, Lightning-0.603193-304.7813-47.23334, RainSiren-0.2441141-1040.982-160.9083-songname:SWE_RainSiren2-fadein:0-looping:False, 
+PlacedObjects: ColoredSparks><585.2949><258.3495><0.0980218~0.3341323~1~0.5~0.2601206~0~0~0.00732356~0~0.09633139~0.25~0.7045951~0123, 
 AmbientSounds: OMNI><am_env-lightwind.ogg><723.5653><488.7623><0.2216034><1, OMNI><am_rain-quietthunder.ogg><718.3526><410.4309><0.5077335><1, OMNI><am_rain-rollingthunder.ogg><719.4991><338.1054><0.4072013><1, OMNI><am_rain-rumbles.ogg><717.4644><266.2461><0.4536013><1, OMNI><so_wat-openflow.ogg><542.8406><488.1877><0.3221343><1.306237, OMNI><so_wat-rainishdrips.ogg><540.0747><409.9518><0.2834698><1, 
 FadePalette: 5251, 0.1082656, 0.100532, 0.1082654
 MorePalette0: 10, 0.6573268, 0.6650577, 0.6727912

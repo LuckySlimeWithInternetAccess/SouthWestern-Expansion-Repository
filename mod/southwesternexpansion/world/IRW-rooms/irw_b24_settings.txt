@@ -1,9 +1,7 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 CeilingDrips: 0.4871982
-RainIntensity: 0.1562798
-RumbleIntensity: 0
-Effects: Fog-0-20-20, 
-PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+RainIntensity: 0.4934782
+Effects: Fog-0-20-20, RainSiren-0.09782609-306-29-songname:irw_bellgong-fadein:0, 
 AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><482.521><427.1585><0.5><1><1051.41><172.9141><-16.15527><106.8669><0><0.2545896, 
 FadePalette: 5250, 0.7033817
 MorePalette0: 10, 0.7033817

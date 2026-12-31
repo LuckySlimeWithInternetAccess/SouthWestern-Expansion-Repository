@@ -1,5 +1,9 @@
-Template: LRCA_SettingsTemplate_outsider
+Template: lrca_settingstemplate_outsider
+DangerType: Rain
+RainIntensity: 0.0326087
+RumbleIntensity: 0.01086957
 Clouds: 0.03864687
-PlacedObjects: LightFixture><95.2993><511.7223><RedLight~17.32051~-10~60, LightFixture><195.5175><207.399><RedLight~17.32051~-10~62, LightSource><695.2537><57.74575><0.4512075~EffectColor1~-2.844452~122.0445~50~86.60254~0~1~None~0~0, LightFixture><153.9834><1291.83><RedLight~17.32051~-10~28, LightFixture><109.8606><1026.159><RedLight~17.32051~-10~57, ReliableSpear><357.2756><1272.924><, ReliableSpear><434.73><1309.136><, ReliableSpear><337.2723><1009.473><, LightFixture><81.9043><1826.718><RedLight~17.32051~-10~39, LightFixture><136.9209><2990.991><RedLight~17.32051~-10~42, LightSource><257.348><2422.77><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightSource><358.5778><2422.756><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightSource><457.4222><2422.755><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightSource><559.8223><2422.756><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightFixture><110.9061><2587.728><RedLight~17.32051~-10~24, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Effects: LightRain-0.02173913-30-30, 
+PlacedObjects: LightFixture><95.2993><511.7223><RedLight~17.32051~-10~60, LightFixture><195.5175><207.399><RedLight~17.32051~-10~62, LightSource><695.2537><57.74575><0.4512075~EffectColor1~-2.844452~122.0445~50~86.60254~0~1~None~0~0, LightFixture><153.9834><1291.83><RedLight~17.32051~-10~28, LightFixture><109.8606><1026.159><RedLight~17.32051~-10~57, ReliableSpear><357.2756><1272.924><, ReliableSpear><434.73><1309.136><, ReliableSpear><337.2723><1009.473><, LightFixture><81.9043><1826.718><RedLight~17.32051~-10~39, LightFixture><136.9209><2990.991><RedLight~17.32051~-10~42, LightSource><257.348><2422.77><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightSource><358.5778><2422.756><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightSource><457.4222><2422.755><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightSource><559.8223><2422.756><0.4589376~EffectColor1~3.051758E-05~127.7333~50~86.60254~0~1~None~0~0, LightFixture><110.9061><2587.728><RedLight~17.32051~-10~24, 
 FadePalette: 5253, 0.2241549, 0.247343, 0.2628019, 0.2859905
-BackgroundType: atc_lrca_right
+BackgroundType: atc_lrca

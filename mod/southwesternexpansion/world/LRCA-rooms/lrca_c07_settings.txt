@@ -1,4 +1,6 @@
+DangerType: Rain
+RumbleIntensity: 0.01086957
 Effects: LightBurn-1-30-30, 
-PlacedObjects: LightSource><2316.531><371.4045><0.3507246~Environment~-176.3555~0.444458~50~86.60254~1~1~None~0~0, LightSource><2079.089><374.0445><0.3507246~Environment~-176.3555~0.444458~50~86.60254~1~1~None~0~0, LightFixture><4926.968><246.655><RedLight~17.32051~-10~2, LightFixture><2144.621><639.1274><RedLight~17.32051~-10~19, LightFixture><113.6703><306.1545><RedLight~17.32051~-10~75, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+PlacedObjects: LightSource><2316.531><371.4045><0.3507246~Environment~-176.3555~0.444458~50~86.60254~1~1~None~0~0, LightSource><2079.089><374.0445><0.3507246~Environment~-176.3555~0.444458~50~86.60254~1~1~None~0~0, LightFixture><4926.968><246.655><RedLight~17.32051~-10~2, LightFixture><2144.621><639.1274><RedLight~17.32051~-10~19, LightFixture><113.6703><306.1545><RedLight~17.32051~-10~75, 
 FadePalette: 5254, 0.8038648, 0.8038645, 0.803865, 0.8038647, 0.8038648
 MorePalette0: 10, 0.3555557, 0.409662, 0.4096627, 0.4019331, 0.355555

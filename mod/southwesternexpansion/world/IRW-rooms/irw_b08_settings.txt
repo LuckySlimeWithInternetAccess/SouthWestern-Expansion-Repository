@@ -1,10 +1,10 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 DangerType: Rain
 CeilingDrips: 0.2553141
-RainIntensity: 0.1770527
-RumbleIntensity: 0.0415457
+RainIntensity: 0.7434782
+RumbleIntensity: 0.8478261
 Clouds: 0.1855074
-Effects: SkyAndLightBloom-0.1004831-20-20, 
-PlacedObjects: Vine><2056.357><287.8871><-212.6223~80.79999, Vine><1811.961><457.121><-201.9555~149.7778, Vine><1520.028><537.2014><275.2~24.62225, Vine><1196.562><476.4671><-420.9778~-64.26663, Vine><291.5051><304.6442><144.3555~39.55554, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+Effects: SkyAndLightBloom-0.1004831-20-20, RainSiren-0.1086956-303-39-looping:False-songname:irw_bellgong-fadein:0, 
+PlacedObjects: Vine><2056.357><287.8871><-212.6223~80.79999, Vine><1811.961><457.121><-201.9555~149.7778, Vine><1520.028><537.2014><275.2~24.62225, Vine><1196.562><476.4671><-420.9778~-64.26663, Vine><291.5051><304.6442><144.3555~39.55554, 
 FadePalette: 5250, 0.7062802, 0.7062801
 MorePalette0: 10, 0.7033817, 0.657005

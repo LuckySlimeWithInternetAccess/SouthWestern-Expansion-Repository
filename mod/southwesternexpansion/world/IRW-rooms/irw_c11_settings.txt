@@ -1,7 +1,6 @@
-Template: IRW_SettingsTemplate_ocean
+Template: irw_settingstemplate_ocean
 CeilingDrips: 0.198551
-RainIntensity: 0
-RumbleIntensity: 0
+RumbleIntensity: 0.4382609
 WaveSpeed: 0.6137682
 WaveLength: 1
 WaveAmplitude: 1
@@ -9,7 +8,7 @@ SecondWaveLength: 0.3057971
 SecondWaveAmplitude: 0.07729472
 Clouds: 0.6351209
 Effects: Fog-0.6028988-20-20, Starfishies-0.463768-40-40, 
-PlacedObjects: InsectGroup><1989.043><406.5414><89.60022~81.51105~0~0~WaterGlowworm~0.4536239, InsectGroup><1586.345><410.0229><-68.97778~107.8222~0~0~WaterGlowworm~0.2990338, LightFixture><301.2985><2203.995><RedLight~17.32051~-10~53, LightFixture><805.8056><1104.749><RedLight~17.32051~-10~53, LightFixture><997.992><711.7703><RedLight~17.32051~-10~26, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><1317.644><2273.675><0.1574886~Environment~1003.378~-1506.4~46.44446~-284.5975~1~1~None~0~0, LightSource><1633.778><1169.533><0.1574886~Environment~1003.378~-1506.4~-43.15552~139.2247~1~1~None~0~0, GlowWeed><1427.084><488.571><0~0~2~3, GlowWeed><1901.041><463.8464><0~0~2~3, GlowWeed><2199.09><462.8352><0~0~2~3, GlowWeed><2002.028><427.3403><0~0~2~3, GlowWeed><1650.379><447.4171><0~0~2~3, GlowWeed><1542.709><506.2193><0~0~2~3, InsectGroup><1791.145><423.6022><72.53345~25.33331~0~0~Starfish~0.4304352, 
+PlacedObjects: InsectGroup><1989.043><406.5414><89.60022~81.51105~0~0~WaterGlowworm~0.4536239, InsectGroup><1586.345><410.0229><-68.97778~107.8222~0~0~WaterGlowworm~0.2990338, LightFixture><301.2985><2203.995><RedLight~17.32051~-10~53, LightFixture><805.8056><1104.749><RedLight~17.32051~-10~53, LightFixture><997.992><711.7703><RedLight~17.32051~-10~26, LightSource><1317.644><2273.675><0.1574886~Environment~1003.378~-1506.4~46.44446~-284.5975~1~1~None~0~0, LightSource><1633.778><1169.533><0.1574886~Environment~1003.378~-1506.4~-43.15552~139.2247~1~1~None~0~0, GlowWeed><1427.084><488.571><, GlowWeed><1901.041><463.8464><, GlowWeed><2199.09><462.8352><, GlowWeed><2002.028><427.3403><, GlowWeed><1650.379><447.4171><, GlowWeed><1542.709><506.2193><, InsectGroup><1791.145><423.6022><72.53345~25.33331~0~0~Starfish~0.4304352, 
 AmbientSounds: OMNI><AM_WAT-Shoreline.ogg><91.44345><444.9994><0.430435><1, OMNI><AM_WAT-Sea01.ogg><267.0862><446.6989><0.3971016><1, OMNI><AM_WAT-Sea02.ogg><159.3392><370.0424><0.3893721><1, SPOT><am_env-wallhum.ogg><986.0273><337.6134><0.7009649><1><805.3161><1254.567><-67.35547><-134.1997><0><0.05362204, 
 FadePalette: 5250, 0.5024149, 0.5565214, 0.6028987, 0.5024152, 0.5565217, 0.657005
 MorePalette0: 10, 0.4560388, 0.4714972, 0.5024155, 0.4019324, 0.4251225, 0.4405803

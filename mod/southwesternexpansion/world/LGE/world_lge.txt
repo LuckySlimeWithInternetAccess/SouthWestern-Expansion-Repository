@@ -38,4 +38,23 @@ GATE_EGP_LGE : DISCONNECTED, LGE_PREGATE : GATE
 END ROOMS
 CREATURES
 
+LGE_U04 : 7-YellowLizard-3, 7-AlphaOrange, 4-DropBug
+LGE_L07 : 3-WhiteLizard
+LGE_L10 : 4-PoleMimic-{18}, 3-WhiteLizard
+LGE_L08 : 3-PoleMimic-{12}
+LGE_L13 : 6-PoleMimic
+LGE_L04 : 4-TubeWorm-2
+LGE_L11 : 5-Scutigera, 5-MiniScutigera-3, 3-BigZapperfly, 3-SmallZapperfly-2
+LGE_L03 : 4-MiniScutigera-2, 4-Scutigera
+LGE_L02 : 3-TubeWorm-2
+LINEAGE : LGE_L06 : 2 : WhiteLizard-0.3, HunterSeeker-0.5, NONE-0
+LGE_U05 : 7-CyanLizard-3, 4-Scutigera, 4-MiniScutigera-2
+LGE_L14 : 3-TubeWorm-3
+LGE_L01 : 2-DropBug
+LGE_L09 : 3-DropBug
+LGE_U03 : 4-MiniScutigera-2
+LGE_U07 : 2-TubeWorm-2
+LGE_L16 : 3-TubeWorm-2
+LINEAGE : LGE_U08 : 2 : WhiteLizard-0.3, HunterSeeker-0.5, NONE-0
+LGE_U06 : 3-BigZapperfly, 3-SmallZapperfly-3
 END CREATURES

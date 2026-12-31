@@ -1,7 +1,7 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 CeilingDrips: 0.6340581
-RainIntensity: 0.3340577
-RumbleIntensity: 0.4823668
+RainIntensity: 0.7760869
+RumbleIntensity: 0.7934783
 Effects: Fog-0.0850243-40-40, 
 FadePalette: 5251, 0.3014493, 0.3246377, 0.3091786, 0.2550726
 MorePalette0: 10, 0.7033817, 0.7033817, 0.7033824, 0.7033817

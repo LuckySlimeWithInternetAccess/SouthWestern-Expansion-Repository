@@ -1,10 +1,8 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 CeilingDrips: 0.448551
-RainIntensity: 0.1408207
-RumbleIntensity: 0.01859914
+RainIntensity: 0.6891304
 Clouds: 0.3200485
-Effects: SkyAndLightBloom-0.06183574-20-20, 
-PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+Effects: SkyAndLightBloom-0.06183574-20-20, RainSiren-0.1086956-294-27-fadein:0-songname:irw_bellgong, 
 AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><940.4135><234.4838><0.5><1><2989.569><175.5949><-60.24426><-6.910904><0><0.1, SPOT><SO_WAT-RunningWater.ogg><1131.218><194.2702><0.5><1><3184.641><177.3368><-68.77759><-2.644226><0><0.1, SPOT><SO_WAT-LightFlow.ogg><476.4824><428.1517><0.5><1><2226.971><406.9517><-15.44423><-68.77753><0><0.2004832, SPOT><SO_WAT-RunningWater.ogg><647.2241><321.6141><0.6004831><1.250436><1702.224><194.8807><23.66687><155.9335><0><0.2545896, SPOT><SO_WAT-RunningWater.ogg><432.757><245.5897><0.5541064><1><1587.313><188.5453><-113.5776><35.75577><0><0.2004832, SPOT><SO_WAT-RunningWater.ogg><532.3145><154.8222><0.5><1><541.0922><205.8667><-97.22198><24.37799><0><0.1, 
 FadePalette: 5250, 0.5024149, 0.5565219, 0.6028983
 MorePalette0: 5251, 0.409662, 0.3555557, 0.3091789

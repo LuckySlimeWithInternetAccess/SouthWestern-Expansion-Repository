@@ -1,9 +1,8 @@
-Template: LRCA_SettingsTemplate_outsider
+Template: lrca_settingstemplate_outsider
 Clouds: 0.03091762
 Effects: Flies-0.1004831-30-30, RedSwarmer-0.05410634-50-50, 
-PlacedObjects: LightSource><926.5574><509.2058><0.2038654~EffectColor1~-1.422302~50.22223~50~86.60254~0~1~None~0~0, LightSource><968.7999><523.8222><0.2038654~EffectColor1~-1.422302~50.22223~50~86.60254~0~1~None~0~0, LightFixture><1770.53><232.1025><RedLight~17.32051~-10~98, LightFixture><111.9499><592.2012><RedLight~17.32051~-10~92, LightSource><914.6311><815.6375><0.4048316~White~1607.822~-791.7334~-279.9556~-234.1086~1~0~None~0~0, LightFixture><588.4757><133.9651><RedLight~17.32051~-10~8, ReliableSpear><1280.49><351.9333><, ReliableSpear><968.276><204.7291><, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+PlacedObjects: LightSource><926.5574><509.2058><0.2038654~EffectColor1~-1.422302~50.22223~50~86.60254~0~1~None~0~0, LightSource><968.7999><523.8222><0.2038654~EffectColor1~-1.422302~50.22223~50~86.60254~0~1~None~0~0, LightFixture><1770.53><232.1025><RedLight~17.32051~-10~98, LightFixture><111.9499><592.2012><RedLight~17.32051~-10~92, LightSource><914.6311><815.6375><0.4048316~White~1607.822~-791.7334~-279.9556~-234.1086~1~0~None~0~0, LightFixture><588.4757><133.9651><RedLight~17.32051~-10~8, ReliableSpear><1280.49><351.9333><, ReliableSpear><968.276><204.7291><, 
 AmbientSounds: OMNI><AM_WIN-StrongWnd2.ogg><105.844><344.8403><0.05941971><1, SPOT><am_win-howlingwnd.ogg><753.1965><503.65><0.5><1><2399.353><447.739><-26.82214><-329.0442><0><0.1309171, OMNI><am_win-strongwnd2.ogg><502.4921><417.8086><0.1599042><1, SPOT><so_sfx-data3.ogg><640.0555><301.7905><0.5><0.9582591><1644.789><730.1461><-35.35534><-35.35534><0><0.1309184, 
 FadePalette: 5255, 0.3632851, 0.3632849
 MorePalette0: 5253, 0.1468599, 0.1468605
-BackgroundOffset: -1000,0
-BackgroundType: atc_lrca_center
+BackgroundType: atc_lrca

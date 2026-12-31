@@ -1,3 +1,4 @@
-PlacedObjects: DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+DangerType: Rain
+RumbleIntensity: 0.02173913
 FadePalette: 5254, 0.8038648, 0.8038648
 MorePalette0: 10, 0.4560388, 0.3555557

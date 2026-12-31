@@ -1,6 +1,7 @@
-Template: LRCA_SettingsTemplate_outsider
-RainIntensity: 0
-RumbleIntensity: 0
+Template: lrca_settingstemplate_outsider
+DangerType: Rain
+RainIntensity: 0.1521739
+RumbleIntensity: 0.0326087
 WaveSpeed: 0.5
 WaveLength: 0.75
 WaveAmplitude: 0.03587852
@@ -11,6 +12,8 @@ Grime: 0.144444
 RandomItemDensity: 0.2526574
 RandomItemSpearChance: 0.02995168
 WaterReflectionAlpha: 0
-PlacedObjects: ReliableSpear><588.1361><1491.008><, ReliableSpear><805.3925><1268.263><, ReliableSpear><1031.156><818.6324><, ReliableSpear><677.7575><834.3397><, LightFixture><353.6278><2952.713><RedLight~17.32051~-10~98, LightFixture><1708.481><2459.772><RedLight~-439.9239~-42~76, LightFixture><1791.347><3029.603><RedLight~-50.36554~-237.5557~57, LightFixture><1765.684><1471.775><RedLight~17.32051~-10~21, LightFixture><1761.626><1999.109><RedLight~17.32051~-10~57, LightSource><1034.643><3023.481><0.3584542~White~897.4222~-773.2444~-95.76215~-232.4969~1~0~None~0~0, LightSource><1851.501><2498.862><0.2579704~EffectColor1~-3.555542~47.37778~50~86.60254~1~1~None~0~0, LightSource><1831.778><2458.668><0.2579704~EffectColor1~-3.555542~47.37778~50~86.60254~1~1~None~0~0, LightFixture><131.1243><345.0667><RedLight~17.32051~-10~97, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Effects: LightRain-0.1521739-30-30, 
+PlacedObjects: ReliableSpear><588.1361><1491.008><, ReliableSpear><805.3925><1268.263><, ReliableSpear><1031.156><818.6324><, ReliableSpear><677.7575><834.3397><, LightFixture><353.6278><2952.713><RedLight~17.32051~-10~98, LightFixture><1708.481><2459.772><RedLight~-439.9239~-42~76, LightFixture><1791.347><3029.603><RedLight~-50.36554~-237.5557~57, LightFixture><1765.684><1471.775><RedLight~17.32051~-10~21, LightFixture><1761.626><1999.109><RedLight~17.32051~-10~57, LightSource><1034.643><3023.481><0.3584542~White~897.4222~-773.2444~-95.76215~-232.4969~1~0~None~0~0, LightSource><1851.501><2498.862><0.2579704~EffectColor1~-3.555542~47.37778~50~86.60254~1~1~None~0~0, LightSource><1831.778><2458.668><0.2579704~EffectColor1~-3.555542~47.37778~50~86.60254~1~1~None~0~0, LightFixture><131.1243><345.0667><RedLight~17.32051~-10~97, 
+Triggers: RegionBump<tA>event<tB>MusicEvent<eA>songName<eB>bm_lrca<eA>vol<eB>0.5065215<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>670.1891<tB>299.5652<tA>fireChance<tB>1<tA>entrance<tB>1<tA>karma<tB>0<tA>slugcats<tB>, 
 FadePalette: 5253, 0.626087, 0.6260872, 0.641546, 0.641546, 0.6647352, 0.6647342, 0.6801924, 0.6801935
-BackgroundType: atc_lrca_right
+BackgroundType: atc_lrca

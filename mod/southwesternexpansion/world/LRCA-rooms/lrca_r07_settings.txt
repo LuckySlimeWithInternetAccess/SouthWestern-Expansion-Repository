@@ -1,5 +1,5 @@
-Template: LRCA_SettingsTemplate_outsider
+Template: lrca_settingstemplate_outsider
 Clouds: 0.0386472
-PlacedObjects: LightSource><761.0301><1036.754><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightSource><760.4444><1155.067><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightSource><761.1555><1280.222><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightSource><761.1555><1397.556><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightFixture><86.67355><369.4744><RedLight~17.32051~-10~53, LightFixture><112.0496><2191.112><RedLight~17.32051~-10~46, LightSource><476.6878><2356.986><0.4048329~White~903.8223~-791.0223~306.7111~-300.2419~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+PlacedObjects: LightSource><761.0301><1036.754><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightSource><760.4444><1155.067><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightSource><761.1555><1280.222><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightSource><761.1555><1397.556><0.4048303~EffectColor1~-0.7111206~95.02225~50~86.60254~0~1~None~0~0, LightFixture><86.67355><369.4744><RedLight~17.32051~-10~53, LightFixture><112.0496><2191.112><RedLight~17.32051~-10~46, LightSource><476.6878><2356.986><0.4048329~White~903.8223~-791.0223~306.7111~-300.2419~1~0~None~0~0, 
 FadePalette: 5253, 0.162319, 0.1855071, 0.200966
-BackgroundType: atc_lrca_right
+BackgroundType: atc_lrca

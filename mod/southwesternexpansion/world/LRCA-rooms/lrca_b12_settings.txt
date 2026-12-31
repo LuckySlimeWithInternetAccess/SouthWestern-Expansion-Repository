@@ -1,3 +1,5 @@
-PlacedObjects: LightFixture><3070.826><629.6652><RedLight~17.32051~-10~40, LightFixture><2353.449><247.0558><RedLight~17.32051~-10~48, LightFixture><2734.843><317.3893><RedLight~17.32051~-10~16, LightSource><1431.925><613.1289><0.2502418~EffectColor1~-10.66669~40.97778~-283.5111~-155.8863~1~1~None~0~0, LightFixture><1528.455><603.8793><RedLight~17.32051~-10~60, LightSource><1611.133><575.7778><0.2502418~EffectColor1~-10.66669~40.97778~-283.5111~-155.8863~1~1~None~0~0, LightFixture><108.8551><629.7452><RedLight~17.32051~-10~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+DangerType: Rain
+RumbleIntensity: 0.0326087
+PlacedObjects: LightFixture><3070.826><629.6652><RedLight~17.32051~-10~40, LightFixture><2353.449><247.0558><RedLight~17.32051~-10~48, LightFixture><2734.843><317.3893><RedLight~17.32051~-10~16, LightSource><1431.925><613.1289><0.2502418~EffectColor1~-10.66669~40.97778~-283.5111~-155.8863~1~1~None~0~0, LightFixture><1528.455><603.8793><RedLight~17.32051~-10~60, LightSource><1611.133><575.7778><0.2502418~EffectColor1~-10.66669~40.97778~-283.5111~-155.8863~1~1~None~0~0, LightFixture><108.8551><629.7452><RedLight~17.32051~-10~0, 
 FadePalette: 5254, 0.8038645, 0.8038645, 0.8038648
 MorePalette0: 10, 0.355555, 0.409662, 0.3555557

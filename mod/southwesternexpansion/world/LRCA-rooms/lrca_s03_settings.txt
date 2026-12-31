@@ -1,6 +1,7 @@
+DangerType: Rain
 Clouds: 0.2009666
 Effects: LightBurn-0.3091787-30-30, 
-PlacedObjects: LightFixture><49.19318><115.176><RedLight~200.7871~-27.06665~86, LightSource><51.27911><247.5715><0.3584528~Environment~98.84436~-3.822266~212.1334~-50.64191~1~1~None~0~0, SuperStructureFuses><-2.327881><323.9339><116.0889~43.55554, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+PlacedObjects: LightFixture><49.19318><115.176><RedLight~200.7871~-27.06665~86, LightSource><51.27911><247.5715><0.3584528~Environment~98.84436~-3.822266~212.1334~-50.64191~1~1~None~0~0, SuperStructureFuses><-2.327881><323.9339><116.0889~43.55554, 
 AmbientSounds: SPOT><SO_SFX-DataTrans.ogg><742.6406><433.539><0.2062802><1.055653><48.68518><350.6058><-56.68866><-3.355347><0><0.1541065, 
 FadePalette: 5254, 0.8038647
 MorePalette0: 10, 0.4019331

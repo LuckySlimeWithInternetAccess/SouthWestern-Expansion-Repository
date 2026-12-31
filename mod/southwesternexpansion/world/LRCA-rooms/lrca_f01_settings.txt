@@ -1,4 +1,6 @@
+DangerType: Rain
 EffectColorA: 15
-PlacedObjects: KarmaFlower><639.0775><140.5319><-176.3555~84.62222~5~7, DataPearl><420.6888><94.15486><0~0~0~10~Misc~0, DangleFruit><539.7871><164.9725><-498.4889~211.9111~2~4, DangleFruit><460.5067><139.4011><-335.6444~141.5111~1~4, DangleFruit><236.6846><179.3107><-189.1556~47.64449~2~3, DangleFruit><738.5596><159.9651><-433.0667~228.2667~2~3, LightSource><624.3356><133.4127><0.3043485~Environment~-64.71118~135.5555~-94.35553~101.5359~1~1~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+PlacedObjects: KarmaFlower><639.0775><140.5319><-176.3555~84.62222~5~7, DataPearl><420.6888><94.15486><0~0~0~10~Misc~0, DangleFruit><539.7871><164.9725><-498.4889~211.9111~2~4, DangleFruit><460.5067><139.4011><-335.6444~141.5111~1~4, DangleFruit><236.6846><179.3107><-189.1556~47.64449~2~3, DangleFruit><738.5596><159.9651><-433.0667~228.2667~2~3, LightSource><624.3356><133.4127><0.3043485~Environment~-64.71118~135.5555~-94.35553~101.5359~1~1~None~0~0, 
+Triggers: PickUpObject<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - passages<eA>vol<eB>0.4521743<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>65.21739<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>658.9373<tB>345.9299<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>objectType<tB>KarmaFlower, 
 FadePalette: 5254, 0.8038648
 MorePalette0: 10, 0.3091789

@@ -1,4 +1,4 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 DangerType: Rain
 CeilingDrips: 0.07753621
 RainIntensity: 0
@@ -11,5 +11,6 @@ SecondWaveAmplitude: 0
 Clouds: 0.4714976
 Grime: 0.03961347
 Effects: Fog-0-40-40, LightBurn-0.1545894-20-20, 
-PlacedObjects: KarmaFlower><492.8724><83.59259><0~0~10~10, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+PlacedObjects: KarmaFlower><492.8724><83.59259><0~0~10~10, 
+Triggers: PickUpObject<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - passages<eA>vol<eB>0.4521743<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>65.21739<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>685.9373<tB>337.9299<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>objectType<tB>KarmaFlower, 
 FadePalette: 5250, 0.6521739

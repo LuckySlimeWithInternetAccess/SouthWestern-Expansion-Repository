@@ -18,9 +18,10 @@ guideColor: 0.9, 0.6, 0.03
 pupSpawnChance: 0
 Subregion: The Wall (Upper Gilded Exterior)
 Room Setting Templates: wall
-Room_Attr: UGE_W07: Vulture-Avoid,KingVulture-Avoid,
+Room_Attr: UGE_W06: YellowLizard-Stay,AlphaOrange-Stay,
+Room_Attr: UGE_W07: Vulture-Avoid,
 Room_Attr: UGE_W09: Vulture-Avoid,KingVulture-Avoid,
 Room_Attr: UGE_F01: Vulture-Forbidden,KingVulture-Forbidden,
 Room_Attr: UGE_R02: Vulture-Forbidden,KingVulture-Forbidden,
 Room_Attr: UGE_R04: Vulture-Forbidden,KingVulture-Forbidden,
-Room_Attr: UGE_R06: Vulture-Forbidden,KingVulture-Forbidden,
+Room_Attr: UGE_R06: Vulture-Forbidden,KingVulture-Forbidden,TintedBeetle-Stay,

@@ -1,4 +1,5 @@
 Template: srt_settingstemplate_maintenance
+Effects: RainSiren-0.4537703-296.7969-32.84584-songname:SWE_RainSiren3-looping:False-fadein:0, 
 PlacedObjects: LightFixture><835.8726><2.959563><RedLight~17.3205~94.58438~11, LightFixture><1028.7><593.903><RedLight~17.32051~-10~92, LightFixture><510.0805><541.2446><RedLight~17.32051~-10~93, CustomDecal><-81.55526><3.886594><0~774.3237~1361.277~774.3237~1359.143~-2.134375~0~0~0.007733221~1~0~swe_fullscreenrustb~0.4330617~0.7501227~0.4330617~0.7965207~0.4330617~0.7733224~0.4330617~0.8042554, 
 AmbientSounds: DIR><am_rain-rumbles.ogg><721.2418><267.0001><0.2448027><1><-13.40563><0, SPOT><am_rain-rumbles.ogg><759.8022><402.7839><0.2757363><1><508.898><543.1152><28.6759><-157.0148><0><0.293331, SPOT><so_wat-openflow.ogg><751.9849><574.397><0.2061363><1.306239><508.1954><544.6897><110.4936><-75.90845><0><0.154133, 
 FadePalette: 5251, 0.0386661

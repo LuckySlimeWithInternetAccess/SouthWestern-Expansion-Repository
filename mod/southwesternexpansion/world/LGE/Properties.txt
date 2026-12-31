@@ -19,3 +19,4 @@ pupSpawnChance: 0
 Subregion: Gilded Brace (Lower Gilded Exterior)
 Subregion: Underhang (Lower Gilded Exterior)
 Room Setting Templates: leg, underhang
+Room_Attr: LGE_U04: YellowLizard-Stay,AlphaOrange-Stay,

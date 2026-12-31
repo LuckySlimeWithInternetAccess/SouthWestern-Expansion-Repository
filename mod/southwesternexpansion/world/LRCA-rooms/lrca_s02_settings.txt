@@ -1,4 +1,6 @@
+DangerType: Rain
+RumbleIntensity: 0
 Clouds: 0.2086958
-PlacedObjects: LightSource><128.2354><-51.98605><0.2531765~EffectColor1~-1.422241~70.1333~50~86.60254~0~1~None~0~0, LightSource><165.8666><-191.4667><0.250067~EffectColor1~-1.422241~70.1333~-5.466614~115.047~0~1~None~0~0, LightSource><185.7778><188.9778><0.2579717~EffectColor1~-1.422241~70.1333~50~86.60254~0~1~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+PlacedObjects: LightSource><128.2354><-51.98605><0.2531765~EffectColor1~-1.422241~70.1333~50~86.60254~0~1~None~0~0, LightSource><165.8666><-191.4667><0.250067~EffectColor1~-1.422241~70.1333~-5.466614~115.047~0~1~None~0~0, LightSource><185.7778><188.9778><0.2579717~EffectColor1~-1.422241~70.1333~50~86.60254~0~1~None~0~0, 
 FadePalette: 5254, 0.8038648
 MorePalette0: 10, 0.3507239

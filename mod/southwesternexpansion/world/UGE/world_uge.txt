@@ -24,4 +24,15 @@ UGE_R06 : GATE_UGE_GCU, UGE_R05
 END ROOMS
 CREATURES
 
+LINEAGE : OFFSCREEN : 0 : Vulture-1, KingVulture-1, NONE-0
+OFFSCREEN : 0-Vulture
+UGE_W06 : 5-YellowLizard-3, 5-AlphaOrange, 8-Centiwing-2, 8-SmallCentipede-{AlternateForm}-3
+LINEAGE : UGE_W06 : 4 : BlueLizard-0.5, WhiteLizard-0
+UGE_W09 : 5-WhiteLizard, 3-Hoverfly-2
+UGE_W07 : 2-Hoverfly-3
+UGE_W04 : 2-Hoverfly
+UGE_W05 : 2-DropBug
+UGE_W08 : 4-DropBug, 3-SmallCentipede-{AlternateForm}-2
+UGE_W03 : 3-SmallCentipede-{AlternateForm}-2
+UGE_R06 : 2-TintedBeetle-{AlternateForm}
 END CREATURES

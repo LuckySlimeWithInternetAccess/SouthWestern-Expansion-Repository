@@ -94,36 +94,40 @@ LRCA_Summit : LRCA_A01
 END ROOMS
 CREATURES
 
-OFFSCREEN : 0-Vulture-3, 0-KingVulture, 0-MirosVulture-{Night}-2, 0-Scavenger-7-{Ingorecycle}
-LRCA_L01 : 4-YellowLizard-4-{Ingorecycle}, 3-CyanLizard-{Ingorecycle}
-LRCA_R01 : 4-CyanLizard-2-{Ingorecycle}, 3-YellowLizard-3-{Ingorecycle}, 5-SpitterSpider-{Night}
-LRCA_B05 : 6-YellowLizard-5-{Ingorecycle}, 5-DropBug-{Ingorecycle}
-LRCA_R03 : 3-WhiteLizard-{Ingorecycle}
-LRCA_B08 : 3-Centipede-{Ingorecycle}, 3-SmallCentipede-3-{Ingorecycle}
-LRCA_B11 : 2-Centipede-{Ingorecycle}, 2-SmallCentipede-2-{Ingorecycle}
+LRCA_L01 : 3-CyanLizard, 4-YellowLizard-4, 4-AlphaOrange
+LRCA_R01 : 4-CyanLizard-2, 3-YellowLizard-3, 5-SpitterSpider-{Night}, 3-AlphaOrange
+LRCA_B05 : 6-YellowLizard-3, 5-DropBug
+LRCA_R03 : 3-WhiteLizard
+LRCA_B08 : 3-Centipede, 3-SmallCentipede-3
+LRCA_B11 : 2-Centipede, 2-SmallCentipede-2
 LINEAGE : LRCA_B12 : 5 : Blue-0.2, White-0.3, Cyan-0.4, NONE-0
-LRCA_B16 : 2-DropBug-{Ingorecycle}, 3-SmallCentipede-2-{Ingorecycle}
-LINEAGE : LRCA_B16 : 4 : Centi-{0.6}-0.2, NONE-0.5, Centi-{0.8}-0.4, RedCenti-0.9, NONE-0
-LRCA_L02 : 3-Centiwing-{Ingorecycle}
+LRCA_B16 : 2-DropBug, 3-SmallCentipede-2
+LINEAGE : LRCA_B16 : 4 : Centi-{0.6}-0.2, NONE-0.5, Centi-{0.8}-0.4, RedCenti-1, NONE-0
 LRCA_B09 : 4-BigSpider-{Night}-2
-LRCA_L05 : 3-EggBug-{Ingorecycle}, 2-CicadaB-3-{Ingorecycle}, 2-CicadaA-{Ingorecycle}
+LRCA_L05 : 3-EggBug, 2-CicadaB-3, 2-CicadaA
 LRCA_B14 : 5-BigSpider-{Night}-2, 3-SpitterSpider-{Night}
-LRCA_B19 : 3-BlueLizard-{Ingorecycle}
-LRCA_B27 : 3-CyanLizard-{Ingorecycle}
-LRCA_L07 : 3-WhiteLizard-{Ingorecycle}
-LRCA_B30 : 4-Centipede-{Ingorecycle}, 4-SmallCentipede-3-{Ingorecycle}
-LRCA_B29 : 3-DropBug-{Ingorecycle}
-LRCA_C01 : 2-Centipede-{Ingorecycle}, 2-SmallCentipede-2-{Ingorecycle}
-LINEAGE : LRCA_L09 : 3 : White-0.3, Cyan-0.5, NONE-0
-LRCA_L09 : 2-Centiwing-{Ingorecycle}
-LRCA_R06 : 4-Centiwing-{Ingorecycle}
+LRCA_B19 : 3-BlueLizard
+LRCA_B27 : 3-CyanLizard
+LRCA_L07 : 3-WhiteLizard
+LRCA_B30 : 4-Scutigera, 4-MiniScutigera-3
+LRCA_B29 : 3-DropBug
+LRCA_C01 : 2-Centipede, 2-SmallCentipede-2
+LINEAGE : LRCA_L09 : 3 : White-{Ignorecycle}-0.3, Cyan-{Ignorecycle}-0.5, NONE-0
+LRCA_L09 : 2-Centiwing-{Ignorecycle}
+LRCA_R06 : 4-Centiwing-{Ignorecycle}
 LRCA_L08 : 3-SpitterSpider-{Night}
-LRCA_C04 : 2-BigSpider-{Night}-2, 3-BlueLizard-{Ingorecycle}
-LRCA_R07 : 2-WhiteLizard-{Ingorecycle}
-LRCA_C12 : 2-BigNeedleWorm-{Ingorecycle}, 2-SmallNeedleWorm-3-{Ingorecycle}
-LRCA_C07 : 3-DropBug-{Ingorecycle}
-LRCA_R09 : 2-Centiwing-{Ingorecycle}
-LRCA_R04 : 2-CyanLizard-{Ingorecycle}
+LRCA_C04 : 2-BigSpider-{Night}-2, 3-BlueLizard
+LRCA_R07 : 2-WhiteLizard-{Ignorecycle}
+LRCA_C12 : 2-BigNeedleWorm, 2-SmallNeedleWorm-3, 3-Hoverfly-{Ignorecycle}-3
+LRCA_C07 : 3-DropBug-{Ignorecycle}
+LRCA_R09 : 2-Centiwing-{Ignorecycle}
+LRCA_R04 : 2-CyanLizard
+LRCA_L02 : 3-Hoverfly-2
+LRCA_B25 : 4-SmallCentipede-{AlternateForm}-2
+LRCA_L10 : 3-Hoverfly-{Ignorecycle}-2
+LRCA_R10 : 4-Hoverfly-{Ignorecycle}-2
+LRCA_L12 : 3-Hoverfly-{Ignorecycle}
+OFFSCREEN : 0-Vulture-{Ignorecycle}-3, 0-KingVulture-{Ignorecycle}, 0-Scavenger-{Ignorecycle}-7
 END CREATURES
 
 BAT MIGRATION BLOCKAGES

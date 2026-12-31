@@ -1,4 +1,8 @@
-Template: LRCA_SettingsTemplate_outsider
-PlacedObjects: LightFixture><269.5303><387.8975><RedLight~17.32051~-10~70, LightSource><713.6504><419.379><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightSource><715.6444><545.9556><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightSource><717.0666><651.2><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightSource><715.6445><772.8><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightFixture><131.1128><1209.063><RedLight~17.32051~-10~81, LightSource><539.139><982.8068><0.2038654~EffectColor1~2.133301~37.42221~50~86.60254~0~1~None~0~0, LightSource><378.5778><262.2223><0.2038654~EffectColor1~-3.051758E-05~38.13333~50~86.60254~0~1~None~0~0, LightFixture><128.8279><1952.183><RedLight~17.32051~-10~23, LightSource><728.541><2301.01><0.3584535~White~648.5333~-772.5334~-261.4581~-120.8579~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Template: lrca_settingstemplate_outsider
+DangerType: Rain
+RainIntensity: 0.1086956
+RumbleIntensity: 0.02173913
+Effects: LightRain-0.1086956-30-30, 
+PlacedObjects: LightFixture><269.5303><387.8975><RedLight~17.32051~-10~70, LightSource><713.6504><419.379><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightSource><715.6444><545.9556><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightSource><717.0666><651.2><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightSource><715.6445><772.8><0.4048316~EffectColor1~-1.422241~91.46671~50~86.60254~0~1~None~0~0, LightFixture><131.1128><1209.063><RedLight~17.32051~-10~81, LightSource><539.139><982.8068><0.2038654~EffectColor1~2.133301~37.42221~50~86.60254~0~1~None~0~0, LightSource><378.5778><262.2223><0.2038654~EffectColor1~-3.051758E-05~38.13333~50~86.60254~0~1~None~0~0, LightFixture><128.8279><1952.183><RedLight~17.32051~-10~23, LightSource><728.541><2301.01><0.3584535~White~648.5333~-772.5334~-261.4581~-120.8579~1~0~None~0~0, 
 FadePalette: 5253, 0.4637682, 0.4869567, 0.5024155
-BackgroundType: atc_lrca_right
+BackgroundType: atc_lrca

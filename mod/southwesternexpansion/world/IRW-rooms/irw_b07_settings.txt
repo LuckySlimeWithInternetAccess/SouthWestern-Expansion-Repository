@@ -1,9 +1,9 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 CeilingDrips: 0.340338
-RainIntensity: 0.2026573
-RumbleIntensity: 0.1422706
+RainIntensity: 0.7217391
+RumbleIntensity: 0.8804348
 Effects: WaterLights-1-40-40, 
-PlacedObjects: GlowWeed><1591.991><267.8925><0~0~2~3, GlowWeed><690.8002><364.0031><0~0~2~3, GlowWeed><832.143><272.2092><0~0~2~3, GlowWeed><976.7451><222.4932><0~0~2~3, GlowWeed><1080.051><190.8823><0~0~2~3, GlowWeed><1486.463><198.6048><0~0~2~3, GlowWeed><1373.562><147.6594><0~0~2~3, Vine><437.8737><579.6573><337.7778~-40.08887, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><1914.271><743.6675><0.3352675~White~-29.1554~-49.33344~-50.97778~-241.2197~1~0~None~0~0, 
+PlacedObjects: GlowWeed><1591.991><267.8925><, GlowWeed><690.8002><364.0031><, GlowWeed><832.143><272.2092><, GlowWeed><976.7451><222.4932><, GlowWeed><1080.051><190.8823><, GlowWeed><1486.463><198.6048><, GlowWeed><1373.562><147.6594><, Vine><437.8737><579.6573><337.7778~-40.08887, LightSource><1914.271><743.6675><0.3352675~White~-29.1554~-49.33344~-50.97778~-241.2197~1~0~None~0~0, 
 AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><733.019><430.507><0.5><1><568.9079><472.0847><-21.13312><-28.95535><0><0.1, SPOT><SO_WAT-RunningWater.ogg><733.0258><430.4954><0.5><1><507.048><467.0953><-23.9776><-31.08868><0><0.1, 
 FadePalette: 5250, 0.5594202, 0.6057973
 MorePalette0: 10, 0.7033811, 0.7033817

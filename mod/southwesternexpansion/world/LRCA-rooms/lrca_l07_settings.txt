@@ -1,5 +1,9 @@
-Template: LRCA_SettingsTemplate_outsidel
+Template: lrca_settingstemplate_outsidel
+DangerType: Rain
+RainIntensity: 0.07608695
+RumbleIntensity: 0.01086957
 Clouds: 0.0850243
-PlacedObjects: LightFixture><1259.794><650.416><RedLight~17.32051~-10~89, LightSource><702.9161><309.2517><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightSource><700.7112><429.8><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightSource><697.8666><542.1555><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightSource><697.1556><668.0222><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightFixture><1441.358><1667.297><RedLight~17.32051~-10~44, LightSource><1059.022><2262.511><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightFixture><1414.465><1889.41><RedLight~17.32051~-10~16, ReliableSpear><892.6344><333.6378><, ReliableSpear><976.4826><329.6892><, ReliableSpear><1057.361><459.3041><, ClimbableWire><876.0955><419.1611><248.1778~181.7777~17.32051~-10~Black~22, ClimbableWire><864.1396><802.246><356.9778~-118.311~17.32051~-10~Black~23, LightSource><148.9507><2307.842><0.4048313~White~1379.556~-771.1111~20.13336~-362.8197~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Effects: LightRain-0.07608695-30-30, 
+PlacedObjects: LightFixture><1259.794><650.416><RedLight~17.32051~-10~89, LightSource><702.9161><309.2517><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightSource><700.7112><429.8><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightSource><697.8666><542.1555><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightSource><697.1556><668.0222><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightFixture><1441.358><1667.297><RedLight~17.32051~-10~44, LightSource><1059.022><2262.511><0.4589373~EffectColor1~-1.422241~121.3333~50~86.60254~0~1~None~0~0, LightFixture><1414.465><1889.41><RedLight~17.32051~-10~16, ReliableSpear><892.6344><333.6378><, ReliableSpear><976.4826><329.6892><, ReliableSpear><1057.361><459.3041><, ClimbableWire><876.0955><419.1611><248.1778~181.7777~17.32051~-10~Black~22, ClimbableWire><864.1396><802.246><356.9778~-118.311~17.32051~-10~Black~23, LightSource><148.9507><2307.842><0.4048313~White~1379.556~-771.1111~20.13336~-362.8197~1~0~None~0~0, 
 FadePalette: 5253, 0.3014495, 0.3246377, 0.340097
-BackgroundType: atc_lrca_left
+BackgroundType: atc_lrca

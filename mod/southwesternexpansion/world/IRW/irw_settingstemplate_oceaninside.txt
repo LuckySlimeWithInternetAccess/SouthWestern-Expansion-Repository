@@ -17,5 +17,5 @@ WaterReflectionAlpha: 0.05
 Palette: 28
 EffectColorA: 6
 EffectColorB: 3
-Effects: DayNight-0.7574881-40-40, BorderPushBack-1-28-130, Fog-0.2826087-18-75, 
+Effects: BorderPushBack-1-28-130, Fog-0.2826087-18-75, 
 AmbientSounds: OMNI><so_wat-driptap.ogg><112.0966><481.1283><0.2608696><1, OMNI><so_wat-moredrips.ogg><317.7051><480.1949><0.25><1, OMNI><so_nat-lildrips.ogg><231.4644><397.4468><0.1195652><1, OMNI><so_wat-openflow.ogg><52.04755><400.4443><0.09782609><1.665217, OMNI><am_win-subwnd.ogg><719.5928><251.6236><0.2282609><1, 

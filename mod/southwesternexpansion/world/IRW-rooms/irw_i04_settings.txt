@@ -1,10 +1,10 @@
-Template: IRW_SettingsTemplate_ocean
+Template: irw_settingstemplate_ocean
 DangerType: Rain
 CeilingDrips: 0.02850275
-RainIntensity: 0.01335741
-RumbleIntensity: 0
+RainIntensity: 0.5717392
+RumbleIntensity: 0.6339131
 Clouds: 0.4946859
-Effects: AboveCloudsView-1-249.7778-150.9333, Fog-1-20-20, DayNight-0.5565219-30-30, 
-PlacedObjects: ExitSymbolHidden><187.7862><1672.975><, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><-39.17485><2216.538><0.250242~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, LightSource><1745.867><2236.845><0.2579712~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, LightSource><-45.08889><747.8889><0.250242~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, LightSource><1747.133><747.8889><0.250242~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, 
+Effects: Fog-1-20-20, 
+PlacedObjects: ExitSymbolHidden><187.7862><1672.975><, LightSource><-39.17485><2216.538><0.250242~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, LightSource><1745.867><2236.845><0.2579712~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, LightSource><-45.08889><747.8889><0.250242~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, LightSource><1747.133><747.8889><0.250242~Environment~2370.844~-768.2667~28.3138~-373.2178~1~1~None~0~0, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - isolated rails<eA>vol<eB>0.5065221<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>214.5627<tB>375.8201<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>1451.563<tB>1517.82<tA>handlePos<tB>179.6447<tB>155.6447, 
 FadePalette: 5250, 0.7062802, 0.7062802, 0.7062804, 0.7062801, 0.7062801, 0.7062801
-BackgroundType: atc_irw_rail

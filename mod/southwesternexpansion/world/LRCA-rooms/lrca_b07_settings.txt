@@ -1,10 +1,12 @@
-Template: LRCA_SettingsTemplate_outsidel
-RainIntensity: 0
-RumbleIntensity: 0
+Template: lrca_settingstemplate_outsidel
+DangerType: Rain
+RainIntensity: 0.1521739
+RumbleIntensity: 0.04347826
 RandomItemDensity: 0.2062799
 RandomItemSpearChance: 0.02995168
 WaterReflectionAlpha: 0
-PlacedObjects: LightFixture><1093.569><1316.282><RedLight~17.32051~-10~46, ExitSymbolHidden><922.6489><631.6119><, LightFixture><944.2428><1571.761><RedLight~17.32051~-10~1, LightSource><43.60072><1769.634><0.4048307~Environment~1358.933~-786.7555~8.755554~-225.5753~1~0~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+Effects: LightRain-0.1521739-30-30, 
+PlacedObjects: LightFixture><1093.569><1316.282><RedLight~17.32051~-10~46, ExitSymbolHidden><922.6489><631.6119><, LightFixture><944.2428><1571.761><RedLight~17.32051~-10~1, LightSource><43.60072><1769.634><0.4048307~Environment~1358.933~-786.7555~8.755554~-225.5753~1~0~None~0~0, 
 FadePalette: 5253, 0.803865, 0.8038645
 BackgroundOffset: 309.183,0
-BackgroundType: atc_lrca_left
+BackgroundType: atc_lrca

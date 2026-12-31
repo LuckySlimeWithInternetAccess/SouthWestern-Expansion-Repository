@@ -80,7 +80,38 @@ SRT_T09 : SRT_T07, SRT_S05, SRT_Pipe11
 END ROOMS
 CREATURES
 
-OFFSCREEN : 0-MirosBird-5, 0-Scavenger-8
+OFFSCREEN : 0-BristleBeast-4, 0-Scavenger-8
+SRT_D03 : 4-SmallCentipede-2, 3-Centipede-{0.2}
+SRT_Pipe10 : 2-BigSpider
+SRT_M12 : 5-BlackLizard-2, 3-GlowPillar
+SRT_M14 : 4-BlackLizard, 3-GlowPillar, 5-BigSpider
+SRT_M16 : 4-BigSpider-2, 5-Centipede-{0.4}
+SRT_Pipe11 : 4-BigSpider-2
+SRT_M18 : 2-SmallCentipede-2
+SRT_D01 : 2-BigChromafly, 2-SmallChromafly-2
+SRT_R05 : 5-BigChromafly, 5-SmallChromafly-3, 10-BlueLizard, 6-CicadaB-3, 6-CicadaA
+SRT_T02 : 4-LanternMouse-4, 2-LanternMouse-2, 2-FirecrackerMouse, 3-EggBug
+LINEAGE : SRT_T02 : 4 : FirecrackerMouse-1, LanternMouse-0.5, NONE-0
+SRT_R02 : 3-BlueLizard, 2-CicadaA, 2-CicadaB-2
+SRT_M08 : 2-SmallCentipede-3, 2-Centipede-{0.5}
+SRT_M05 : 2-WhiteLizard
+SRT_Pipe07 : 4-BigSpider
+SRT_D07 : 3-BigChromafly
+SRT_T06 : 4-LanternMouse-3
+LINEAGE : SRT_T06 : 4 : FirecrackerMouse-0.7, LanternMouse-0
+SRT_R01 : 2-EggBug
+SRT_R03 : 2-CicadaA-2, 2-CicadaB-3, 4-BlueLizard
+SRT_Pipe03 : 3-SpitterSpider
+LINEAGE : SRT_M14 : 5 : BigSpider-0.3, SpitterSpider-0
+SRT_M11 : 4-GlowPillar, 5-Spider-8
+SRT_T01 : 2-LanternMouse-2, 3-DropBug
+SRT_T05 : 2-SmallCentipede-2, 2-Centipede-{0.3}
+SRT_T04 : 2-DropBug
+SRT_M01 : 3-DropBug
+LINEAGE : SRT_Pipe02 : 6 : Centipede-0.6, RedCenti-1, NONE-0
+SRT_Pipe02 : 5-Centipede, 5-SmallCentipede-3
+SRT_T03 : 3-Spider-11
+SRT_M20 : 2-Spider-8
 END CREATURES
 
 BAT MIGRATION BLOCKAGES

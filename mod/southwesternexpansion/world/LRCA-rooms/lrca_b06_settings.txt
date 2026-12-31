@@ -1,4 +1,6 @@
-PlacedObjects: SuperStructureFuses><455.6192><253.6578><89.77783~91.9111, LightFixture><926.7736><591.5685><RedLight~17.32051~-10~88, LightFixture><111.914><83.09453><RedLight~17.32051~-10~79, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+DangerType: Rain
+RumbleIntensity: 0.04347826
+PlacedObjects: SuperStructureFuses><455.6192><253.6578><89.77783~91.9111, LightFixture><926.7736><591.5685><RedLight~17.32051~-10~88, LightFixture><111.914><83.09453><RedLight~17.32051~-10~79, 
 AmbientSounds: SPOT><SO_IND-Deep50hz.ogg><774.1013><514.7434><0.2062809><1><501.3014><300.0832><-57.39978><-36.77756><0><0.05362403, 
 FadePalette: 5254, 0.8038647
 MorePalette0: 10, 0.3091789

@@ -1,8 +1,7 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 DangerType: Rain
 CeilingDrips: 0.2939609
-RainIntensity: 0
-RumbleIntensity: 0
+RainIntensity: 0.5695652
 WaveSpeed: 0.5001313
 WaveLength: 0.9999343
 WaveAmplitude: 3.437054E-08
@@ -10,8 +9,8 @@ SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
 Clouds: 0.3200481
 EffectColorA: 14
-Effects: FireFlies-0.2241548-250.4889-118.2222, TinyDragonFly-0.1932366-50-50, RockFlea-0.2396134-253.4222-155.2889, SkyAndLightBloom-0.1004833-20-20, 
-PlacedObjects: Vine><858.9273><611.3998><283.7336~-32.26678, Vine><447.6038><614.5032><-293.6889~-58.57776, Vine><807.4742><606.0024><-204.0889~97.15552, Vine><493.3878><612.7885><193.4221~95.02222, Vine><1071.183><600.8508><-143.6445~73.68884, LightSource><652.46><327.4162><0.1033823~Environment~-2.133301~230.1333~50~86.60254~1~1~None~0~0, LightSource><345.6445><581.6445><0.1033823~Environment~-1.42218~104.9778~50~86.60254~1~1~None~0~0, LightSource><965.0222><583.7778><0.1033823~Environment~-1.42218~104.9778~50~86.60254~1~1~None~0~0, LightSource><649.2889><651.3334><0.1033823~Environment~143.6445~-24.4444~50~86.60254~1~1~None~0~0, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+Effects: FireFlies-0.2241548-250.4889-118.2222, TinyDragonFly-0.1932366-50-50, RockFlea-0.2396134-253.4222-155.2889, SkyAndLightBloom-0.1004833-20-20, RainSiren-0.3043478-262-28-songname:irw_bellgong-fadein:0, 
+PlacedObjects: Vine><858.9273><611.3998><283.7336~-32.26678, Vine><447.6038><614.5032><-293.6889~-58.57776, Vine><807.4742><606.0024><-204.0889~97.15552, Vine><493.3878><612.7885><193.4221~95.02222, Vine><1071.183><600.8508><-143.6445~73.68884, LightSource><652.46><327.4162><0.1033823~Environment~-2.133301~230.1333~50~86.60254~1~1~None~0~0, LightSource><345.6445><581.6445><0.1033823~Environment~-1.42218~104.9778~50~86.60254~1~1~None~0~0, LightSource><965.0222><583.7778><0.1033823~Environment~-1.42218~104.9778~50~86.60254~1~1~None~0~0, LightSource><649.2889><651.3334><0.1033823~Environment~143.6445~-24.4444~50~86.60254~1~1~None~0~0, 
 AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><753.515><544.9191><0.2217401><1, 
 FadePalette: 5250, 0.7033817
 MorePalette0: 10, 0.6028987

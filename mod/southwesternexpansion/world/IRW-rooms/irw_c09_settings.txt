@@ -1,7 +1,7 @@
-Template: IRW_SettingsTemplate_ocean
+Template: irw_settingstemplate_ocean
 CeilingDrips: 0.1367151
-RainIntensity: 0.06746342
-RumbleIntensity: 0
+RumbleIntensity: 0.6230435
 Clouds: 0.2859902
-PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, GlowWeed><262.3661><260.5416><0~0~2~3, GlowWeed><145.0891><287.9271><0~0~2~3, LightSource><68.28027><1055.798><0.2038647~Environment~2360.889~-751.9111~100.4889~-177.9308~1~1~None~0~0, LightSource><2438.156><1054.4><0.2038647~Environment~2360.889~-751.9111~100.4889~-177.9308~1~1~None~0~0, LightSource><4304.045><1052.09><0.2038647~Environment~2360.889~-751.9111~-456.3111~-213.4864~1~1~None~0~0, 
+PlacedObjects: GlowWeed><262.3661><260.5416><, GlowWeed><145.0891><287.9271><, LightSource><68.28027><1055.798><0.2038647~Environment~2360.889~-751.9111~100.4889~-177.9308~1~1~None~0~0, LightSource><2438.156><1054.4><0.2038647~Environment~2360.889~-751.9111~100.4889~-177.9308~1~1~None~0~0, LightSource><4304.045><1052.09><0.2038647~Environment~2360.889~-751.9111~-456.3111~-213.4864~1~1~None~0~0, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - swe3<eA>vol<eB>0.3543482<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>0<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>724.3156<tB>272.6889<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>529.316<tB>402.689<tA>handlePos<tB>-46.35529<tB>127.6447, 
 FadePalette: 5250, 0.7062801, 0.7062802, 0.7062801, 0.7062804, 0.7033814

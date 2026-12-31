@@ -1,3 +1,5 @@
-PlacedObjects: LightFixture><113.8366><165.5779><RedLight~17.32051~-10~20, LightFixture><1086.783><101.9553><RedLight~17.32051~-10~13, LightSource><602.1903><150.511><0.3584528~Environment~-93.15552~0.4444427~50~86.60254~1~1~None~0~0, DayNightSettings><630.2927><1244.114><-30.55573~18.61584~3~5257, 
+DangerType: Rain
+RumbleIntensity: 0.0326087
+PlacedObjects: LightFixture><113.8366><165.5779><RedLight~17.32051~-10~20, LightFixture><1086.783><101.9553><RedLight~17.32051~-10~13, LightSource><602.1903><150.511><0.3584528~Environment~-93.15552~0.4444427~50~86.60254~1~1~None~0~0, 
 FadePalette: 5254, 0.8038648
 MorePalette0: 10, 0.3091782

@@ -1,7 +1,7 @@
 Template: srt_settingstemplate_rail
 Palette: 17
-Effects: Lightning-0.2034758-369.4052-286.876, 
-PlacedObjects: ShelterBhvrSpawnPosition><580.2572><331.9901><, ShelterBhvrManager><538.8342><417.111><178.9718~-161.3032~False~False~4~False~3~6~20~40~60~120~120~120~False, 
+Effects: Lightning-0.2034758-369.4052-286.876, RainSiren-0.1521739-381-58-songname:SWE_RainSiren2-looping:False-fadein:0, 
+PlacedObjects: ShelterBhvrSpawnPosition><580.2572><331.9901><, ShelterBhvrManager><538.8342><417.111><, 
 AmbientSounds: OMNI><so_wat-openflow.ogg><524.8372><489.0456><0.1520047><1.306237, OMNI><so_wat-rainishdrips.ogg><518.6384><406.8436><0.5><1, OMNI><am_env-lightwind.ogg><346.1209><488.7923><0.2448031><1, OMNI><am_rain-quietthunder.ogg><343.9761><408.6271><0.4381339><1, OMNI><am_rain-rollingthunder.ogg><346.4345><334.5817><0.3376024><1, OMNI><am_rain-rumbles.ogg><347.9054><260.1762><0.3840013><1, SPOT><so_wat-openflow.ogg><726.7297><447.8118><0.3066691><1.306237><921.0402><350.2785><-90.84906><-0.4938965><0><0.200533, 
 FadePalette: 5251, 0.1082654
 MorePalette0: 10, 0.6573268

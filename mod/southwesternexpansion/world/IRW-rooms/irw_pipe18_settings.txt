@@ -1,13 +1,12 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 CeilingDrips: 0.5876817
-RainIntensity: 0.02487912
-RumbleIntensity: 0
+RumbleIntensity: 0.6086956
 WaveSpeed: 0.7731887
 WaveLength: 0.5463771
 WaveAmplitude: 0.05410634
 SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
 Effects: WaterDepth-0-20-20, 
-PlacedObjects: LightFixture><3111.29><410.7093><RedLight~17.32051~-10~18, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+PlacedObjects: LightFixture><3111.29><410.7093><RedLight~17.32051~-10~18, 
 FadePalette: 5254, 0.7574876, 0.8502416, 0.9536231
 MorePalette0: 10, 0.657005, 0.6801937, 0.7033824

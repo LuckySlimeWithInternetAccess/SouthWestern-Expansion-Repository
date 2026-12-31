@@ -1,8 +1,7 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 DangerType: Rain
 CeilingDrips: 0.286231
-RainIntensity: 0
-RumbleIntensity: 0
+RainIntensity: 0.547826
 WaveSpeed: 0.5000013
 WaveLength: 0.9999993
 WaveAmplitude: 3.030915E-17
@@ -10,9 +9,9 @@ SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
 Clouds: 0.2782609
 Palette: 29
-Effects: SkyAndLightBloom-0.1082123-30-30, FireFlies-0.2009666-296-116.0889, RockFlea-0.1623187-295.2889-53.51112, TinyDragonFly-0.2241546-265.4222-22.93333, 
+Effects: SkyAndLightBloom-0.1082123-30-30, FireFlies-0.2009666-296-116.0889, RockFlea-0.1623187-295.2889-53.51112, TinyDragonFly-0.2241546-265.4222-22.93333, RainSiren-0.3043478-262-28-songname:irw_bellgong-fadein:0, 
 PlacedObjects: Vine><304.7167><600.4428><224~-1.688843, Vine><1558.002><613.6483><213.3334~-270.489, Vine><541.722><600.0729><246.7555~-185.1555, Vine><134.7999><413.7932><160~189.6, Vine><1079.073><598.8579><-260.9778~-207.9111, Vine><1606.795><604.3156><167.8222~-122.5778, Vine><1544.829><599.7504><-162.1334~-5.244507, Vine><1145.665><600.0132><195.5555~36, 
 AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><834.2612><545.7843><0.3917867><1, 
-Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>irw_forgotten halls<eA>vol<eB>0.4082648<eA>prio<eB>0.5<eA>mxThrt<eB>0.8066685<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>20<eA>rest<eB>5<eA>fadeIn<eB>23.19946<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>739.4852<tB>361.9059<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>104.3812<tB>105.8914<tA>handlePos<tB>110.4937<tB>28.67593, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_69 - ancient<eA>vol<eB>0.353917<eA>prio<eB>0.5<eA>mxThrt<eB>0.8066685<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>0<eA>rest<eB>5<eA>fadeIn<eB>42.76468<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>739.4852<tB>361.9059<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>104.3812<tB>105.8914<tA>handlePos<tB>110.4937<tB>28.67593, 
 FadePalette: 5250, 0.7140098, 0.7140098
 MorePalette0: 10, 0.5565212, 0.5565212

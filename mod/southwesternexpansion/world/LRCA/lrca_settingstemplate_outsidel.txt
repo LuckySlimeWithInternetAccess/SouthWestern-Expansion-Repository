@@ -17,5 +17,5 @@ WaterReflectionAlpha: 0
 Palette: 29
 EffectColorA: 11
 EffectColorB: 3
-Effects: SkyBloom-1-20-20, AboveCloudsView-1-24.31113-138.8, DayNight-1-40-40, Flies-0.5024154-282.4444-140.2222, RedSwarmer-0.3555557-283.1555-84.04444, 
+Effects: SkyBloom-1-20-20, AboveCloudsView-1-24.31113-138.8, Flies-0.5024154-282.4444-140.2222, RedSwarmer-0.3555557-283.1555-84.04444, 
 AmbientSounds: OMNI><AM_ENV-LightWind.ogg><119.6076><460.8024><0.2526568><1, OMNI><am_win-nicewnd.ogg><121.012><536.3481><0.2062804><1, 

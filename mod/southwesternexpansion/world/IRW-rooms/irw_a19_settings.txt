@@ -1,6 +1,5 @@
 DangerType: Rain
-RainIntensity: 0.5152173
-RumbleIntensity: 0.7173913
+RumbleIntensity: 0.9565217
 WaveSpeed: 0.4793611
 WaveLength: 0.7759306
 WaveAmplitude: 0.04548642

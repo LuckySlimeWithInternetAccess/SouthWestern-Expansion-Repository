@@ -2,5 +2,6 @@ BkgDroneVolume: 0
 BkgDroneNoThreatVolume: 0
 Effects: Fog-0.007729572-20-20, 
 PlacedObjects: KarmaFlower><736.3915><362.2299><0~0~5~7, DataPearl><463.051><165.9766><0~0~0~0~Misc~0, DataPearl><850.6255><349.6905><0~0~0~0~Misc~0, 
+Triggers: PickUpObject<tA>event<tB>MusicEvent<eA>songName<eB>rwswe - passages<eA>vol<eB>0.4521743<eA>prio<eB>0.5<eA>mxThrt<eB>1<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>-1<eA>rest<eB>5<eA>fadeIn<eB>65.21739<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>0<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>685.9373<tB>337.9299<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>objectType<tB>KarmaFlower, 
 FadePalette: 5251, 0.2086953
 MorePalette0: 10, 0.5565212

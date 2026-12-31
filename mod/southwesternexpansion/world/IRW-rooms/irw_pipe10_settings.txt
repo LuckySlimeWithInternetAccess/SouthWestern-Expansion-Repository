@@ -1,7 +1,4 @@
-Template: IRW_SettingsTemplate_oceaninside
-RainIntensity: 0.07125622
-RumbleIntensity: 0
-PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+Template: irw_settingstemplate_oceaninside
 AmbientSounds: SPOT><SO_WAT-RunningWater.ogg><396.12><430.3635><0.6082132><1><119.32><236.8524><3.044708><91.22244><0><0.2082122, 
 FadePalette: 5250, 0.6599036
 MorePalette0: 10, 0.6570057

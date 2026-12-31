@@ -1,15 +1,15 @@
-Template: IRW_SettingsTemplate_oceaninside
-DangerType: None
+Template: irw_settingstemplate_oceaninside
+DangerType: Rain
 CeilingDrips: 0.2553141
-RainIntensity: 0.01714922
-RumbleIntensity: 0
-WaveSpeed: 0.5000017
-WaveLength: 0.9999991
-WaveAmplitude: 9.424634E-17
+RainIntensity: 0.2108695
+RumbleIntensity: 0.3695652
+WaveSpeed: 0.5002646
+WaveLength: 0.9998677
+WaveAmplitude: 5.748319E-07
 SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
 EffectColorA: 11
 Effects: Fog-0-20-20, 
-PlacedObjects: LightFixture><1177.136><1470.054><RedLight~17.32051~-10~65, LightFixture><425.7665><117.7073><RedLight~17.32051~-10~9, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, 
+PlacedObjects: LightFixture><1177.136><1470.054><RedLight~17.32051~-10~65, LightFixture><425.7665><117.7073><RedLight~17.32051~-10~9, 
 FadePalette: 5254, 0.8502416, 0.8502411
 MorePalette0: 10, 0.5024149, 0.5565212

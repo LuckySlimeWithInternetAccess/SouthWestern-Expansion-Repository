@@ -17,5 +17,5 @@ WaterReflectionAlpha: 0
 Palette: 28
 EffectColorA: 11
 EffectColorB: 3
-Effects: LightBurn-0.5053144-20-20, DayNight-1-39.28888-122.4889, 
+Effects: LightBurn-0.5053144-20-20, 
 AmbientSounds: OMNI><AM_WIN-HowlingWnd.ogg><140.5463><436.4599><0.05700453><1, OMNI><am_env-citytone.ogg><140.1221><512.7576><0.2526579><1, OMNI><am_env-wallhum.ogg><147.3743><356.9566><0.2038641><1, OMNI><am_ind-12thfloor.ogg><331.2624><514.4271><0.2038641><1, OMNI><SO_IND-HVAC.ogg><333.0371><432.2483><0.1057971><1, OMNI><SO_IND-Generator.ogg><328.2296><352.4383><0.09806821><1, 

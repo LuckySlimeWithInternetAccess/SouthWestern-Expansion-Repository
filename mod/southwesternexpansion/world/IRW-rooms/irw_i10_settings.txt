@@ -1,14 +1,13 @@
-Template: IRW_SettingsTemplate_ocean
+Template: irw_settingstemplate_ocean
 CeilingDrips: 0.1599032
-RainIntensity: 0.01545881
-RumbleIntensity: 0
+RainIntensity: 0.2456522
+RumbleIntensity: 0.06869573
 WaveSpeed: 0.5000057
 WaveLength: 0.9999971
 WaveAmplitude: 0.007049832
 SecondWaveLength: 0.1666667
 SecondWaveAmplitude: 0
 Clouds: 0.3555553
-Effects: AboveCloudsView-1-40-40, Fog-1-20-20, DayNight-0.5565215-30-30, 
-PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><88.01992><1633.393><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, LightSource><1728.444><1627.889><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, LightSource><85.2><511.0667><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, LightSource><1992.978><600.3778><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, 
+Effects: Fog-1-20-20, 
+PlacedObjects: LightSource><88.01992><1633.393><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, LightSource><1728.444><1627.889><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, LightSource><85.2><511.0667><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, LightSource><1992.978><600.3778><0.2502417~Environment~2329.6~-772.5333~54.26669~-219.7679~1~1~None~0~0, 
 FadePalette: 5250, 0.7062806, 0.7062802, 0.7062806, 0.7062802
-BackgroundType: atc_irw_rail

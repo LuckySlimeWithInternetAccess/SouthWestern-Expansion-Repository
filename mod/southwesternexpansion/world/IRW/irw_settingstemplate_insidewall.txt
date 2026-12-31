@@ -17,5 +17,5 @@ WaterReflectionAlpha: 0.05
 Palette: 27
 EffectColorA: 10
 EffectColorB: 5
-Effects: DayNight-0.7574881-40-40, Fog-0.2065217-295-23, 
+Effects: Fog-0.2065217-295-23, 
 AmbientSounds: OMNI><so_nat-lildrips.ogg><720.3313><492.1425><0.1652162><1, OMNI><am_win-subwnd.ogg><539.094><466.7505><0.2681168><1, OMNI><so_wat-lildrips.ogg><-103.3977><-1.517277><0.4021739><1, OMNI><so_wat-openflow.ogg><723.8568><410.9946><0.04347826><1.586957,  

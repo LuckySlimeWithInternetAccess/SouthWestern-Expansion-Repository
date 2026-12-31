@@ -17,5 +17,5 @@ WaterReflectionAlpha: 0
 Palette: 29
 EffectColorA: 11
 EffectColorB: 3
-Effects: AboveCloudsView-1-24.3111-125.2889, SkyBloom-0.3091787-20-20, DayNight-0.95-40-40, 
+Effects: AboveCloudsView-1-24.3111-125.2889, SkyBloom-0.3091787-20-20, 
 AmbientSounds: OMNI><AM_WIN-NiceWnd.ogg><103.223><507.1852><0.2062798><1, OMNI><AM_ENV-LightWind.ogg><103.5161><434.9348><0.2579712><1, 

@@ -1,7 +1,7 @@
-Template: IRW_SettingsTemplate_ocean
-RainIntensity: 0.2838888
-RumbleIntensity: 0.4063774
-PlacedObjects: DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, LightSource><61.2294><928.8615><0.2038647~Environment~2338.844~-769.6888~19.42221~-438.9085~1~1~None~0~0, LightSource><2029.044><925.9109><0.2038647~Environment~2338.844~-769.6888~19.42221~-438.9085~1~1~None~0~0, 
+Template: irw_settingstemplate_ocean
+RainIntensity: 0.8817149
+RumbleIntensity: 0.9172469
+PlacedObjects: LightSource><61.2294><928.8615><0.2038647~Environment~2338.844~-769.6888~19.42221~-438.9085~1~1~None~0~0, LightSource><2029.044><925.9109><0.2038647~Environment~2338.844~-769.6888~19.42221~-438.9085~1~1~None~0~0, 
 FadePalette: 5251, 0.605797, 0.551691, 0.5053142
 MorePalette0: 37, 0.054107, 0.03864786, 0.01545914
 MorePalette1: 5250, 0.2009662, 0.2550732, 0.3091782

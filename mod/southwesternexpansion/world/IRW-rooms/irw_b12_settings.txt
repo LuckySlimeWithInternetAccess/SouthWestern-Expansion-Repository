@@ -1,8 +1,7 @@
-Template: IRW_SettingsTemplate_oceaninside
+Template: irw_settingstemplate_oceaninside
 DangerType: Rain
 CeilingDrips: 0.3867154
-RainIntensity: 0
-RumbleIntensity: 0
+RainIntensity: 0.4782609
 WaveSpeed: 0.5000017
 WaveLength: 0.9999991
 WaveAmplitude: 1.362924E-16
@@ -11,9 +10,9 @@ SecondWaveAmplitude: 0
 Clouds: 0.3632849
 Palette: 29
 EffectColorA: 14
-Effects: SkyAndLightBloom-0.1545901-368.4889-286, FireFlies-0.1159419-324.4445-126.7556, RockFlea-0.1623189-308.8-62.04444, TinyDragonFly-0.1545894-232-0, 
-PlacedObjects: DataPearl><297.2423><349.4375><-92.44446~71.8222~0~1~Misc~0, DangleFruit><315.618><520.0267><0~0~1~5, DangleFruit><649.4777><534.2136><0~0~1~4, DangleFruit><358.2889><486.6072><0~0~1~4, DangleFruit><839.6763><485.8177><0~0~2~3, DangleFruit><128.2333><480.8802><0~0~2~4, DangleFruit><569.5405><546.0549><0~0~1~4, DataPearl><509.6788><434.2383><168.5334~-64.71106~0~0~Misc~0, ReliableSpear><586.3534><277.6726><, InsectGroup><753.1158><455.1067><-131.5555~-57.86664~11.37781~-202.6667~FireFly~0.3454099, InsectGroup><326.3191><410.9167><-163.5555~61.59998~-258.8444~-166.4~FireFly~0.2603866, LightSource><496.8074><467.7952><0.2038647~Environment~211.2~239.3777~50~86.60254~1~1~None~0~0, LightSource><226.1333><428.1779><0.2038647~Environment~2.844452~216.6221~50~86.60254~1~1~None~0~0, LightSource><773.6889><447.3777><0.2038647~Environment~2.844452~216.6221~50~86.60254~1~1~None~0~0, Vine><365.2112><604.0799><221.8665~77.95557, Vine><885.3731><369.4017><-245.3333~221.6, Vine><348.0231><594.9457><-248.1777~-247.7333, Vine><888.1129><521.3619><-206.2223~67.99994, Vine><98.35419><506.2961><219.7334~82.93341, Vine><629.3617><587.3417><-244.6221~67.28888, DayNightSettings><1539.037><1152.569><5~8.660254~5252~10, ReliableSpear><190.8893><312.2705><, ReliableSpear><779.8278><301.0381><, 
+Effects: SkyAndLightBloom-0.1545901-368.4889-286, FireFlies-0.1159419-324.4445-126.7556, RockFlea-0.1623189-308.8-62.04444, TinyDragonFly-0.1545894-232-0, RainSiren-0.3586957-262-28-songname:irw_bellgong-fadein:0, 
+PlacedObjects: DataPearl><297.2423><349.4375><-92.44446~71.8222~0~1~Misc~0, DangleFruit><315.618><520.0267><0~0~1~5, DangleFruit><649.4777><534.2136><0~0~1~4, DangleFruit><358.2889><486.6072><0~0~1~4, DangleFruit><839.6763><485.8177><0~0~2~3, DangleFruit><128.2333><480.8802><0~0~2~4, DangleFruit><569.5405><546.0549><0~0~1~4, DataPearl><509.6788><434.2383><168.5334~-64.71106~0~0~Misc~0, ReliableSpear><586.3534><277.6726><, InsectGroup><753.1158><455.1067><-131.5555~-57.86664~11.37781~-202.6667~FireFly~0.3454099, InsectGroup><326.3191><410.9167><-163.5555~61.59998~-258.8444~-166.4~FireFly~0.2603866, LightSource><496.8074><467.7952><0.2038647~Environment~211.2~239.3777~50~86.60254~1~1~None~0~0, LightSource><226.1333><428.1779><0.2038647~Environment~2.844452~216.6221~50~86.60254~1~1~None~0~0, LightSource><773.6889><447.3777><0.2038647~Environment~2.844452~216.6221~50~86.60254~1~1~None~0~0, Vine><365.2112><604.0799><221.8665~77.95557, Vine><885.3731><369.4017><-245.3333~221.6, Vine><348.0231><594.9457><-248.1777~-247.7333, Vine><888.1129><521.3619><-206.2223~67.99994, Vine><98.35419><506.2961><219.7334~82.93341, Vine><629.3617><587.3417><-244.6221~67.28888, ReliableSpear><190.8893><312.2705><, ReliableSpear><779.8278><301.0381><, 
 AmbientSounds: OMNI><AM_ENV-CricketsWnd.ogg><412.3374><404.8238><0.4227056><1, 
-Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_77 - fragile<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>0.7526563<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>3<eA>rest<eB>5<eA>fadeIn<eB>60.2903<eA>oneSongPerCycle<eB>1<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>1<tA>multiUse<tB>1<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>857.4149<tB>395.893<tA>fireChance<tB>1<tA>entrance<tB>-1<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>490.3039<tB>443.4485<tA>handlePos<tB>-10.46631<tB>74.15576, 
+Triggers: Spot<tA>event<tB>MusicEvent<eA>songName<eB>rw_77 - fragile<eA>vol<eB>0.3<eA>prio<eB>0.5<eA>mxThrt<eB>0.7526563<eA>loop<eB>0<eA>droneTol<eB>0<eA>rooms<eB>10<eA>rest<eB>5<eA>fadeIn<eB>60.2903<eA>oneSongPerCycle<eB>0<eA>stopAtDeath<eB>0<eA>stopAtGate<eB>1<tA>multiUse<tB>0<tA>toCycle<tB>-1<tA>fromCycle<tB>0<tA>delay<tB>0<tA>panPos<tB>857.4149<tB>395.893<tA>fireChance<tB>1<tA>entrance<tB>0<tA>karma<tB>0<tA>slugcats<tB><tA>pos<tB>490.3039<tB>443.4485<tA>handlePos<tB>-25.46631<tB>56.15576, 
 FadePalette: 5250, 0.7574878
 MorePalette0: 10, 0.4560394
