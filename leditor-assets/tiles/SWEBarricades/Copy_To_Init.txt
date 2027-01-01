@@ -1,0 +1,11 @@
+-["Barricade First Layer Segments", color(210, 60, 180)]
+[#nm:"Slanted Barricade First Layer Seg U1W", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+[#nm:"Slanted Barricade First Layer Seg UL", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+[#nm:"Slanted Barricade First Layer Seg UM", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+[#nm:"Slanted Barricade First Layer Seg UR", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+
+[#nm:"Slanted Barricade First Layer Seg D1W", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+[#nm:"Slanted Barricade First Layer Seg DL", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+[#nm:"Slanted Barricade First Layer Seg DM", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+[#nm:"Slanted Barricade First Layer Seg DR", #sz:point(1,5), #specs:[1,1,1,1,1 ], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,1,4], #bfTiles:0, #rnd:1, #ptPos:0, #tags:[]]
+

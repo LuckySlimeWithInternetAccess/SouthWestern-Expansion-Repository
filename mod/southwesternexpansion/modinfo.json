@@ -5,8 +5,8 @@
   "description": "***This mod is unfinished***<LINE>A region pack set far southwest of familiar lands and completely detached from the base game.",
   "authors": "Luckykitkat",
   "requirements": ["crs","regionkit","floodwaters_utilities_mini","nacu.lunacy","lb-fgf-m4r-ik.modpack","alduris.entities"],
-  "requirements_names": ["Custom Region Support","Region Kit","Floodwaters Utilities","Lunacy","The M4rblelous Entity Pack","Alduris's Entities"],
-  "priorities": ["lucky_kitkat.swe_entities","lucky_kitkat.swecustomslugcattest"],
+  "requirements_names": ["Custom Region Support","RegionKit","Floodwaters Utilities Mini","Lunacy","The M4rblelous Entity Pack","Alduris's Entities"],
+  "priorities": ["lucky_kitkat.swe_entities","lucky_kitkat.swecustomslugcattest","moreslugcats"],
   "tags": ["regions"],
   "checksum_override_version": false
 }

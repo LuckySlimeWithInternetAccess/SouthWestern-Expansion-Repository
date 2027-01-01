@@ -4,6 +4,11 @@
 [#nm:"SWE Small Signs B", #sz:point(1,1), #specs:[1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorB","notTrashProp"]]
 [#nm:"SWE Small Signs B Flat", #sz:point(1,1), #specs:[1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorB","notTrashProp"]]
 
+[#nm:"SWE Signs 2x2 A", #sz:point(2,2), #specs:[1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorA", "notTrashProp"]]
+[#nm:"SWE Signs 2x2 A Flat", #sz:point(2,2), #specs:[1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorA", "notTrashProp"]]
+[#nm:"SWE Signs 2x2 B", #sz:point(2,2), #specs:[1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorB", "notTrashProp"]]
+[#nm:"SWE Signs 2x2 B Flat", #sz:point(2,2), #specs:[1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,8], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorB", "notTrashProp"]]
+
 [#nm:"SWE Larger Signs A", #sz:point(4,5), #specs:[1,1,1,1,1, 1,1,1,1,1, 1,1,1,1,1, 1,1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,5], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorA","notTrashProp"]]
 [#nm:"SWE Larger Signs A Flat", #sz:point(4,5), #specs:[1,1,1,1,1, 1,1,1,1,1, 1,1,1,1,1, 1,1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,5], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorA","notTrashProp"]]
 [#nm:"SWE Larger Signs B", #sz:point(4,5), #specs:[1,1,1,1,1, 1,1,1,1,1, 1,1,1,1,1, 1,1,1,1,1], #specs2:0, #tp:"voxelStruct", #repeatL:[1,1,1,1,1,5], #bfTiles:0, #rnd:15, #ptPos:0, #tags:["effectColorB","notTrashProp"]]
